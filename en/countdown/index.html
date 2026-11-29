@@ -347,7 +347,7 @@
       if (!raw) return;
       var aliases = { metode: "method", method: "method" };
       var el = document.getElementById(aliases[raw] || raw);
-      if (el) el.scrollIntoView();
+      if (el) el.scrollIntoView({ block: "start", behavior: "auto" });
     }
 
     function render(data) {

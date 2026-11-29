@@ -339,7 +339,7 @@
       if (!raw) return;
       var aliases = { metode: "metode", method: "metode" };
       var el = document.getElementById(aliases[raw] || raw);
-      if (el) el.scrollIntoView();
+      if (el) el.scrollIntoView({ block: "start", behavior: "auto" });
     }
 
     function render(data) {
