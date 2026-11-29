@@ -36,8 +36,8 @@
   },
   "land": {
     "NL": {
-      "norsk_sha": "2dbf92134a03",
-      "begrunnelse": "The Dutch type-approval authority RDW granted type-approval on 10 April 2026. Tesla began the rollout to customers the next day."
+      "norsk_sha": "987accf8566f",
+      "begrunnelse": "The Dutch type-approval authority RDW granted type-approval on 10 April 2026. Tesla began the rollout to customers the next day. On 28 November RDW told BNR Nieuwsradio that no relevant incidents have been reported since the approval."
     },
     "LT": {
       "norsk_sha": "1f2ec974ef7f",
@@ -76,9 +76,9 @@
       "begrunnelse": "The Finnish transport agency Traficom recognised the Dutch approval on 10 November and announced it on 11 November. The same evening Finnish owners posted the first videos and posts of themselves driving with the system, including in Rovaniemi and Helsinki. We therefore use 11 November as the launch date."
     },
     "GR": {
-      "norsk_sha": "0be6096c51f2",
-      "fakta": "The Greek transport ministry announced in May that it will put forward a bill recognising the approval. No decision date is known.",
-      "begrunnelse": "The Greek transport ministry announced in May that it will put forward a bill recognising the approval. No decision date is known. Model step 1 → 2: The first public signal came on 20 May 2026, but even the longest wait we have seen, 140 days, has passed. We therefore use the EU scenario: 28 April 2027."
+      "norsk_sha": "ad84b012c19f",
+      "fakta": "The Greek transport ministry said in May 2026 that it will present a bill recognising the approval. We have not found that the bill has been tabled, and no decision date is known.",
+      "begrunnelse": "The Greek transport ministry said in May 2026 that it will present a bill recognising the approval. We have not found that the bill has been tabled, and no decision date is known. Model step 1 → 2: The first public signal came on 20 May 2026, but even the longest wait we have seen, 140 days, has passed. We therefore use the EU scenario: 28 April 2027."
     },
     "IE": {
       "norsk_sha": "495d5f578ab1",
@@ -120,14 +120,14 @@
       "begrunnelse": "Tesla has shared safety data with the Portuguese authorities, but Portugal has not recognised the approval. Model step 4: With no known national case, we use the EU scenario (28 April 2027) and add 30 days. The margin is an assumption, not an observation."
     },
     "HU": {
-      "norsk_sha": "1574ba67307a",
-      "fakta": "On 15 November the government announced an official government-run test programme, which will show whether the system drives safely and follows Hungarian traffic rules. No start date has been given, and the system is not approved in Hungary.",
-      "begrunnelse": "On 15 November the government announced an official government-run test programme, which will show whether the system drives safely and follows Hungarian traffic rules. No start date has been given, and the system is not approved in Hungary. Model step 1: The first public signal of a national case came on 15 November 2026. In the countries that have approved, a median of 47 days passed from such a signal to a decision. Adding two days until rollout gives 3 January 2027."
+      "norsk_sha": "d4b5befc5310",
+      "fakta": "Transport minister Dávid Vitézy said on 26 November that KTI and Tesla will test the system in the coming weeks and months, before a decision is taken. Hungary is following Germany's more cautious practice and has not approved it.",
+      "begrunnelse": "Transport minister Dávid Vitézy said on 26 November that KTI and Tesla will test the system in the coming weeks and months, before a decision is taken. Hungary is following Germany's more cautious practice and has not approved it. Model step 2 (the EU scenario): The Tesla case is on the TCMV agenda for 15 December 2026, with a possible vote. We assume a yes, but that is an assumption. For Ford’s BlueCruise, 132 days passed from a yes in TCMV until the EU approval was in place. Adding two days until rollout gives 28 April 2027."
     },
     "AT": {
-      "norsk_sha": "8fe1a67bb2f9",
-      "fakta": "We have found no public national case.",
-      "begrunnelse": "We have found no public national case. Model step 4: With no known national case, we use the EU scenario (28 April 2027) and add 30 days. The margin is an assumption, not an observation."
+      "norsk_sha": "a826bdda6d7b",
+      "fakta": "The transport ministry BMIMI wrote on 7 July 2026 that Austria will not make a separate national recognition of the Dutch approval, but will wait for the EU's binding decision.",
+      "begrunnelse": "The transport ministry BMIMI wrote on 7 July 2026 that Austria will not make a separate national recognition of the Dutch approval, but will wait for the EU's binding decision. Model step 2 (the EU scenario): The Tesla case is on the TCMV agenda for 15 December 2026, with a possible vote. We assume a yes, but that is an assumption. For Ford’s BlueCruise, 132 days passed from a yes in TCMV until the EU approval was in place. Adding two days until rollout gives 28 April 2027."
     },
     "BG": {
       "norsk_sha": "8fe1a67bb2f9",
