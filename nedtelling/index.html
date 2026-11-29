@@ -333,6 +333,15 @@
       });
     }
 
+
+    function scrollToHash() {
+      var raw = (location.hash || "").replace(/^#/, "");
+      if (!raw) return;
+      var aliases = { metode: "metode", method: "metode" };
+      var el = document.getElementById(aliases[raw] || raw);
+      if (el) el.scrollIntoView();
+    }
+
     function render(data) {
       var land = (data && data.land) || [];
       if (data.modell && data.modell.eos_etterslep_dager != null) EOS = data.modell.eos_etterslep_dager;
@@ -423,6 +432,9 @@
       setTxt("nt-ukjent", mo.ukjent_margin_dager);
       setTxt("nt-ikkeeu", mo.ikke_eu_margin_dager);
       tick();
+      requestAnimationFrame(function () {
+        requestAnimationFrame(scrollToHash);
+      });
     }
 
     fetch("/data/nedtelling.json", { cache: "no-store" })
@@ -433,6 +445,7 @@
       })
       .catch(function () { document.getElementById("nt-est").textContent = "Kunne ikke laste data/nedtelling.json."; });
     setInterval(tick, 30000);
+    window.addEventListener("hashchange", scrollToHash);
   })();
   </script>
 <script data-goatcounter="https://fsdnorge.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
