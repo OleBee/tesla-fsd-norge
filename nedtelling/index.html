@@ -339,7 +339,13 @@
       if (!raw) return;
       var aliases = { metode: "metode", method: "metode" };
       var el = document.getElementById(aliases[raw] || raw);
-      if (el) el.scrollIntoView({ block: "start", behavior: "auto" });
+      if (!el) return;
+      /* site.css har scroll-behavior: smooth; auto følger CSS, så vi tvinger hopp */
+      var root = document.documentElement;
+      var prev = root.style.scrollBehavior;
+      root.style.scrollBehavior = "auto";
+      el.scrollIntoView({ block: "start", behavior: "instant" });
+      root.style.scrollBehavior = prev;
     }
 
     function render(data) {
@@ -432,6 +438,7 @@
       setTxt("nt-ukjent", mo.ukjent_margin_dager);
       setTxt("nt-ikkeeu", mo.ikke_eu_margin_dager);
       tick();
+      scrollToHash();
       requestAnimationFrame(function () {
         requestAnimationFrame(scrollToHash);
       });
