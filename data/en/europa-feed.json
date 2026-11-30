@@ -343,6 +343,12 @@
       "title": "TCMV discusses the Netherlands’ Article 39 case – no vote",
       "summary": "TCMV (the EU’s Technical Committee on Motor Vehicles) discussed the Netherlands’ application under Article 39, the EU exemption procedure in framework regulation 2018/858, on 30 June 2026. There was no vote. Norway took part without voting rights.",
       "why_it_matters": "The first realistic chance of a vote was then expected in the autumn. The EU document archive CIRCABC confirms a meeting on 6 October, but not necessarily a vote."
+    },
+    "kommisjonen-utkast-tcmv-desember-2026-11-30": {
+      "title": "European Commission is preparing a draft Tesla FSD decision, likely for TCMV in December",
+      "summary": "The European Commission is now preparing a draft implementing decision on Tesla’s FSD Supervised, which is likely to be submitted to TCMV, the EU’s Technical Committee on Motor Vehicles, in December. That is what a reply letter signed by Mark Nicklas, head of the Commission’s automotive and mobility industries unit, says. A photograph of the letter was shared on X on 30 November by @Tslachan: https://x.com/Tslachan/status/2127354407830597791. The letter is undated and has not been published officially, and we have not seen the original. It is a standard reply: the Commission writes that it cannot send individual answers because of the large number of questions on the subject.",
+      "why_it_matters": "This is the clearest confirmation so far that the case is heading to the committee in December. On the draft agenda for the TCMV meeting on 15 December, the Tesla case is item 4, with a possible vote. The procedure is an Article 39 authorisation under the type-approval regulation, which makes it possible to approve systems that are not fully compatible with the current rules, here UN Regulation 171 on driver assistance systems, if an equivalent level of safety can be shown. The letter says all parties have acknowledged that modifications to the system are needed to address some safety-related concerns, and that on 10 November the Netherlands submitted a list of those changes to the Commission and the member states. That is part of the process towards a possible vote, not a yes. Whether the committee will actually vote is still unconfirmed. FSD Supervised is still not approved for ordinary owners in Norway.",
+      "norsk_sha": "92d6edd1b31c"
     }
   }
 }
