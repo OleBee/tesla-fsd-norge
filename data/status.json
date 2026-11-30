@@ -1,8 +1,8 @@
 {
   "sist_sjekket": "2026-11-30",
   "sist_sjekket_nb": "30. november 2026",
-  "sist_oppdatert_iso": "2026-11-30T13:15:00+01:00",
-  "sist_oppdatert_nb": "30. november 2026 kl. 13.15",
+  "sist_oppdatert_iso": "2026-11-26T17:50:00+01:00",
+  "sist_oppdatert_nb": "26. november 2026 kl. 17.50",
   "svv_sist_oppdatert_nb": "29. oktober 2026",
   "norge_kundegodkjent": false,
   "norge_status": "Statens vegvesen åpner fortsatt ikke for vanlig kundekjøring, men er nå i dialog med Tesla om oppdateringer og hendelsesrapportering. Tesla Norge har lov til å teste med tre modifiserte biler – begrenset testing, ikke din bil. Etter at Finland sa ja, sa Vegvesenet til ITavisen 17. november at etaten fortsatt har tre forbehold: hender av rattet i tettbygde strøk, fartsmarginen på 10 prosent og hvordan Contextual Speed Adaptation virker når trafikken rundt kjører fortere enn fartsgrensen. Tyskland godtar den samme 10-prosentgrensen.",
@@ -84,7 +84,7 @@
     "oktober_godkjenning_prosent": 0,
     "etikett": "Sjanse for TCMV-ja 15. desember – mulig avstemning, ikke lovet",
     "sannsynlig_utfall": "ukjent",
-    "kommentar": "TCMV møtes tirsdag 15. desember 2026 kl. 10.00–15.00. Tesla Assisted Driving står som punkt 4 på utkastet til agenda, kl. 10.40–11.10, med mulig avstemning. Ifølge et svarbrev fra EU-kommisjonen, delt på X 30. november, lager Kommisjonen nå utkastet til gjennomføringsbeslutning som trolig blir lagt fram for komiteen i desember. Brevet er udatert og ikke lagt ut offisielt. Mulig avstemning er ikke et lovet ja: Komiteen kan også nøye seg med å drøfte saken videre. Tesla-sjef Elon Musk sa 21. oktober at han vil bli overrasket hvis et EU-ja tar lenger tid enn første kvartal 2027.",
+    "kommentar": "TCMV møtes tirsdag 15. desember 2026 kl. 10.00–15.00. Tesla Assisted Driving står som punkt 4 på utkastet til agenda, kl. 10.40–11.10, med mulig avstemning. Punktet gjelder Kommisjonens utkast til en gjennomføringsbeslutning som gir Nederland lov til å gi EU-typegodkjenning for systemet. Mulig avstemning er ikke et lovet ja: Komiteen kan også nøye seg med å drøfte saken videre. Tesla-sjef Elon Musk sa 21. oktober at han vil bli overrasket hvis et EU-ja tar lenger tid enn første kvartal 2027.",
     "neste_iso": "2026-12-15T10:00:00+01:00",
     "neste_dato_nb": "15. desember 2026 – mulig avstemning",
     "neste_dato_er_anslag": false,
@@ -547,18 +547,8 @@
       ]
     },
     {
-      "dato": "2026-11-30",
-      "tekst": "Et svarbrev fra EU-kommisjonen, delt på X, sier at Kommisjonen nå lager et utkast til gjennomføringsbeslutning om Teslas FSD Supervised som trolig blir lagt fram for TCMV i desember. Nederland sendte 10. november inn en liste over endringer etter noen sikkerhetsrelaterte bekymringer. Brevet er udatert og ikke lagt ut offisielt.",
-      "fase": "passert",
-      "kilde": "https://x.com/Tslachan/status/2127354407830597791",
-      "kilder": [
-        "https://x.com/Tslachan/status/2127354407830597791",
-        "https://ec.europa.eu/transparency/comitology-register/screen/documents/119538/1"
-      ]
-    },
-    {
       "dato": "2026-12-15",
-      "tekst": "TCMV, EUs tekniske komité for motorvogner, har sitt 120. møte 15. desember kl. 10.00–15.00. Nederlands artikkel 39-sak om Tesla Assisted Driving, tidligere FSD Supervised, er punkt 4 på utkastet til agenda, med mulig avstemning. EU-kommisjonen lager nå utkastet til gjennomføringsbeslutning, ifølge et svarbrev delt 30. november. Det er ikke et lovet ja.",
+      "tekst": "TCMV, EUs tekniske komité for motorvogner, har sitt 120. møte 15. desember kl. 10.00–15.00. Nederlands artikkel 39-sak om Tesla Assisted Driving, tidligere FSD Supervised, er punkt 4 på utkastet til agenda, med mulig avstemning. Det er ikke et lovet ja.",
       "fase": "neste",
       "etikett": "Mulig avstemning",
       "kilde": "https://ec.europa.eu/transparency/comitology-register/screen/documents/119538/1",
@@ -566,8 +556,7 @@
         "https://ec.europa.eu/transparency/comitology-register/screen/documents/119538/1",
         "https://ec.europa.eu/transparency/comitology-register/core/api/integration/ers/556176/119538/1/attachment",
         "https://www.aol.com/articles/eu-postpones-discussion-approve-teslas-084108000.html",
-        "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/",
-        "https://x.com/Tslachan/status/2127354407830597791"
+        "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/"
       ]
     },
     {
