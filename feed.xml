@@ -6,12 +6,19 @@
     <atom:link href="https://tadnorge.no/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Uoffisiell statusside som følger godkjenningen av Tesla FSD Supervised (Tesla Assisted Driving) i Norge og EU. Nyheter med kilder fra Statens vegvesen, RDW, TCMV og EU.</description>
     <language>nb-NO</language>
-    <lastBuildDate>Sat, 28 Nov 2026 06:29:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 10:49:49 GMT</lastBuildDate>
     <image>
       <url>https://tadnorge.no/favicon-192.png</url>
       <title>TAD Norge – siste nytt om Tesla FSD i Norge og EU</title>
       <link>https://tadnorge.no/</link>
     </image>
+    <item>
+      <title>EU-kommisjonen lager utkast til FSD-vedtak som trolig går til TCMV i desember</title>
+      <link>https://tadnorge.no/#kommisjonen-utkast-tcmv-desember-2026-11-30</link>
+      <guid isPermaLink="false">kommisjonen-utkast-tcmv-desember-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 10:49:49 GMT</pubDate>
+      <description>&lt;p&gt;EU-kommisjonen lager nå et utkast til gjennomføringsbeslutning om Teslas FSD Supervised, som trolig blir lagt fram for TCMV, EUs tekniske komité for motorvogner, i desember. Det står i et svarbrev signert Mark Nicklas, avdelingsleder for bil- og mobilitetsindustri i EU-kommisjonen. Et bilde av brevet ble delt på X 30. november av @Tslachan: https://x.com/Tslachan/status/2127354407830597791. Brevet er udatert og ikke lagt ut offisielt, og vi har ikke sett originalen. Det er et standardsvar: Kommisjonen skriver at den ikke kan sende individuelle svar fordi den har fått så mange spørsmål om saken.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Hvorfor det betyr noe:&lt;/strong&gt; Det er den tydeligste bekreftelsen hittil på at saken går mot komiteen i desember. I utkastet til agenda for TCMV-møtet 15. desember står Tesla-saken som punkt 4, med mulig avstemning. Saken gjelder en godkjenning etter artikkel 39 i typegodkjenningsforordningen, som gjør det mulig å godkjenne systemer som ikke er fullt forenlige med dagens regelverk, her FN-regulativ 171 om førerstøttesystemer, dersom tilsvarende sikkerhetsnivå kan dokumenteres. I brevet heter det at alle parter har erkjent at det trengs endringer i systemet for å møte noen sikkerhetsrelaterte bekymringer, og at Nederland 10. november sendte inn en liste over slike endringer til Kommisjonen og medlemslandene. Det er en del av prosessen fram mot en mulig avstemning, ikke et ja. Om komiteen faktisk stemmer, er fortsatt ikke bekreftet. FSD Supervised er fortsatt ikke godkjent for vanlige eiere i Norge.&lt;/p&gt;&lt;p&gt;Kilde: &lt;a href="https://x.com/Tslachan/status/2127354407830597791"&gt;https://x.com/Tslachan/status/2127354407830597791&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>RDW: ingen relevante hendelser med Tesla Assisted Driving siden godkjenningen</title>
       <link>https://tadnorge.no/#bnr-rdw-ingen-relevante-hendelser-2026-11-28</link>
