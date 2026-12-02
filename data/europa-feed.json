@@ -1,5 +1,5 @@
 {
-  "updated_iso": "2026-11-30T11:49:49+01:00",
+  "updated_iso": "2026-12-02T08:00:00+01:00",
   "standings": {
     "yes_countries": 12,
     "eu_population_pct": 28.6,
@@ -9,6 +9,28 @@
     "next_tcmv_certainty": "15. desember kl. 10.00–15.00 (utkast til agenda), mulig avstemning"
   },
   "items": [
+    {
+      "id": "etsc-imot-tcmv-ja-2026-12-02",
+      "iso": "2026-12-02T08:00:00+01:00",
+      "source": "etsc",
+      "title": "Trafikksikkerhetsrådet ETSC vil ikke ha EU-ja til FSD i desember",
+      "summary": "Det europeiske trafikksikkerhetsrådet ETSC går imot at EU godkjenner Tesla Assisted Driving, tidligere FSD Supervised, gjennom unntaksregelen i artikkel 39. I en spørsmål-og-svar-tekst publisert 1. desember skriver ETSC at saken heller bør avgjøres i FN-regulativ 171 gjennom UNECE, FNs økonomiske kommisjon for Europa. Organisasjonen mener også at fartsmarginen på 10 prosent bryter regulativet. Ifølge ETSC har Sverige, med støtte fra Norge og Finland, tatt opp bekymringer om at systemet kan kjøre for fort.",
+      "why_it_matters": "ETSC er en interesseorganisasjon og har ingen stemme i TCMV, EUs tekniske komité for motorvogner. Komiteen møtes 15. desember med en mulig avstemning på agendaen. Kritikken er heller ikke ny: ETSC var også imot unntaket for Fords BlueCruise. Motsvaret ligger i erfaringene. Den nederlandske godkjenningsmyndigheten RDW har ikke fått melding om relevante hendelser siden godkjenningen 10. april, og tolv EU-land tillater allerede systemet på egne veier. ETSC skriver selv at kommisjonen i praksis bare legger slike forslag fram til avstemning når den venter flertall. Verdt å merke seg for norske lesere: ETSC nevner Norge blant landene som har uttrykt bekymring om fart. Systemet er fortsatt ikke godkjent for vanlige eiere i Norge.",
+      "url": "https://etsc.eu/qa-eu-approval-of-tesla-assisted-driving-formerly-tesla-fsd/",
+      "sources": [
+        "https://etsc.eu/qa-eu-approval-of-tesla-assisted-driving-formerly-tesla-fsd/",
+        "https://www.bnr.nl/nieuws/mobiliteit/10616312/rdw-geen-relevante-incidenten-met-tesla-s-rijassistent",
+        "https://ec.europa.eu/transparency/comitology-register/screen/documents/119538/1"
+      ],
+      "tags": [
+        "etsc",
+        "eu",
+        "tcmv",
+        "artikkel-39",
+        "tad",
+        "news"
+      ]
+    },
     {
       "id": "kommisjonen-utkast-tcmv-desember-2026-11-30",
       "iso": "2026-11-30T11:49:49+01:00",

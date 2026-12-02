@@ -1,6 +1,12 @@
 {
   "_om": "Engelsk tekst for /en/. Fakta, datoer, kilder og bilder hentes fra data/europa-feed.json; her ligger bare oversatt tekst per sak (id). Se scripts/validate_engelsk.py.",
   "items": {
+    "etsc-imot-tcmv-ja-2026-12-02": {
+      "title": "Road safety group ETSC opposes an EU yes to Tesla Assisted Driving in December",
+      "summary": "The European Transport Safety Council (ETSC) opposes EU authorisation of Tesla Assisted Driving, formerly FSD Supervised, under the Article 39 exemption procedure. In a Q&A published on 1 December, ETSC argues that the question should instead be settled within UN Regulation 171 through the UNECE, the UN Economic Commission for Europe. The organisation also says the 10 per cent speed margin breaches the regulation. According to ETSC, Sweden, supported by Norway and Finland, has raised concerns that the system can exceed speed limits.",
+      "why_it_matters": "ETSC is an advocacy group and has no vote in TCMV, the EU’s Technical Committee on Motor Vehicles. The committee meets on 15 December with a possible vote on the agenda. Nor is the criticism new: ETSC also objected to the exemption for Ford’s BlueCruise. The answer lies in the track record. The Dutch approval authority RDW has received no reports of relevant incidents since it approved the system on 10 April, and twelve EU countries already allow it on their roads. ETSC itself writes that, in practice, the Commission only puts such proposals to a vote when it expects a majority. Worth noting for Norwegian readers: ETSC names Norway among the countries that have raised concerns about speeding. The system is still not approved for ordinary owners in Norway.",
+      "norsk_sha": "ba7cb7ac5eb3"
+    },
     "bnr-rdw-ingen-relevante-hendelser-2026-11-28": {
       "title": "RDW: no relevant incidents with Tesla Assisted Driving since approval",
       "summary": "The Dutch approval authority RDW has received no reports of relevant incidents since it approved Tesla’s Full Self-Driving (Supervised), now called Tesla Assisted Driving. That is what RDW told BNR Nieuwsradio on Saturday. “Tesla implemented the system’s name change on its own initiative,” BNR writes (our translation).",

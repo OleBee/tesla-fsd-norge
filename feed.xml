@@ -6,12 +6,19 @@
     <atom:link href="https://tadnorge.no/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Uoffisiell statusside som følger godkjenningen av Tesla FSD Supervised (Tesla Assisted Driving) i Norge og EU. Nyheter med kilder fra Statens vegvesen, RDW, TCMV og EU.</description>
     <language>nb-NO</language>
-    <lastBuildDate>Mon, 30 Nov 2026 10:49:49 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:00:00 GMT</lastBuildDate>
     <image>
       <url>https://tadnorge.no/favicon-192.png</url>
       <title>TAD Norge – siste nytt om Tesla FSD i Norge og EU</title>
       <link>https://tadnorge.no/</link>
     </image>
+    <item>
+      <title>Trafikksikkerhetsrådet ETSC vil ikke ha EU-ja til FSD i desember</title>
+      <link>https://tadnorge.no/#etsc-imot-tcmv-ja-2026-12-02</link>
+      <guid isPermaLink="false">etsc-imot-tcmv-ja-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 07:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Det europeiske trafikksikkerhetsrådet ETSC går imot at EU godkjenner Tesla Assisted Driving, tidligere FSD Supervised, gjennom unntaksregelen i artikkel 39. I en spørsmål-og-svar-tekst publisert 1. desember skriver ETSC at saken heller bør avgjøres i FN-regulativ 171 gjennom UNECE, FNs økonomiske kommisjon for Europa. Organisasjonen mener også at fartsmarginen på 10 prosent bryter regulativet. Ifølge ETSC har Sverige, med støtte fra Norge og Finland, tatt opp bekymringer om at systemet kan kjøre for fort.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Hvorfor det betyr noe:&lt;/strong&gt; ETSC er en interesseorganisasjon og har ingen stemme i TCMV, EUs tekniske komité for motorvogner. Komiteen møtes 15. desember med en mulig avstemning på agendaen. Kritikken er heller ikke ny: ETSC var også imot unntaket for Fords BlueCruise. Motsvaret ligger i erfaringene. Den nederlandske godkjenningsmyndigheten RDW har ikke fått melding om relevante hendelser siden godkjenningen 10. april, og tolv EU-land tillater allerede systemet på egne veier. ETSC skriver selv at kommisjonen i praksis bare legger slike forslag fram til avstemning når den venter flertall. Verdt å merke seg for norske lesere: ETSC nevner Norge blant landene som har uttrykt bekymring om fart. Systemet er fortsatt ikke godkjent for vanlige eiere i Norge.&lt;/p&gt;&lt;p&gt;Kilde: &lt;a href="https://etsc.eu/qa-eu-approval-of-tesla-assisted-driving-formerly-tesla-fsd/"&gt;https://etsc.eu/qa-eu-approval-of-tesla-assisted-driving-formerly-tesla-fsd/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>EU-kommisjonen lager utkast til FSD-vedtak som trolig går til TCMV i desember</title>
       <link>https://tadnorge.no/#kommisjonen-utkast-tcmv-desember-2026-11-30</link>
