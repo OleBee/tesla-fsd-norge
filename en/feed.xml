@@ -6,12 +6,25 @@
     <atom:link href="https://tadnorge.no/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Unofficial status site following the approval of Tesla FSD Supervised (Tesla Assisted Driving) in Norway and the EU. News sourced from the Norwegian Public Roads Administration (Statens vegvesen), RDW, TCMV and the EU.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 09:54:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 22:15:00 GMT</lastBuildDate>
     <image>
       <url>https://tadnorge.no/favicon-192.png</url>
       <title>TAD Norge – latest news on Tesla FSD in Norway and the EU</title>
       <link>https://tadnorge.no/en/</link>
     </image>
+    <item>
+      <title>Musk: Tesla will probably get an EU yes for FSD in December – a vote is not confirmed</title>
+      <link>https://tadnorge.no/en/#musk-aksjonaermote-eu-ja-desember-2026-12-03</link>
+      <guid isPermaLink="false">musk-aksjonaermote-eu-ja-desember-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 22:15:00 GMT</pubDate>
+      <description>&lt;p&gt;Tesla CEO Elon Musk said at Tesla’s shareholder meeting on Thursday 3 December that Tesla will probably get approval for FSD in Europe this month. “Fingers crossed, but we think we’ll probably get approval in Europe, so EU-wide approval for FSD and approval in China this month if, you know, hopefully.” Musk also said that 1.7 million customers now pay for FSD. The quotes come from a video clip of the meeting. The account Tesla Owners Silicon Valley posted it on X on 3 December and writes that the video is from Tesla. We have not seen the full recording.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; This is Musk’s expectation, not a decision. The case on Tesla Assisted Driving, as FSD Supervised is called in Europe, is on the draft agenda for the meeting of TCMV, the EU’s technical committee for motor vehicles, on 15 December. The item is marked “with possible vote”. It is not confirmed that the committee will vote. It may also just discuss the case further. A yes needs at least 15 of the 27 EU countries, and together they must have at least 65 per cent of the EU population. Today twelve countries have approved the system on their own. Together they have 28.6 per cent of the EU population, by our estimate. How the countries will vote in the committee is not known.
+
+Musk also said that FSD Supervised is seven times safer than driving fully manually. That is his and Tesla’s own figure, not an independent measurement.
+
+On 21 October Musk said he would be surprised if an EU yes took longer than the first quarter of 2027. Now he points to December. TCMV discussed the case in June and October without voting.
+
+Norway has no vote in TCMV. Statens vegvesen, the Norwegian Public Roads Administration, has not approved FSD Supervised for ordinary owners, and no date has been given. It is the wait in Norway that is the problem, not the technology.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://x.com/teslaownersSV/status/2128606593352634449"&gt;https://x.com/teslaownersSV/status/2128606593352634449&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Norway’s roads authority: Next EU meeting is 15 December – Norway still has no date</title>
       <link>https://tadnorge.no/en/#svv-ingen-dato-for-norge-2026-12-03</link>
