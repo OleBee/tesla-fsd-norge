@@ -1,5 +1,5 @@
 {
-  "updated_iso": "2026-12-03T08:00:00+01:00",
+  "updated_iso": "2026-12-03T10:45:00+01:00",
   "standings": {
     "yes_countries": 12,
     "eu_population_pct": 28.6,
@@ -9,6 +9,28 @@
     "next_tcmv_certainty": "15. desember kl. 10.00–15.00 (utkast til agenda), mulig avstemning"
   },
   "items": [
+    {
+      "id": "svv-teslaside-15-desember-hendelsesrapport-2026-12-03",
+      "iso": "2026-12-03T10:34:00+01:00",
+      "source": "svv",
+      "title": "Vegvesenet oppdaterer Teslasiden: neste TCMV-møte er 15. desember, hendelsesrapporter mangler",
+      "summary": "Statens vegvesen har oppdatert informasjonssiden om avanserte førerstøttesystemer. Feltet «Sist oppdatert» er flyttet til 3. desember 2026. Det er første gang siden 29. oktober at datoen er endret.\n\nPå siden slår etaten fast statusen i TCMV, EUs tekniske komité for motorvogner. Under overskriften «Status i den pågående prosessen» står det nå: «EU-landene har ennå ikke stemt over Tesla Assistert Kjøring i TCMV. Neste møte er 15. desember 2026, men det er foreløpig ikke avklart om det blir en avstemning i dette møtet.» Tidligere skrev etaten: «Neste møte er i desember 2026, men det er fortsatt ikke bestemt om det vil foregå en avstemning.» Setningen om at det ikke ble avstemning i TCMV-møtet 6. oktober er tatt ut.\n\nStatens vegvesen skriver fortsatt at etaten er i dialog med Tesla om oppdateringer og hendelsesrapportering. Rett etter følger en ny setning: «Vi har så langt ikke mottatt de nødvendige hendelsesrapporteringene om kjøring i Norge.» Siden sier ikke hva de nødvendige rapportene dekker eller hva det betyr for en norsk godkjenning.\n\nResten av siden er uendret. Tesla Assistert Kjøring, som FSD Supervised heter i Europa, er fortsatt ikke godkjent for vanlige eiere i Norge. Vegvesenet vurderer ikke en tidligere innføring så lenge systemet ikke oppfyller FN-regulativ 171.",
+      "why_it_matters": "Norge henger etter. Tolv EU-land har allerede sagt ja nasjonalt. Vegvesenet vurderer fortsatt ingen tidligere innføring så lenge FN-regulativ 171 ikke er oppfylt og åpner ikke for vanlig kundekjøring. Den nye setningen om hendelsesrapporteringene forklarer ikke ventingen. Etaten sier bare at den så langt ikke har mottatt det den kaller de nødvendige rapportene om kjøring i Norge, og at den er i dialog med Tesla. I Nederland, der vanlige eiere allerede kjører med systemet, sa den nederlandske godkjenningsmyndigheten RDW 28. november at det ikke er registrert relevante hendelser siden godkjenningen.\n\nVegvesenet skriver nå 15. desember på siden sin. Det endrer ikke det vi allerede visste: TCMV møtes den dagen, og utkastet til agenda åpner for avstemning. EU-kommisjonen lager utkastet til gjennomføringsbeslutning som trolig går til komiteen i desember. Vegvesenet understreker likevel at det ikke er avklart om det blir avstemning i møtet. Et EU-ja gir uansett ikke automatisk norsk kundegodkjenning. Etaten må følge opp etter EØS-avtalen og har ikke gitt noen tidslinje.",
+      "url": "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/",
+      "sources": [
+        "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/",
+        "https://www.bnr.nl/nieuws/mobiliteit/10616312/rdw-geen-relevante-incidenten-met-tesla-s-rijassistent",
+        "https://ec.europa.eu/transparency/comitology-register/screen/documents/119538/1",
+        "https://x.com/Tslachan/status/2127354407830597791"
+      ],
+      "tags": [
+        "svv",
+        "norge",
+        "tcmv",
+        "tad",
+        "news"
+      ]
+    },
     {
       "id": "rdw-tad-v14-3-godkjent-2026-12-03",
       "iso": "2026-12-03T08:00:00+01:00",

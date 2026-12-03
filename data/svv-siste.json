@@ -1,12 +1,12 @@
 {
-  "sjekket_iso": "2026-12-03T08:00:00+01:00",
-  "svv_sist_oppdatert_nb": "29. oktober 2026",
+  "sjekket_iso": "2026-12-03T10:45:00+01:00",
+  "svv_sist_oppdatert_nb": "3. desember 2026",
   "url": "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/",
   "materiell_endring": true,
   "status": "oppdatert",
-  "sammendrag": "Siden er skrevet om og merket «Sist oppdatert: 29. oktober 2026». SVV kaller systemet «Tesla Assistert Kjøring (tidligere Tesla FSD)». SVV er «i dialog med Tesla om oppdateringer og hendelsesrapportering» og skriver at «norske myndigheter er positive til ny kjøretøyteknologi». Dagens regelverk hindrer ikke funksjoner som ikke innebærer å ta hendene av rattet. Tesla har endret navn, moderert markedsføringen og gått bort fra unntaket om maksimal sideveis akselerasjon; SVV venter også bedre tilpasning til fartsgrensene. Neste TCMV-møte er i desember 2026, men det er ikke bestemt om det blir avstemning. Siden har senere fått en ny setning om fart: Tesla har justert systemet slik at fartstilpasningen kommer nærmere kravene, og føreren kan nå stille inn en margin på høyst 10 prosent over fartsgrensen (tidligere 50 prosent). Datoen «Sist oppdatert» er ikke flyttet.",
-  "betydning_for_eiere": "Fortsatt ikke kundegodkjent. SVV vurderer ingen tidligere norsk innføring så lenge systemet ikke oppfyller FN Reg. 171, men er nå i dialog med Tesla. Tesla Norge tester med tre modifiserte biler. Kundedemoer er ikke tillatt før Tesla leverer nytt informasjonsmateriale.",
+  "sammendrag": "Siden er merket «Sist oppdatert: 3. desember 2026» (tidsstempel 3. desember 2026 kl. 10.34). Vegvesenet skriver nå at neste TCMV-møte er 15. desember 2026, men at det foreløpig ikke er avklart om det blir avstemning i møtet. Setningen om at det ikke ble avstemning 6. oktober er tatt ut. Ny setning: «Vi har så langt ikke mottatt de nødvendige hendelsesrapporteringene om kjøring i Norge.» Etaten er fortsatt i dialog med Tesla om oppdateringer og hendelsesrapportering. Resten er uendret: fartsmargin på 10 prosent, tre testbiler, kundedemo ikke tillatt, ingen tidligere norsk innføring så lenge FN-regulativ 171 ikke er oppfylt.",
+  "betydning_for_eiere": "Fortsatt ikke kundegodkjent. Vegvesenet vurderer ingen tidligere norsk innføring så lenge systemet ikke oppfyller FN-regulativ 171. Etaten er i dialog med Tesla og skriver at den så langt ikke har mottatt de nødvendige hendelsesrapporteringene om kjøring i Norge. Tesla Norge tester med tre modifiserte biler. Kundedemoer er ikke tillatt før Tesla leverer nytt informasjonsmateriale.",
   "norge_kundegodkjent": false,
-  "svv_oppdatering_nb": "29. oktober 2026",
-  "svv_oppdatering_tittel": "Vegvesenet bekrefter: fartsmarginen er kuttet til 10 prosent"
+  "svv_oppdatering_nb": "3. desember 2026",
+  "svv_oppdatering_tittel": "Vegvesenet oppdaterer Teslasiden: neste TCMV-møte er 15. desember, hendelsesrapporter mangler"
 }
