@@ -6,12 +6,19 @@
     <atom:link href="https://tadnorge.no/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Unofficial status site following the approval of Tesla FSD Supervised (Tesla Assisted Driving) in Norway and the EU. News sourced from the Norwegian Public Roads Administration (Statens vegvesen), RDW, TCMV and the EU.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:00:00 GMT</lastBuildDate>
     <image>
       <url>https://tadnorge.no/favicon-192.png</url>
       <title>TAD Norge – latest news on Tesla FSD in Norway and the EU</title>
       <link>https://tadnorge.no/en/</link>
     </image>
+    <item>
+      <title>RDW has approved Tesla Assisted Driving v14.3 – no confirmed rollout in Europe yet</title>
+      <link>https://tadnorge.no/en/#rdw-tad-v14-3-godkjent-2026-12-03</link>
+      <guid isPermaLink="false">rdw-tad-v14-3-godkjent-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 07:00:00 GMT</pubDate>
+      <description>&lt;p&gt;The Dutch approval authority RDW has approved version 14.3 of Tesla Assisted Driving (TAD), formerly FSD Supervised. “The latest TAD version we approved is software 14.3,” RDW wrote in an email to Tesla owner Antonio Lopez, who shared it on X on 1 December. Tesla itself decides when the update is sent over the air to cars. On Wednesday 2 December a Dutch owner posted on X that v14.3.13 had arrived on his car. The same evening he deleted the post and said the picture was not from his own car. According to X accounts that track the rollout, no other owners have reported the update, and European owners are still on v14.2.2.7.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Version 14.3 is a big step. According to Tesla’s own release notes, a rewritten AI compiler gives 20 per cent faster reaction times, and a new vision encoder should make the system better in rare situations and poor visibility, and better at reading traffic signs. Those are Tesla’s figures, not an independent test. In the email, RDW points to a notice from 16 November about an approved update for cars with HW4 hardware or newer. There the authority says it tested the changes itself on a test track and on public roads and found no adverse or unintended effects. That update also brings earlier warnings when the driver is not paying attention, and requires hands on the wheel above 130 km/h. RDW says every software update has to be assessed separately, because TAD is not a regular type approval. As we read it, v15 will also have to go through RDW before it can come to Europe. The checks are strict, but they are not stopping the improvements. While owners in twelve EU countries wait for a better version, Norwegian owners still cannot use the system at all. The next chance is the meeting of TCMV, the EU’s Technical Committee on Motor Vehicles, on 15 December, where the item is on the agenda with a possible vote. That is not a promised yes.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://x.com/antlopang/status/2127845946809807044"&gt;https://x.com/antlopang/status/2127845946809807044&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Road safety group ETSC opposes an EU yes to Tesla Assisted Driving in December</title>
       <link>https://tadnorge.no/en/#etsc-imot-tcmv-ja-2026-12-02</link>

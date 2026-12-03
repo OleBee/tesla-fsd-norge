@@ -1,5 +1,5 @@
 {
-  "updated_iso": "2026-12-02T08:00:00+01:00",
+  "updated_iso": "2026-12-03T08:00:00+01:00",
   "standings": {
     "yes_countries": 12,
     "eu_population_pct": 28.6,
@@ -9,6 +9,30 @@
     "next_tcmv_certainty": "15. desember kl. 10.00–15.00 (utkast til agenda), mulig avstemning"
   },
   "items": [
+    {
+      "id": "rdw-tad-v14-3-godkjent-2026-12-03",
+      "iso": "2026-12-03T08:00:00+01:00",
+      "source": "rdw",
+      "title": "RDW har godkjent Tesla Assisted Driving v14.3 – utrullingen i Europa er ikke bekreftet",
+      "summary": "Den nederlandske godkjenningsmyndigheten RDW har godkjent versjon 14.3 av Tesla Assisted Driving (TAD), tidligere FSD Supervised. «The latest TAD version we approved is software 14.3», skriver RDW i en e-post til Tesla-eieren Antonio Lopez, som delte den på X 1. desember. På norsk: Den nyeste TAD-versjonen RDW har godkjent, er programvare 14.3. Tesla bestemmer selv når oppdateringen sendes trådløst ut til bilene. Onsdag 2. desember meldte en nederlandsk eier på X at v14.3.13 hadde kommet til bilen hans. Samme kveld slettet han innlegget og skrev at bildet ikke var fra hans egen bil. Ifølge kontoer på X som følger utrullingen, har ingen andre eiere meldt om oppdateringen, og europeiske eiere kjører fortsatt v14.2.2.7.",
+      "why_it_matters": "Versjon 14.3 er et stort steg. Ifølge Teslas egne versjonsnotater gir en ny utgave av KI-kompilatoren 20 prosent raskere reaksjonstid, og en ny bildekoder skal gjøre systemet bedre i sjeldne situasjoner og dårlig sikt, og flinkere til å lese trafikkskilt. Det er Teslas tall, ikke en uavhengig test. I e-posten viser RDW til en melding fra 16. november om en godkjent oppdatering for biler med maskinvaren HW4 og nyere. Der skriver myndigheten at den selv testet endringene på testbane og offentlig vei, uten å finne negative eller utilsiktede virkninger. Den oppdateringen gir også tidligere varsler når føreren ikke følger med, og krav om hendene på rattet over 130 km/t. RDW skriver at hver programvareoppdatering må vurderes for seg, fordi TAD ikke er en vanlig typegodkjenning. Slik vi leser det, må også v15 gjennom RDW før den kan komme til Europa. Kontrollen er streng, men den stopper ikke forbedringene. Mens eiere i tolv EU-land venter på en bedre versjon, kan norske eiere fortsatt ikke bruke systemet i det hele tatt. Neste sjanse er møtet i TCMV, EUs tekniske komité for motorvogner, 15. desember. Der står saken på agendaen med mulig avstemning. Det er ikke et lovet ja.",
+      "url": "https://x.com/antlopang/status/2127845946809807044",
+      "sources": [
+        "https://x.com/antlopang/status/2127845946809807044",
+        "https://www.rdw.nl/over-rdw/nieuws/2026/tesla-rijhulpsysteem-krijgt-update",
+        "https://x.com/TheYAdventures/status/2128225185153040850",
+        "https://x.com/EFIEBER_ANDRE/status/2128279292262142453",
+        "https://ec.europa.eu/transparency/comitology-register/screen/documents/119538/1"
+      ],
+      "tags": [
+        "rdw",
+        "nederland",
+        "programvare",
+        "v14-3",
+        "tad",
+        "news"
+      ]
+    },
     {
       "id": "etsc-imot-tcmv-ja-2026-12-02",
       "iso": "2026-12-02T08:00:00+01:00",
