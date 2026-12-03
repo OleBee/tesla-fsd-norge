@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/site.css?v=ff0f6e7b">
+  <link rel="stylesheet" href="/site.css?v=e3b73ecd">
   <link rel="stylesheet" href="/mobil-meny.css?v=2e9c079a">
 </head>
 <body>
@@ -161,8 +161,8 @@
             <p class="cd-done" id="tcmv-done" hidden>Den anslåtte datoen er passert</p>
           </div>
 
-          <div class="stat-card" id="kort-tcmv" data-prosent="0">
-            <div class="stat-pct"><span id="tcmv-tall">0</span><span class="pct">%</span></div>
+          <div class="stat-card usikker" id="kort-tcmv">
+            <div class="stat-pct"><span id="tcmv-tall">Usikkert</span><span class="pct" hidden>%</span></div>
             <p class="stat-label" id="tcmv-etikett">Sjanse for TCMV-ja 15. desember – mulig avstemning, ikke lovet</p>
             <div class="stat-bar" aria-hidden="true"><div class="stat-bar-fill gradient" id="tcmv-fyll"></div></div>
           </div>
@@ -311,6 +311,39 @@
       el.style.width = Math.min(100, Math.max(0, pct)) + "%";
     }
 
+    function isFiniteNumber(v) {
+      return typeof v === "number" && isFinite(v);
+    }
+
+    function setChance(cardId, tallId, fillId, pct) {
+      var card = document.getElementById(cardId);
+      var tall = document.getElementById(tallId);
+      var pctMark = card ? card.querySelector(".stat-pct > .pct") : null;
+      if (isFiniteNumber(pct)) {
+        if (tall) tall.textContent = String(pct);
+        if (pctMark) pctMark.hidden = false;
+        if (card) {
+          card.setAttribute("data-prosent", String(pct));
+          card.classList.remove("usikker");
+        }
+        setBar(document.getElementById(fillId), pct);
+      } else {
+        if (tall) tall.textContent = "Usikkert";
+        if (pctMark) pctMark.hidden = true;
+        if (card) {
+          card.removeAttribute("data-prosent");
+          card.classList.add("usikker");
+        }
+        setBar(document.getElementById(fillId), 0);
+      }
+    }
+
+    function tcmvSjanse(tm) {
+      if (!tm) return null;
+      if (Object.prototype.hasOwnProperty.call(tm, "sjanse_prosent")) return tm.sjanse_prosent;
+      return tm.oktober_godkjenning_prosent;
+    }
+
     function setText(id, text) {
       var el = document.getElementById(id);
       if (el && text != null && text !== "") el.textContent = text;
@@ -450,10 +483,8 @@
       if (!data) return;
 
       var nm = data.norge_denne_maneden || {};
-      if (nm.prosent != null) {
-        setText("norge-tall", String(nm.prosent));
-        document.getElementById("kort-norge").setAttribute("data-prosent", String(nm.prosent));
-        setBar(document.getElementById("norge-fyll"), nm.prosent);
+      if (Object.prototype.hasOwnProperty.call(nm, "prosent")) {
+        setChance("kort-norge", "norge-tall", "norge-fyll", nm.prosent);
       }
       if (nm.etikett) setText("norge-etikett", nm.etikett);
 
@@ -462,11 +493,7 @@
       else if (tm.neste_dato) state.tcmvIso = tm.neste_dato + "T10:00:00+02:00";
       if (tm.neste_dato_nb) setText("tcmv-dato", tm.neste_dato_nb);
       else if (tm.neste_dato) setText("tcmv-dato", fmtDate(tm.neste_dato));
-      if (tm.oktober_godkjenning_prosent != null) {
-        setText("tcmv-tall", String(tm.oktober_godkjenning_prosent));
-        document.getElementById("kort-tcmv").setAttribute("data-prosent", String(tm.oktober_godkjenning_prosent));
-        setBar(document.getElementById("tcmv-fyll"), tm.oktober_godkjenning_prosent);
-      }
+      setChance("kort-tcmv", "tcmv-tall", "tcmv-fyll", tcmvSjanse(tm));
       if (tm.etikett) setText("tcmv-etikett", tm.etikett);
       if (tm.kommentar) setText("tcmv-cd-note", tm.kommentar);
       if (tm.neste_dato_er_anslag) {
@@ -531,7 +558,7 @@
 
     /* Initial paint from embedded defaults, then hydrate */
     setBar(document.getElementById("norge-fyll"), 0);
-    setBar(document.getElementById("tcmv-fyll"), 0);
+    setChance("kort-tcmv", "tcmv-tall", "tcmv-fyll", null);
     setBar(document.getElementById("land-fyll"), (12 / 27) * 100);
     setBar(document.getElementById("bef-fyll"), 28.6);
     tick();
