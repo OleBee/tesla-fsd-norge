@@ -3,9 +3,9 @@
   "items": {
     "musk-aksjonaermote-eu-ja-desember-2026-12-03": {
       "title": "Musk: Tesla will probably get an EU yes for FSD in December – a vote is not confirmed",
-      "summary": "Elon Musk said at Tesla’s shareholder meeting on 3 December that Tesla will probably get approval for FSD in Europe this month. “Fingers crossed, but we think we’ll probably get approval in Europe, so EU-wide approval for FSD and approval in China this month if, you know, hopefully.”",
-      "why_it_matters": "This is Musk’s expectation, not a decision. TCMV, the EU’s technical committee for motor vehicles, meets on 15 December, with a possible vote. A yes needs at least 15 of the 27 EU countries and at least 65 per cent of the EU population. Today twelve countries have approved the system, with 28.6 per cent of the EU population by our estimate. Norway has still not approved FSD Supervised for ordinary owners.",
-      "norsk_sha": "4858bc612c02"
+      "summary": "Elon Musk said at Tesla’s shareholder meeting on 3 December: “Fingers crossed, but we think we’ll probably get approval in Europe, so EU-wide approval for FSD and approval in China this month if, you know, hopefully.”",
+      "why_it_matters": "This is Musk’s expectation, not a decision. TCMV, the EU’s technical committee for motor vehicles, meets on 15 December, with a possible vote. A yes needs 15 of 27 countries and 65 per cent of the EU population. Twelve countries with 28.6 per cent have approved, but not Norway.",
+      "norsk_sha": "f3e750db65cb"
     },
     "svv-ingen-dato-for-norge-2026-12-03": {
       "title": "Norway’s roads authority: Next EU meeting is 15 December – Norway still has no date",
