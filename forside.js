@@ -31,6 +31,7 @@
     anslagMot: "The countdown runs to our estimate, ",
     holdt: "The meeting has been held",
     s02Dato: "Late January 2027",
+    usikker: "Uncertain",
     desimal: "."
   } : {
     kilder: { svv: "SVV", circabc: "CIRCABC", "tcmv-vote": "TCMV-estimat", norway: "Norgesstatus", news: "Nyheter" },
@@ -53,6 +54,7 @@
     anslagMot: "Nedtellingen går mot vårt anslag, ",
     holdt: "Møtet er holdt",
     s02Dato: "Sent i januar 2027",
+    usikker: "Usikkert",
     desimal: ","
   };
   var SOURCE_LABEL = T.kilder;
@@ -146,6 +148,40 @@
   function setBar(el, pct) {
     if (!el) return;
     el.style.width = Math.min(100, Math.max(0, pct)) + "%";
+  }
+
+  function isFiniteNumber(v) {
+    return typeof v === "number" && isFinite(v);
+  }
+
+  /* Vis et tall bare når verdien faktisk er et tall. Manglende/null skal aldri bli «0 %». */
+  function setChance(cardId, tallId, fillId, pct) {
+    var card = document.getElementById(cardId);
+    var tall = document.getElementById(tallId);
+    var pctMark = card ? card.querySelector(".stat-pct > .pct") : null;
+    if (isFiniteNumber(pct)) {
+      if (tall) tall.textContent = String(pct);
+      if (pctMark) pctMark.hidden = false;
+      if (card) {
+        card.setAttribute("data-prosent", String(pct));
+        card.classList.remove("usikker");
+      }
+      setBar(document.getElementById(fillId), pct);
+    } else {
+      if (tall) tall.textContent = T.usikker;
+      if (pctMark) pctMark.hidden = true;
+      if (card) {
+        card.removeAttribute("data-prosent");
+        card.classList.add("usikker");
+      }
+      setBar(document.getElementById(fillId), 0);
+    }
+  }
+
+  function tcmvSjanse(tm) {
+    if (!tm) return null;
+    if (Object.prototype.hasOwnProperty.call(tm, "sjanse_prosent")) return tm.sjanse_prosent;
+    return tm.oktober_godkjenning_prosent;
   }
 
   function setText(id, text) {
@@ -288,10 +324,8 @@
     if (!data) return;
 
     var nm = data.norge_denne_maneden || {};
-    if (nm.prosent != null) {
-      setText("norge-tall", String(nm.prosent));
-      document.getElementById("kort-norge").setAttribute("data-prosent", String(nm.prosent));
-      setBar(document.getElementById("norge-fyll"), nm.prosent);
+    if (Object.prototype.hasOwnProperty.call(nm, "prosent")) {
+      setChance("kort-norge", "norge-tall", "norge-fyll", nm.prosent);
     }
     if (nm.etikett) setText("norge-etikett", nm.etikett);
 
@@ -300,11 +334,7 @@
     else if (tm.neste_dato) state.tcmvIso = tm.neste_dato + "T10:00:00+02:00";
     if (tm.neste_dato_nb) setText("tcmv-dato", tm.neste_dato_nb);
     else if (tm.neste_dato) setText("tcmv-dato", fmtDate(tm.neste_dato));
-    if (tm.oktober_godkjenning_prosent != null) {
-      setText("tcmv-tall", String(tm.oktober_godkjenning_prosent));
-      document.getElementById("kort-tcmv").setAttribute("data-prosent", String(tm.oktober_godkjenning_prosent));
-      setBar(document.getElementById("tcmv-fyll"), tm.oktober_godkjenning_prosent);
-    }
+    setChance("kort-tcmv", "tcmv-tall", "tcmv-fyll", tcmvSjanse(tm));
     if (tm.etikett) setText("tcmv-etikett", tm.etikett);
     if (tm.kommentar) setText("tcmv-cd-note", tm.kommentar);
     if (tm.neste_dato_er_anslag) {
@@ -369,7 +399,7 @@
 
   /* Initial paint from embedded defaults, then hydrate */
   setBar(document.getElementById("norge-fyll"), 0);
-  setBar(document.getElementById("tcmv-fyll"), 0);
+  setChance("kort-tcmv", "tcmv-tall", "tcmv-fyll", null);
   setBar(document.getElementById("land-fyll"), (12 / 27) * 100);
   setBar(document.getElementById("bef-fyll"), 28.6);
   tick();

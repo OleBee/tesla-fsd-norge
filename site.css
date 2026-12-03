@@ -369,6 +369,15 @@ a:hover { text-decoration: underline; }
 .stat-bar-fill.gradient {
   background: linear-gradient(90deg, var(--salmon) 0%, var(--peach) 32%, var(--mint) 66%, var(--lavender) 100%);
 }
+.stat-card.usikker .stat-pct {
+  font-size: clamp(28px, 5vw, 40px);
+  letter-spacing: -.03em;
+  line-height: 1.15;
+}
+.stat-card.usikker .stat-bar {
+  opacity: .35;
+}
+
 
 .countdown-card .cd-date {
   font-size: 13px;
