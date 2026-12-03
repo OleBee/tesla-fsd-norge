@@ -1,11 +1,11 @@
 {
   "sist_sjekket": "2026-12-03",
   "sist_sjekket_nb": "3. desember 2026",
-  "sist_oppdatert_iso": "2026-12-03T10:45:00+01:00",
-  "sist_oppdatert_nb": "3. desember 2026 kl. 10.45",
+  "sist_oppdatert_iso": "2026-12-03T10:54:00+01:00",
+  "sist_oppdatert_nb": "3. desember 2026 kl. 10.54",
   "svv_sist_oppdatert_nb": "3. desember 2026",
   "norge_kundegodkjent": false,
-  "norge_status": "Statens vegvesen åpner fortsatt ikke for vanlig kundekjøring. Etaten er i dialog med Tesla om oppdateringer og hendelsesrapportering og skriver 3. desember at den så langt ikke har mottatt de nødvendige hendelsesrapporteringene om kjøring i Norge. Tesla Norge har lov til å teste med tre modifiserte biler – begrenset testing, ikke din bil. Etter at Finland sa ja, sa Vegvesenet til ITavisen 17. november at etaten fortsatt har tre forbehold: hender av rattet i tettbygde strøk, fartsmarginen på 10 prosent og hvordan Contextual Speed Adaptation virker når trafikken rundt kjører fortere enn fartsgrensen. Tyskland godtar den samme 10-prosentgrensen.",
+  "norge_status": "Statens vegvesen åpner fortsatt ikke for vanlig kundekjøring. Etaten er i dialog med Tesla og skriver 3. desember at den så langt ikke har fått de hendelsesrapportene den trenger om kjøring i Norge. Tesla Norge har lov til å teste med tre biler – begrenset testing, ikke din bil. Etter at Finland sa ja, sa Vegvesenet til ITavisen 17. november at etaten fortsatt har tre forbehold: hender av rattet i tettbygde strøk, fartsmarginen på 10 prosent og hvordan farten tilpasses når trafikken rundt kjører fortere enn fartsgrensen. Tyskland godtar den samme 10-prosentgrensen.",
   "norge_status_kilder": [
     "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/",
     "https://itavisen.no/2026/11/17/tesla-fsd-norge-vegvesenet-finland-godkjenning/",
@@ -84,7 +84,7 @@
     "oktober_godkjenning_prosent": 0,
     "etikett": "Sjanse for TCMV-ja 15. desember – mulig avstemning, ikke lovet",
     "sannsynlig_utfall": "ukjent",
-    "kommentar": "TCMV møtes tirsdag 15. desember 2026 kl. 10.00–15.00. Tesla Assisted Driving står som punkt 4 på utkastet til agenda, kl. 10.40–11.10, med mulig avstemning. Ifølge et svarbrev fra EU-kommisjonen, delt på X 30. november, lager Kommisjonen nå utkastet til gjennomføringsbeslutning som trolig blir lagt fram for komiteen i desember. Brevet er udatert og ikke lagt ut offisielt. Mulig avstemning er ikke et lovet ja: Komiteen kan også nøye seg med å drøfte saken videre. Statens vegvesen skriver nå samme dato på informasjonssiden, men understreker at det ikke er avklart om det blir avstemning i møtet. Tesla-sjef Elon Musk sa 21. oktober at han vil bli overrasket hvis et EU-ja tar lenger tid enn første kvartal 2027.",
+    "kommentar": "TCMV møtes tirsdag 15. desember 2026 kl. 10.00–15.00. Tesla Assisted Driving står som punkt 4 på utkastet til agenda, kl. 10.40–11.10, med mulig avstemning. Ifølge et svarbrev fra EU-kommisjonen, delt på X 30. november, lager Kommisjonen nå utkastet til gjennomføringsbeslutning som trolig blir lagt fram for komiteen i desember. Brevet er udatert og ikke lagt ut offisielt. Mulig avstemning er ikke et lovet ja: Komiteen kan også nøye seg med å drøfte saken videre. Statens vegvesen skriver nå at neste EU-møte er 15. desember, men at det ikke er avklart om det blir avstemning. Tesla-sjef Elon Musk sa 21. oktober at han vil bli overrasket hvis et EU-ja tar lenger tid enn første kvartal 2027.",
     "neste_iso": "2026-12-15T10:00:00+01:00",
     "neste_dato_nb": "15. desember 2026 – mulig avstemning",
     "neste_dato_er_anslag": false,
@@ -558,7 +558,7 @@
     },
     {
       "dato": "2026-12-03",
-      "tekst": "Statens vegvesen oppdaterer informasjonssiden om Tesla Assistert Kjøring. Neste TCMV-møte er 15. desember, men det er ikke avklart om det blir avstemning. Vegvesenet skriver at det så langt ikke har mottatt de nødvendige hendelsesrapporteringene om kjøring i Norge. FSD Supervised er fortsatt ikke godkjent for vanlige eiere i Norge.",
+      "tekst": "Statens vegvesen oppdaterer Teslasiden. Neste EU-møte er 15. desember, men det er ikke avklart om det blir avstemning. Vegvesenet har så langt ikke fått de hendelsesrapportene det trenger fra Tesla om kjøring i Norge. FSD er fortsatt ikke godkjent for vanlige eiere i Norge.",
       "fase": "passert",
       "kilde": "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/",
       "kilder": [

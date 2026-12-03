@@ -1,18 +1,18 @@
 {
   "_om": "Engelsk tekst for /en/ fra data/status.json. Bare tekstfelt; tall, datoer og kilder hentes fra den norske filen. Tidslinjen har nøkkel «dato#n». Se scripts/validate_engelsk.py.",
   "norsk_sha": {
-    "norge_status": "cd0935d5663e",
-    "tcmv": "e5a0b4f59372",
+    "norge_status": "ea1534b9e61e",
+    "tcmv": "fa08c14e12fe",
     "norge_denne_maneden": "d870a98d0467",
     "series_02": "264f390d6a7f"
   },
-  "norge_status": "Statens vegvesen, the Norwegian Public Roads Administration, still does not allow ordinary customer use. The agency is in dialogue with Tesla about updates and incident reporting, and wrote on 3 December that it has so far not received the necessary incident reports on driving in Norway. Tesla Norway is allowed to test with three modified cars – limited testing, not your car. After Finland said yes, the agency told ITavisen on 17 November that it still has three reservations: hands off the wheel in built-up areas, the 10 per cent speed margin, and how Contextual Speed Adaptation works when surrounding traffic is travelling faster than the speed limit. Germany accepts the same 10 per cent cap.",
+  "norge_status": "Statens vegvesen, the Norwegian Public Roads Administration, still does not allow ordinary customer use. The agency is in dialogue with Tesla and wrote on 3 December that it has so far not received the incident reports it needs about driving in Norway. Tesla Norway is allowed to test with three cars – limited testing, not your car. After Finland said yes, the agency told ITavisen on 17 November that it still has three reservations: hands off the wheel in built-up areas, the 10 per cent speed margin, and how speed is adapted when surrounding traffic is travelling faster than the speed limit. Germany accepts the same 10 per cent cap.",
   "tcmv": {
     "siste_utfall": "discussion without a vote",
     "neste_sikkerhet": "15 December, 10.00–15.00 (draft agenda from the European Commission), possible vote",
     "etikett": "Chance of a TCMV yes on 15 December – possible vote, not promised",
     "sannsynlig_utfall": "unknown",
-    "kommentar": "TCMV meets on Tuesday 15 December 2026 from 10.00 to 15.00 CET. Tesla Assisted Driving is item 4 on the draft agenda, 10.40–11.10, with a possible vote. According to a European Commission reply letter, shared on X on 30 November, the Commission is now preparing the draft implementing decision that is likely to be submitted to the committee in December. The letter is undated and has not been published officially. A possible vote is not a promised yes: the committee may also settle for discussing the case further. Statens vegvesen now writes the same date on its information page, but stresses that it has not been settled whether there will be a vote at the meeting. Tesla CEO Elon Musk said on 21 October that he would be surprised if an EU yes takes longer than the first quarter of 2027.",
+    "kommentar": "TCMV meets on Tuesday 15 December 2026 from 10.00 to 15.00 CET. Tesla Assisted Driving is item 4 on the draft agenda, 10.40–11.10, with a possible vote. According to a European Commission reply letter, shared on X on 30 November, the Commission is now preparing the draft implementing decision that is likely to be submitted to the committee in December. The letter is undated and has not been published officially. A possible vote is not a promised yes: the committee may also settle for discussing the case further. Statens vegvesen now writes that the next EU meeting is on 15 December, but that it has not been settled whether there will be a vote. Tesla CEO Elon Musk said on 21 October that he would be surprised if an EU yes takes longer than the first quarter of 2027.",
     "neste_dato_nb": "15 December 2026 – possible vote",
     "anslag_begrunnelse": "The date and time appear in the draft agenda for the 120th TCMV meeting, dated Brussels, 24 November 2026 (Ares(2026)10983140). The document is in the European Commission’s public register of committee meetings (the comitology register). The meeting is on 15 December from 10.00 to 15.00, and the Tesla case is item 4 from 10.40 to 11.10, “with possible vote”. The countdown runs to the start of the meeting at 10.00. The meeting was first set for 1 December, according to RDW. The Commission told Reuters on 25 November that it had been postponed to 15 December. The agenda is a draft, and whether the committee will actually vote, and vote yes, is still uncertain. The same date is used in the countdown model."
   },
@@ -189,8 +189,8 @@
     },
     {
       "nokkel": "2026-12-03#1",
-      "tekst": "Statens vegvesen updates its information page on Tesla Assistert Kjøring. The next TCMV meeting is 15 December, but it has not been settled whether there will be a vote. The agency writes that it has so far not received the necessary incident reports on driving in Norway. FSD Supervised is still not approved for ordinary owners in Norway.",
-      "norsk_sha": "4a1c8aa0d920"
+      "tekst": "Statens vegvesen updates its Tesla page. The next EU meeting is on 15 December, but it has not been settled whether there will be a vote. The agency has so far not received the incident reports it needs from Tesla about driving in Norway. FSD is still not approved for ordinary owners in Norway.",
+      "norsk_sha": "1166dc83d46f"
     },
     {
       "nokkel": "2026-12-15#1",

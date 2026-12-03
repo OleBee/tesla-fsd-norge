@@ -6,20 +6,18 @@
     <atom:link href="https://tadnorge.no/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Uoffisiell statusside som følger godkjenningen av Tesla FSD Supervised (Tesla Assisted Driving) i Norge og EU. Nyheter med kilder fra Statens vegvesen, RDW, TCMV og EU.</description>
     <language>nb-NO</language>
-    <lastBuildDate>Thu, 03 Dec 2026 09:45:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:54:00 GMT</lastBuildDate>
     <image>
       <url>https://tadnorge.no/favicon-192.png</url>
       <title>TAD Norge – siste nytt om Tesla FSD i Norge og EU</title>
       <link>https://tadnorge.no/</link>
     </image>
     <item>
-      <title>Vegvesenet oppdaterer Teslasiden: neste TCMV-møte er 15. desember, hendelsesrapporter mangler</title>
-      <link>https://tadnorge.no/#svv-teslaside-15-desember-hendelsesrapport-2026-12-03</link>
-      <guid isPermaLink="false">svv-teslaside-15-desember-hendelsesrapport-2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 09:34:00 GMT</pubDate>
-      <description>&lt;p&gt;Statens vegvesen har oppdatert informasjonssiden om avanserte førerstøttesystemer. Feltet «Sist oppdatert» er flyttet til 3. desember 2026. Det er første gang siden 29. oktober at datoen er endret.&lt;/p&gt;&lt;p&gt;På siden slår etaten fast statusen i TCMV, EUs tekniske komité for motorvogner. Under overskriften «Status i den pågående prosessen» står det nå: «EU-landene har ennå ikke stemt over Tesla Assistert Kjøring i TCMV. Neste møte er 15. desember 2026, men det er foreløpig ikke avklart om det blir en avstemning i dette møtet.» Tidligere skrev etaten: «Neste møte er i desember 2026, men det er fortsatt ikke bestemt om det vil foregå en avstemning.» Setningen om at det ikke ble avstemning i TCMV-møtet 6. oktober er tatt ut.&lt;/p&gt;&lt;p&gt;Statens vegvesen skriver fortsatt at etaten er i dialog med Tesla om oppdateringer og hendelsesrapportering. Rett etter følger en ny setning: «Vi har så langt ikke mottatt de nødvendige hendelsesrapporteringene om kjøring i Norge.» Siden sier ikke hva de nødvendige rapportene dekker eller hva det betyr for en norsk godkjenning.&lt;/p&gt;&lt;p&gt;Resten av siden er uendret. Tesla Assistert Kjøring, som FSD Supervised heter i Europa, er fortsatt ikke godkjent for vanlige eiere i Norge. Vegvesenet vurderer ikke en tidligere innføring så lenge systemet ikke oppfyller FN-regulativ 171.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Hvorfor det betyr noe:&lt;/strong&gt; Norge henger etter. Tolv EU-land har allerede sagt ja nasjonalt. Den nye setningen om hendelsesrapporteringene forklarer ikke ventingen. Etaten sier bare at den så langt ikke har mottatt det den kaller de nødvendige rapportene om kjøring i Norge, og at den er i dialog med Tesla. I Nederland, der vanlige eiere allerede kjører med systemet, sa den nederlandske godkjenningsmyndigheten RDW 28. november at det ikke er registrert relevante hendelser siden godkjenningen.
-
-Vegvesenet skriver nå 15. desember på siden sin. Det endrer ikke det vi allerede visste: TCMV møtes den dagen, og utkastet til agenda åpner for avstemning. EU-kommisjonen lager utkastet til gjennomføringsbeslutning som trolig går til komiteen i desember. Vegvesenet understreker likevel at det ikke er avklart om det blir avstemning i møtet. Et EU-ja gir uansett ikke automatisk norsk kundegodkjenning. Etaten må følge opp etter EØS-avtalen og har ikke gitt noen tidslinje.&lt;/p&gt;&lt;p&gt;Kilde: &lt;a href="https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/"&gt;https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/&lt;/a&gt;&lt;/p&gt;</description>
+      <title>Vegvesenet: Neste EU-møte er 15. desember – Norge har fortsatt ingen dato</title>
+      <link>https://tadnorge.no/#svv-ingen-dato-for-norge-2026-12-03</link>
+      <guid isPermaLink="false">svv-ingen-dato-for-norge-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 09:54:00 GMT</pubDate>
+      <description>&lt;p&gt;Statens vegvesen oppdaterte Teslasiden 3. desember. Neste EU-møte er 15. desember, men det er ikke avklart om det blir avstemning. Vegvesenet skriver også at det så langt ikke har fått de hendelsesrapportene det trenger fra Tesla om kjøring i Norge. For deg som eier Tesla i Norge er situasjonen uendret: FSD er fortsatt ikke godkjent for vanlige eiere, og det er ikke gitt noen dato.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Hvorfor det betyr noe:&lt;/strong&gt; Norge henger etter. Vanlige eiere i tolv EU-land kan allerede bruke systemet. Vegvesenet er i dialog med Tesla, men norske eiere får verken et ja eller en dato. Det er ventingen i Norge som er problemet.&lt;/p&gt;&lt;p&gt;Kilde: &lt;a href="https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/"&gt;https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>RDW har godkjent Tesla Assisted Driving v14.3 – utrullingen i Europa er ikke bekreftet</title>
