@@ -1,12 +1,6 @@
 {
   "_om": "Engelsk tekst for /en/. Fakta, datoer, kilder og bilder hentes fra data/europa-feed.json; her ligger bare oversatt tekst per sak (id). Se scripts/validate_engelsk.py.",
   "items": {
-    "teslaeurope-fsd-3x-sikrere-eu-2026-12-04": {
-      "title": "Tesla: FSD more than three times safer than manual driving in 12 EU countries",
-      "summary": "Tesla Europe writes on 4 December that, since April, FSD has been more than three times safer than manual driving, measured across 226 million kilometres in 12 EU countries. The figures are Tesla’s own. “Recent design updates were made to meet remaining country requirements, making EU-wide approval possible”",
-      "why_it_matters": "This is Tesla’s assessment, not a decision. TCMV, the EU’s technical committee for motor vehicles, meets on 15 December, with a possible vote.",
-      "norsk_sha": "da074f266646"
-    },
     "musk-aksjonaermote-eu-ja-desember-2026-12-03": {
       "title": "Musk: Tesla will probably get an EU yes for FSD in December – a vote is not confirmed",
       "summary": "Elon Musk said at Tesla’s shareholder meeting on 3 December: “Fingers crossed, but we think we’ll probably get approval in Europe, so EU-wide approval for FSD and approval in China this month if, you know, hopefully.”",
