@@ -1,6 +1,12 @@
 {
   "_om": "Engelsk tekst for /en/. Fakta, datoer, kilder og bilder hentes fra data/europa-feed.json; her ligger bare oversatt tekst per sak (id). Se scripts/validate_engelsk.py.",
   "items": {
+    "frankrike-stemmer-teslas-fsd-eu-2026-12-04": {
+      "title": "France will vote for Tesla FSD in the EU on 15 December",
+      "summary": "France will vote for Tesla’s driver assistance system, FSD (Supervised), when the EU votes on the system on 15 December. Transport minister Philippe Tabarot writes this on X. The position follows road tests by the ministry’s technical agencies and technical changes and guarantees Tesla has given at France’s request. If the vote is in favour, Tesla can roll out the system in France.\n\n“Assisted driving does not mean autonomous driving,” Tabarot writes (our translation). The driver must remain attentive at all times.",
+      "why_it_matters": "",
+      "norsk_sha": "eab91b1a3e93"
+    },
     "musk-aksjonaermote-eu-ja-desember-2026-12-03": {
       "title": "Musk: Tesla will probably get an EU yes for FSD in December – a vote is not confirmed",
       "summary": "Elon Musk said at Tesla’s shareholder meeting on 3 December: “Fingers crossed, but we think we’ll probably get approval in Europe, so EU-wide approval for FSD and approval in China this month if, you know, hopefully.”",

@@ -6,12 +6,19 @@
     <atom:link href="https://tadnorge.no/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Unofficial status site following the approval of Tesla FSD Supervised (Tesla Assisted Driving) in Norway and the EU. News sourced from the Norwegian Public Roads Administration (Statens vegvesen), RDW, TCMV and the EU.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 22:15:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:25:00 GMT</lastBuildDate>
     <image>
       <url>https://tadnorge.no/favicon-192.png</url>
       <title>TAD Norge – latest news on Tesla FSD in Norway and the EU</title>
       <link>https://tadnorge.no/en/</link>
     </image>
+    <item>
+      <title>France will vote for Tesla FSD in the EU on 15 December</title>
+      <link>https://tadnorge.no/en/#frankrike-stemmer-teslas-fsd-eu-2026-12-04</link>
+      <guid isPermaLink="false">frankrike-stemmer-teslas-fsd-eu-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 11:25:00 GMT</pubDate>
+      <description>&lt;p&gt;France will vote for Tesla’s driver assistance system, FSD (Supervised), when the EU votes on the system on 15 December. Transport minister Philippe Tabarot writes this on X. The position follows road tests by the ministry’s technical agencies and technical changes and guarantees Tesla has given at France’s request. If the vote is in favour, Tesla can roll out the system in France.&lt;/p&gt;&lt;p&gt;“Assisted driving does not mean autonomous driving,” Tabarot writes (our translation). The driver must remain attentive at all times.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://x.com/PhilippeTabarot/status/2128806633266413803"&gt;https://x.com/PhilippeTabarot/status/2128806633266413803&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Musk: Tesla will probably get an EU yes for FSD in December – a vote is not confirmed</title>
       <link>https://tadnorge.no/en/#musk-aksjonaermote-eu-ja-desember-2026-12-03</link>
