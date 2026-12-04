@@ -1,5 +1,5 @@
 {
-  "updated_iso": "2026-12-03T23:15:00+01:00",
+  "updated_iso": "2026-12-04T09:50:00+01:00",
   "standings": {
     "yes_countries": 12,
     "eu_population_pct": 28.6,
@@ -9,6 +9,25 @@
     "next_tcmv_certainty": "15. desember kl. 10.00–15.00 (utkast til agenda), mulig avstemning"
   },
   "items": [
+    {
+      "id": "teslaeurope-fsd-3x-sikrere-eu-2026-12-04",
+      "iso": "2026-12-04T09:50:00+01:00",
+      "source": "news",
+      "title": "Tesla: FSD over tre ganger sikrere enn manuell kjøring i 12 EU-land",
+      "summary": "Tesla Europe skriver 4. desember at FSD siden april har vært over tre ganger sikrere enn manuell kjøring, målt over 226 millioner kilometer i 12 EU-land. Tallene er Teslas egne. «Recent design updates were made to meet remaining country requirements, making EU-wide approval possible»",
+      "why_it_matters": "Dette er Teslas vurdering, ikke et vedtak. TCMV, EUs tekniske komité for motorvogner, møtes 15. desember med mulig avstemning.",
+      "url": "https://x.com/teslaeurope/status/2128765632338354667",
+      "sources": [
+        "https://x.com/teslaeurope/status/2128765632338354667"
+      ],
+      "tags": [
+        "tesla",
+        "eu",
+        "fsd",
+        "tad",
+        "news"
+      ]
+    },
     {
       "id": "musk-aksjonaermote-eu-ja-desember-2026-12-03",
       "iso": "2026-12-03T23:15:00+01:00",
