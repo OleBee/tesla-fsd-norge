@@ -1,6 +1,12 @@
 {
   "_om": "Engelsk tekst for /en/. Fakta, datoer, kilder og bilder hentes fra data/europa-feed.json; her ligger bare oversatt tekst per sak (id). Se scripts/validate_engelsk.py.",
   "items": {
+    "vegvesenet-venter-fsd-data-tesla-2026-12-04": {
+      "title": "Norwegian Public Roads Administration still waiting for FSD data from Tesla",
+      "summary": "Statens vegvesen, the Norwegian Public Roads Administration, has been waiting five to six weeks for incident data from Tesla. The agency wants to compare incidents involving manually driven Teslas in Norway with incidents where TAD was activated in Europe. The agency was promised the data two weeks ago, but they have not arrived. It has also not been settled whether EU countries will vote on the system on 15 December.\n\n“A comparison with TAD-activated driving with 3 cars in Norway with Tesla’s internally trained safety drivers makes little sense,” says Stein-Helge Mundal at Statens vegvesen to ITavisen (our translation).",
+      "why_it_matters": "",
+      "norsk_sha": "99611862c238"
+    },
     "frankrike-stemmer-teslas-fsd-eu-2026-12-04": {
       "title": "France will vote for Tesla FSD in the EU on 15 December",
       "summary": "France will vote for Tesla’s driver assistance system, FSD (Supervised), when the EU votes on the system on 15 December. Transport minister Philippe Tabarot writes this on X. The position follows road tests by the ministry’s technical agencies and technical changes and guarantees Tesla has given at France’s request. If the vote is in favour, Tesla can roll out the system in France.\n\n“Assisted driving does not mean autonomous driving,” Tabarot writes (our translation). The driver must remain attentive at all times.",

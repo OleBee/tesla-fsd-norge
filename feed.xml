@@ -6,12 +6,19 @@
     <atom:link href="https://tadnorge.no/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Uoffisiell statusside som følger godkjenningen av Tesla FSD Supervised (Tesla Assisted Driving) i Norge og EU. Nyheter med kilder fra Statens vegvesen, RDW, TCMV og EU.</description>
     <language>nb-NO</language>
-    <lastBuildDate>Fri, 04 Dec 2026 11:25:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 13:20:00 GMT</lastBuildDate>
     <image>
       <url>https://tadnorge.no/favicon-192.png</url>
       <title>TAD Norge – siste nytt om Tesla FSD i Norge og EU</title>
       <link>https://tadnorge.no/</link>
     </image>
+    <item>
+      <title>Vegvesenet venter fortsatt på FSD-data fra Tesla</title>
+      <link>https://tadnorge.no/#vegvesenet-venter-fsd-data-tesla-2026-12-04</link>
+      <guid isPermaLink="false">vegvesenet-venter-fsd-data-tesla-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 13:20:00 GMT</pubDate>
+      <description>&lt;p&gt;Statens vegvesen har i fem til seks uker ventet på hendelsesdata fra Tesla. Etaten vil sammenligne hendelser med manuelt kjørte Teslaer i Norge med hendelser der TAD var aktivert i Europa. Vegvesenet ble lovet dataene for to uker siden, men de har ikke kommet. Det er heller ikke avklart om EU-landene stemmer over systemet 15. desember.&lt;/p&gt;&lt;p&gt;«En sammenligning med TAD-aktivert kjøring med 3 biler i Norge med Teslas intern-trente sikkerhets-sjåfører gir liten mening», sier Stein-Helge Mundal i Statens vegvesen til ITavisen.&lt;/p&gt;&lt;p&gt;Kilde: &lt;a href="https://itavisen.no/2026/12/04/tesla-fsd-tad-norge-mangler-hendelsesdata-desember-2026/"&gt;https://itavisen.no/2026/12/04/tesla-fsd-tad-norge-mangler-hendelsesdata-desember-2026/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Frankrike stemmer for Teslas FSD i EU 15. desember</title>
       <link>https://tadnorge.no/#frankrike-stemmer-teslas-fsd-eu-2026-12-04</link>
