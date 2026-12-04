@@ -1,5 +1,5 @@
 {
-  "updated_iso": "2026-12-03T23:15:00+01:00",
+  "updated_iso": "2026-12-04T12:25:00+01:00",
   "standings": {
     "yes_countries": 12,
     "eu_population_pct": 28.6,
@@ -9,6 +9,25 @@
     "next_tcmv_certainty": "15. desember kl. 10.00–15.00 (utkast til agenda), mulig avstemning"
   },
   "items": [
+    {
+      "id": "frankrike-stemmer-teslas-fsd-eu-2026-12-04",
+      "iso": "2026-12-04T12:25:00+01:00",
+      "source": "news",
+      "title": "Frankrike stemmer for Teslas FSD i EU 15. desember",
+      "summary": "Frankrike vil stemme for Teslas førerassistanse, FSD (Supervised), når EU stemmer over systemet 15. desember. Det skriver transportminister Philippe Tabarot på X. Standpunktet kommer etter veitester utført av departementets tekniske etater og etter tekniske endringer og garantier Tesla har gitt på fransk anmodning. Blir avstemningen positiv, kan Tesla rulle ut systemet i Frankrike.\n\n«Assistert kjøring betyr ikke selvkjøring», skriver Tabarot. Føreren må være oppmerksom hele tiden.",
+      "why_it_matters": "",
+      "url": "https://x.com/PhilippeTabarot/status/2128806633266413803",
+      "sources": [
+        "https://x.com/PhilippeTabarot/status/2128806633266413803"
+      ],
+      "tags": [
+        "tesla",
+        "eu",
+        "fsd",
+        "tad",
+        "news"
+      ]
+    },
     {
       "id": "musk-aksjonaermote-eu-ja-desember-2026-12-03",
       "iso": "2026-12-03T23:15:00+01:00",
