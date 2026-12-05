@@ -6,12 +6,19 @@
     <atom:link href="https://tadnorge.no/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Unofficial status site following the approval of Tesla FSD Supervised (Tesla Assisted Driving) in Norway and the EU. News sourced from the Norwegian Public Roads Administration (Statens vegvesen), RDW, TCMV and the EU.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 13:20:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:35:00 GMT</lastBuildDate>
     <image>
       <url>https://tadnorge.no/favicon-192.png</url>
       <title>TAD Norge – latest news on Tesla FSD in Norway and the EU</title>
       <link>https://tadnorge.no/en/</link>
     </image>
+    <item>
+      <title>Extra TCMV meeting on 8 December: Tesla is not on the agenda</title>
+      <link>https://tadnorge.no/en/#tcmv-ekstramote-8-desember-2026-12-05</link>
+      <guid isPermaLink="false">tcmv-ekstramote-8-desember-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 07:35:00 GMT</pubDate>
+      <description>&lt;p&gt;The European Commission published a draft agenda on 4 December for an extra meeting of TCMV, the EU’s technical committee for motor vehicles. The meeting is on Tuesday 8 December, 09.00–11.00. It has two votes on plug-in hybrids (“utility factors”), and Tesla Assisted Driving is not on the agenda.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The Tesla item is still on the agenda for the 15 December meeting: “Further examination … (with possible vote)”. The draft is unchanged since 26 November.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://ec.europa.eu/transparency/comitology-register/screen/documents/119909/1"&gt;https://ec.europa.eu/transparency/comitology-register/screen/documents/119909/1&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Norwegian Public Roads Administration still waiting for FSD data from Tesla</title>
       <link>https://tadnorge.no/en/#vegvesenet-venter-fsd-data-tesla-2026-12-04</link>

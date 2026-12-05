@@ -1,6 +1,12 @@
 {
   "_om": "Engelsk tekst for /en/. Fakta, datoer, kilder og bilder hentes fra data/europa-feed.json; her ligger bare oversatt tekst per sak (id). Se scripts/validate_engelsk.py.",
   "items": {
+    "tcmv-ekstramote-8-desember-2026-12-05": {
+      "title": "Extra TCMV meeting on 8 December: Tesla is not on the agenda",
+      "summary": "The European Commission published a draft agenda on 4 December for an extra meeting of TCMV, the EU’s technical committee for motor vehicles. The meeting is on Tuesday 8 December, 09.00–11.00. It has two votes on plug-in hybrids (“utility factors”), and Tesla Assisted Driving is not on the agenda.",
+      "why_it_matters": "The Tesla item is still on the agenda for the 15 December meeting: “Further examination … (with possible vote)”. The draft is unchanged since 26 November.",
+      "norsk_sha": "c7c747bbab1f"
+    },
     "vegvesenet-venter-fsd-data-tesla-2026-12-04": {
       "title": "Norwegian Public Roads Administration still waiting for FSD data from Tesla",
       "summary": "Statens vegvesen, the Norwegian Public Roads Administration, has been waiting five to six weeks for incident data from Tesla. The agency wants to compare incidents involving manually driven Teslas in Norway with incidents where TAD was activated in Europe. The agency was promised the data two weeks ago, but they have not arrived. It has also not been settled whether EU countries will vote on the system on 15 December.\n\n“A comparison with TAD-activated driving with 3 cars in Norway with Tesla’s internally trained safety drivers makes little sense,” says Stein-Helge Mundal at Statens vegvesen to ITavisen (our translation).",

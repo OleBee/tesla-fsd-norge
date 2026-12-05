@@ -1,5 +1,5 @@
 {
-  "updated_iso": "2026-12-04T14:20:00+01:00",
+  "updated_iso": "2026-12-05T08:35:00+01:00",
   "standings": {
     "yes_countries": 12,
     "eu_population_pct": 28.6,
@@ -9,6 +9,26 @@
     "next_tcmv_certainty": "15. desember kl. 10.00–15.00 (utkast til agenda), mulig avstemning"
   },
   "items": [
+    {
+      "id": "tcmv-ekstramote-8-desember-2026-12-05",
+      "iso": "2026-12-05T08:35:00+01:00",
+      "source": "news",
+      "title": "Ekstra TCMV-møte 8. desember: Tesla er ikke på agendaen",
+      "summary": "EU-kommisjonen la 4. desember ut utkast til agenda for et ekstra møte i TCMV, EUs tekniske komité for motorvogner. Møtet er tirsdag 8. desember kl. 09.00–11.00. Det er to avstemninger om ladbare hybridbiler («utility factors»), og Tesla Assisted Driving er ikke på agendaen.",
+      "why_it_matters": "Tesla-saken står fortsatt på agendaen for møtet 15. desember: «Further examination … (with possible vote)». Utkastet er uendret siden 26. november.",
+      "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/119909/1",
+      "sources": [
+        "https://ec.europa.eu/transparency/comitology-register/screen/documents/119909/1",
+        "https://ec.europa.eu/transparency/comitology-register/core/api/integration/ers/558809/119909/1/attachment"
+      ],
+      "tags": [
+        "tcmv",
+        "eu",
+        "tad",
+        "agenda",
+        "news"
+      ]
+    },
     {
       "id": "vegvesenet-venter-fsd-data-tesla-2026-12-04",
       "iso": "2026-12-04T14:20:00+01:00",
