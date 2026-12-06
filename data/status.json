@@ -1,8 +1,8 @@
 {
   "sist_sjekket": "2026-12-06",
   "sist_sjekket_nb": "6. desember 2026",
-  "sist_oppdatert_iso": "2026-12-03T23:15:00+01:00",
-  "sist_oppdatert_nb": "3. desember 2026 kl. 23.15",
+  "sist_oppdatert_iso": "2026-12-06T19:15:00+01:00",
+  "sist_oppdatert_nb": "6. desember 2026 kl. 19.15",
   "svv_sist_oppdatert_nb": "3. desember 2026",
   "norge_kundegodkjent": false,
   "norge_status": "Statens vegvesen åpner fortsatt ikke for vanlig kundekjøring. Etaten er i dialog med Tesla og skriver 3. desember at den så langt ikke har fått de hendelsesrapportene den trenger om kjøring i Norge. Tesla Norge har lov til å teste med tre biler – begrenset testing, ikke din bil. Etter at Finland sa ja, sa Vegvesenet til ITavisen 17. november at etaten fortsatt har tre forbehold: hender av rattet i tettbygde strøk, fartsmarginen på 10 prosent og hvordan farten tilpasses når trafikken rundt kjører fortere enn fartsgrensen. Tyskland godtar den samme 10-prosentgrensen.",
@@ -81,11 +81,11 @@
     "neste_dato": "2026-12-15",
     "neste_sikkerhet": "15. desember kl. 10.00–15.00 (utkast til agenda fra EU-kommisjonen), mulig avstemning",
     "dager_til": 9,
-    "oktober_godkjenning_prosent": null,
-    "sjanse_prosent": null,
+    "oktober_godkjenning_prosent": 0,
+    "sjanse_prosent": 40,
     "etikett": "Sjanse for TCMV-ja 15. desember – mulig avstemning, ikke lovet",
-    "sannsynlig_utfall": "ukjent",
-    "kommentar": "TCMV møtes tirsdag 15. desember 2026 kl. 10.00–15.00. Tesla Assisted Driving står som punkt 4 på utkastet til agenda, kl. 10.40–11.10, med mulig avstemning. Ifølge et svarbrev fra EU-kommisjonen, delt på X 30. november, lager Kommisjonen nå utkastet til gjennomføringsbeslutning som trolig blir lagt fram for komiteen i desember. Brevet er udatert og ikke lagt ut offisielt. Mulig avstemning er ikke et lovet ja: Komiteen kan også nøye seg med å drøfte saken videre. Statens vegvesen skriver nå at neste EU-møte er 15. desember, men at det ikke er avklart om det blir avstemning. Tesla-sjef Elon Musk sa 3. desember at Tesla trolig får EU-ja denne måneden. Det er hans forventning, ikke et vedtak.",
+    "sannsynlig_utfall": "mulig ja",
+    "kommentar": "TCMV møtes tirsdag 15. desember 2026 kl. 10.00–15.00. Tesla Assisted Driving står som punkt 4 på utkastet til agenda, kl. 10.40–11.10, med mulig avstemning. Ifølge et svarbrev fra EU-kommisjonen, delt på X 30. november, lager Kommisjonen nå utkastet til gjennomføringsbeslutning som trolig blir lagt fram for komiteen i desember. Brevet er udatert og ikke lagt ut offisielt. Mulig avstemning er ikke et lovet ja: Komiteen kan også nøye seg med å drøfte saken videre. Statens vegvesen skriver nå at neste EU-møte er 15. desember, men at det ikke er avklart om det blir avstemning. Tesla-sjef Elon Musk sa 3. desember at Tesla trolig får EU-ja denne måneden. Det er hans forventning, ikke et vedtak. Vårt uoffisielle anslag for et ja 15. desember er 40 %. Frankrikes samferdselsminister Philippe Tabarot sa 4. desember at Frankrike vil stemme ja dersom det blir avstemning.",
     "neste_iso": "2026-12-15T10:00:00+01:00",
     "neste_dato_nb": "15. desember 2026 – mulig avstemning",
     "neste_dato_er_anslag": false,
@@ -358,6 +358,11 @@
       "dato": "2026-10-20",
       "prosent": 1,
       "merknad": "TCMV-referat fra 30. juni publisert 16.10: 40 mill. km, ingen tidsplan"
+    },
+    {
+      "dato": "2026-12-06",
+      "prosent": 40,
+      "merknad": "Uoffisielt anslag for TCMV-ja 15. desember: mulig avstemning, Frankrike vil stemme ja"
     }
   ],
   "series_02": {

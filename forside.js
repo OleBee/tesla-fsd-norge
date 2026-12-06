@@ -168,13 +168,9 @@
       }
       setBar(document.getElementById(fillId), pct);
     } else {
-      if (tall) tall.textContent = T.usikker;
-      if (pctMark) pctMark.hidden = true;
-      if (card) {
-        card.removeAttribute("data-prosent");
-        card.classList.add("usikker");
-      }
-      setBar(document.getElementById(fillId), 0);
+      /* Ole 6.12.2026: sjansfelt skal alltid vise et tall 0–100, aldri «Usikkert».
+         Mangler et tall, behold det som allerede står på kortet (forrige verdi). */
+      return;
     }
   }
 
@@ -399,7 +395,7 @@
 
   /* Initial paint from embedded defaults, then hydrate */
   setBar(document.getElementById("norge-fyll"), 0);
-  setChance("kort-tcmv", "tcmv-tall", "tcmv-fyll", null);
+  /* Startverdi står i HTML (data-prosent); hydreres fra status.json. */
   setBar(document.getElementById("land-fyll"), (12 / 27) * 100);
   setBar(document.getElementById("bef-fyll"), 28.6);
   tick();

@@ -399,6 +399,48 @@ def stamp(nokler: list[str], alle: bool = False) -> list[str]:
     skriv(EN / "nedtelling.json", enedt)
     return gjort
 
+def _heltall_0_100(v) -> bool:
+    return isinstance(v, int) and not isinstance(v, bool) and 0 <= v <= 100
+
+
+def sjekk_sjansefelt(feil: list) -> None:
+    """Ole 6.12.2026: sjansfelt skal alltid være et heltall 0–100, aldri usikkert/uncertain/ukjent."""
+    forbud = ("usikker", "uncertain", "ukjent", "unknown", "?")
+
+    def bannet(v) -> bool:
+        if v is None:
+            return True
+        s = str(v).strip().lower()
+        return s in forbud or s == ""
+
+    st = les(DATA / "status.json")
+    feed = les(DATA / "europa-feed.json")
+    felt = [
+        ("data/status.json tcmv.sjanse_prosent", (st.get("tcmv") or {}).get("sjanse_prosent")),
+        ("data/status.json tcmv.oktober_godkjenning_prosent", (st.get("tcmv") or {}).get("oktober_godkjenning_prosent")),
+        ("data/status.json norge_denne_maneden.prosent", (st.get("norge_denne_maneden") or {}).get("prosent")),
+        ("data/europa-feed.json standings.tcmv_october_pct", (feed.get("standings") or {}).get("tcmv_october_pct")),
+        ("data/europa-feed.json standings.norway_this_month_pct", (feed.get("standings") or {}).get("norway_this_month_pct")),
+    ]
+    for navn, v in felt:
+        if not _heltall_0_100(v):
+            feil.append(f"{navn}: må være et heltall 0–100, ikke {v!r} (Ole 6.12.2026: aldri usikkert/uncertain i sjansfelt)")
+    utfall = (st.get("tcmv") or {}).get("sannsynlig_utfall")
+    if bannet(utfall):
+        feil.append(f"data/status.json tcmv.sannsynlig_utfall: kan ikke være {utfall!r}")
+    en_utfall = (les(EN / "status.json").get("tcmv") or {}).get("sannsynlig_utfall")
+    if bannet(en_utfall):
+        feil.append(f"data/en/status.json tcmv.sannsynlig_utfall: kan ikke være {en_utfall!r}")
+    for i, h in enumerate(st.get("sjanse_historikk") or []):
+        if not _heltall_0_100(h.get("prosent")):
+            feil.append(f"data/status.json sjanse_historikk[{i}].prosent: må være et heltall 0–100, ikke {h.get('prosent')!r}")
+    for rel in ("index.html", "en/index.html", "test/index.html"):
+        html = (ROOT / rel).read_text(encoding="utf-8")
+        if 'id="tcmv-tall">Usikkert<' in html or 'id="tcmv-tall">Uncertain<' in html:
+            feil.append(f"{rel}: TCMV-sjansfeltet viser Usikkert/Uncertain – sett et tall 0–100")
+        if 'id="norge-tall">Usikkert<' in html or 'id="norge-tall">Uncertain<' in html:
+            feil.append(f"{rel}: Norges-sjansfeltet viser Usikkert/Uncertain – sett et tall 0–100")
+
 
 def main() -> int:
     args = sys.argv[1:]
@@ -409,6 +451,7 @@ def main() -> int:
         return 0
     feil, adv, mangler = [], [], []
     sjekk(feil, adv, mangler)
+    sjekk_sjansefelt(feil)
     if "--mangler" in args:
         if not mangler:
             print("Ingenting mangler: alle saker, statusblokker, tidslinjeoppføringer og land har oppdatert engelsk tekst.")
