@@ -161,8 +161,8 @@
             <p class="cd-done" id="tcmv-done" hidden>Den anslåtte datoen er passert</p>
           </div>
 
-          <div class="stat-card usikker" id="kort-tcmv">
-            <div class="stat-pct"><span id="tcmv-tall">Usikkert</span><span class="pct" hidden>%</span></div>
+          <div class="stat-card" id="kort-tcmv" data-prosent="40">
+            <div class="stat-pct"><span id="tcmv-tall">40</span><span class="pct">%</span></div>
             <p class="stat-label" id="tcmv-etikett">Sjanse for TCMV-ja 15. desember – mulig avstemning, ikke lovet</p>
             <div class="stat-bar" aria-hidden="true"><div class="stat-bar-fill gradient" id="tcmv-fyll"></div></div>
           </div>
@@ -328,13 +328,7 @@
         }
         setBar(document.getElementById(fillId), pct);
       } else {
-        if (tall) tall.textContent = "Usikkert";
-        if (pctMark) pctMark.hidden = true;
-        if (card) {
-          card.removeAttribute("data-prosent");
-          card.classList.add("usikker");
-        }
-        setBar(document.getElementById(fillId), 0);
+        return;
       }
     }
 
@@ -558,7 +552,7 @@
 
     /* Initial paint from embedded defaults, then hydrate */
     setBar(document.getElementById("norge-fyll"), 0);
-    setChance("kort-tcmv", "tcmv-tall", "tcmv-fyll", null);
+    /* Startverdi står i HTML (data-prosent); hydreres fra status.json. */
     setBar(document.getElementById("land-fyll"), (12 / 27) * 100);
     setBar(document.getElementById("bef-fyll"), 28.6);
     tick();
