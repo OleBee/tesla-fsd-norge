@@ -1,8 +1,8 @@
 {
-  "sist_sjekket": "2026-12-07",
-  "sist_sjekket_nb": "7. desember 2026",
-  "sist_oppdatert_iso": "2026-12-06T19:25:00+01:00",
-  "sist_oppdatert_nb": "6. desember 2026 kl. 19.25",
+  "sist_sjekket": "2026-12-08",
+  "sist_sjekket_nb": "8. desember 2026",
+  "sist_oppdatert_iso": "2026-12-08T08:05:00+01:00",
+  "sist_oppdatert_nb": "8. desember 2026 kl. 08.05",
   "svv_sist_oppdatert_nb": "3. desember 2026",
   "norge_kundegodkjent": false,
   "norge_status": "Statens vegvesen åpner fortsatt ikke for vanlig kundekjøring. Etaten er i dialog med Tesla og skriver 3. desember at den så langt ikke har fått de hendelsesrapportene den trenger om kjøring i Norge. Tesla Norge har lov til å teste med tre biler – begrenset testing, ikke din bil. Etter at Finland sa ja, sa Vegvesenet til ITavisen 17. november at etaten fortsatt har tre forbehold: hender av rattet i tettbygde strøk, fartsmarginen på 10 prosent og hvordan farten tilpasses når trafikken rundt kjører fortere enn fartsgrensen. Tyskland godtar den samme 10-prosentgrensen.",
@@ -74,13 +74,13 @@
     }
   ],
   "eu_andel_befolkning_prosent": 28.6,
-  "programvaregren": "v14.2.2",
+  "programvaregren": "v14.3.13",
   "tcmv": {
     "siste_mote": "2026-10-06",
     "siste_utfall": "diskusjon uten avstemning",
     "neste_dato": "2026-12-15",
     "neste_sikkerhet": "15. desember kl. 10.00–15.00 (utkast til agenda fra EU-kommisjonen), mulig avstemning",
-    "dager_til": 8,
+    "dager_til": 7,
     "oktober_godkjenning_prosent": 0,
     "sjanse_prosent": 56,
     "etikett": "Sjanse for TCMV-ja 15. desember – mulig avstemning, ikke lovet",

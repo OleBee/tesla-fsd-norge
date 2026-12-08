@@ -1,5 +1,5 @@
 {
-  "updated_iso": "2026-12-05T08:35:00+01:00",
+  "updated_iso": "2026-12-08T08:05:00+01:00",
   "standings": {
     "yes_countries": 12,
     "eu_population_pct": 28.6,
@@ -9,6 +9,25 @@
     "next_tcmv_certainty": "15. desember kl. 10.00–15.00 (utkast til agenda), mulig avstemning"
   },
   "items": [
+    {
+      "id": "tad-v14-3-13-europa-2026-12-08",
+      "iso": "2026-12-08T08:05:00+01:00",
+      "source": "news",
+      "title": "Tesla sender ut v14.3.13 i EU-landene som har sagt ja",
+      "summary": "Tesla har siden 4. desember sendt ut Tesla Assisted Driving (TAD) v14.3.13 til biler med HW4 i EU-landene som har godkjent systemet. Versjonen følger med programvareoppdatering 2026.45.3.1. Ifølge Teslas versjonsnotater er AI-kompilatoren skrevet om, og systemet får «20% faster reaction time».",
+      "why_it_matters": "Norske eiere kan fortsatt ikke bruke systemet. Neste sjanse er TCMV-møtet 15. desember, der saken står med mulig avstemning.",
+      "url": "https://www.notateslaapp.com/software-updates/version/2026.45.3.1/release-notes",
+      "sources": [
+        "https://www.notateslaapp.com/software-updates/version/2026.45.3.1/release-notes"
+      ],
+      "tags": [
+        "tesla",
+        "tad",
+        "programvare",
+        "eu",
+        "news"
+      ]
+    },
     {
       "id": "tcmv-ekstramote-8-desember-2026-12-05",
       "iso": "2026-12-05T08:35:00+01:00",

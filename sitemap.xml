@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://tadnorge.no/</loc>
-    <lastmod>2026-12-06T19:25:00+01:00</lastmod>
+    <lastmod>2026-12-08T08:05:00+01:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="no" href="https://tadnorge.no/"/>
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://tadnorge.no/nedtelling/</loc>
-    <lastmod>2026-12-07T08:10:00+01:00</lastmod>
+    <lastmod>2026-12-08T08:05:00+01:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="no" href="https://tadnorge.no/nedtelling/"/>
@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://tadnorge.no/en/</loc>
-    <lastmod>2026-12-06T19:25:00+01:00</lastmod>
+    <lastmod>2026-12-08T08:05:00+01:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="no" href="https://tadnorge.no/"/>
@@ -29,7 +29,7 @@
   </url>
   <url>
     <loc>https://tadnorge.no/en/countdown/</loc>
-    <lastmod>2026-12-07T08:10:00+01:00</lastmod>
+    <lastmod>2026-12-08T08:05:00+01:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="no" href="https://tadnorge.no/nedtelling/"/>
