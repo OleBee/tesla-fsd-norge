@@ -191,7 +191,7 @@
     if (!text) return "";
     return String(text).split(/\n\s*\n/).map(function (p) {
       p = p.trim();
-      return p ? '<p class="feed-summary">' + esc(p) + "</p>" : "";
+      return p ? '<p class="feed-summary">' + esc(p).replace(/\n/g, "<br>") + "</p>" : "";
     }).join("");
   }
 
