@@ -1,6 +1,12 @@
 {
   "_om": "Engelsk tekst for /en/. Fakta, datoer, kilder og bilder hentes fra data/europa-feed.json; her ligger bare oversatt tekst per sak (id). Se scripts/validate_engelsk.py.",
   "items": {
+    "kroatia-avstemning-15-desember-2026-12-09": {
+      "title": "Croatia says the EU vote is set for 15 December",
+      "summary": "Croatia’s type-approval authority, DZM, wrote to @TADWatcherDE on 9 December about Tesla Assisted Driving: “Please be informed that the vote is scheduled for December 15, 2026”. That comes from a member state, not the European Commission. The agenda for the TCMV, the EU’s Technical Committee on Motor Vehicles, still reads “with possible vote”.",
+      "why_it_matters": "Our unofficial estimate of an EU yes on 15 December rises from 56 to 64 per cent: 93 per cent that the meeting is held × 80 per cent for a vote × 86 per cent for a qualified majority, given a vote.",
+      "norsk_sha": "c41ca4384d35"
+    },
     "tad-v14-3-13-europa-2026-12-08": {
       "title": "Tesla rolls out v14.3.13 in the EU countries that have approved it",
       "summary": "Since 4 December, Tesla has been rolling out Tesla Assisted Driving (TAD) v14.3.13 to HW4 cars in the EU countries that have approved the system. The version comes with software update 2026.45.3.1. According to Tesla’s release notes, the AI compiler has been rewritten, giving the system “20% faster reaction time”.",
