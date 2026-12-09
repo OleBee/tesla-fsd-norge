@@ -1,8 +1,8 @@
 {
   "sist_sjekket": "2026-12-09",
   "sist_sjekket_nb": "9. desember 2026",
-  "sist_oppdatert_iso": "2026-12-08T08:05:00+01:00",
-  "sist_oppdatert_nb": "8. desember 2026 kl. 08.05",
+  "sist_oppdatert_iso": "2026-12-09T14:00:00+01:00",
+  "sist_oppdatert_nb": "9. desember 2026 kl. 14.00",
   "svv_sist_oppdatert_nb": "3. desember 2026",
   "norge_kundegodkjent": false,
   "norge_status": "Statens vegvesen åpner fortsatt ikke for vanlig kundekjøring. Etaten er i dialog med Tesla og skriver 3. desember at den så langt ikke har fått de hendelsesrapportene den trenger om kjøring i Norge. Tesla Norge har lov til å teste med tre biler – begrenset testing, ikke din bil. Etter at Finland sa ja, sa Vegvesenet til ITavisen 17. november at etaten fortsatt har tre forbehold: hender av rattet i tettbygde strøk, fartsmarginen på 10 prosent og hvordan farten tilpasses når trafikken rundt kjører fortere enn fartsgrensen. Tyskland godtar den samme 10-prosentgrensen.",
@@ -82,10 +82,10 @@
     "neste_sikkerhet": "15. desember kl. 10.00–15.00 (utkast til agenda fra EU-kommisjonen), mulig avstemning",
     "dager_til": 6,
     "oktober_godkjenning_prosent": 0,
-    "sjanse_prosent": 56,
+    "sjanse_prosent": 64,
     "etikett": "Sjanse for TCMV-ja 15. desember – mulig avstemning, ikke lovet",
     "sannsynlig_utfall": "mulig ja",
-    "kommentar": "TCMV møtes tirsdag 15. desember 2026 kl. 10.00–15.00. Tesla Assisted Driving står som punkt 4 på utkastet til agenda, kl. 10.40–11.10, med mulig avstemning. Ifølge et svarbrev fra EU-kommisjonen, delt på X 30. november, lager Kommisjonen nå utkastet til gjennomføringsbeslutning som trolig blir lagt fram for komiteen i desember. Brevet er udatert og ikke lagt ut offisielt. Mulig avstemning er ikke et lovet ja: Komiteen kan også nøye seg med å drøfte saken videre. Statens vegvesen skriver nå at neste EU-møte er 15. desember, men at det ikke er avklart om det blir avstemning. Tesla-sjef Elon Musk sa 3. desember at Tesla trolig får EU-ja denne måneden. Det er hans forventning, ikke et vedtak. Vårt uoffisielle anslag for et ja 15. desember er 56 %. Det er beregnet som 93 % for at møtet holdes, 70 % for at det blir avstemning, og 86 % for kvalifisert flertall dersom det blir avstemning (93 % × 70 % × 86 % ≈ 56 %). Frankrikes samferdselsminister Philippe Tabarot sa 4. desember at Frankrike vil stemme ja dersom det blir avstemning.",
+    "kommentar": "TCMV møtes tirsdag 15. desember 2026 kl. 10.00–15.00. Tesla Assisted Driving står som punkt 4 på utkastet til agenda, kl. 10.40–11.10, med mulig avstemning. Ifølge et svarbrev fra EU-kommisjonen, delt på X 30. november, lager Kommisjonen nå utkastet til gjennomføringsbeslutning som trolig blir lagt fram for komiteen i desember. Brevet er udatert og ikke lagt ut offisielt. Mulig avstemning er ikke et lovet ja: Komiteen kan også nøye seg med å drøfte saken videre. Statens vegvesen skriver nå at neste EU-møte er 15. desember, men at det ikke er avklart om det blir avstemning. Kroatias typegodkjenningsmyndighet DZM svarte 9. desember at «the vote is scheduled for December 15, 2026». Det er et medlemsland som sier det, ikke Kommisjonen, og agendaen har fortsatt «with possible vote». Tesla-sjef Elon Musk sa 3. desember at Tesla trolig får EU-ja denne måneden. Det er hans forventning, ikke et vedtak. Vårt uoffisielle anslag for et ja 15. desember er 64 %. Det er beregnet som 93 % for at møtet holdes, 80 % for at det blir avstemning, og 86 % for kvalifisert flertall dersom det blir avstemning (93 % × 80 % × 86 % ≈ 64 %). Frankrikes samferdselsminister Philippe Tabarot sa 4. desember at Frankrike vil stemme ja dersom det blir avstemning.",
     "neste_iso": "2026-12-15T10:00:00+01:00",
     "neste_dato_nb": "15. desember 2026 – mulig avstemning",
     "neste_dato_er_anslag": false,
@@ -363,6 +363,11 @@
       "dato": "2026-12-06",
       "prosent": 56,
       "merknad": "beregnet fra faktorer"
+    },
+    {
+      "dato": "2026-12-09",
+      "prosent": 64,
+      "merknad": "beregnet fra faktorer"
     }
   ],
   "series_02": {
@@ -569,6 +574,16 @@
       "kilde": "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/",
       "kilder": [
         "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/"
+      ]
+    },
+    {
+      "dato": "2026-12-09",
+      "tekst": "Kroatias typegodkjenningsmyndighet DZM svarer at avstemningen er satt til 15. desember: «the vote is scheduled for December 15, 2026». Agendaen for møtet har fortsatt «with possible vote». Det er et medlemsland som sier det, ikke Kommisjonen.",
+      "fase": "passert",
+      "kilde": "https://x.com/TADWatcherDE/status/2130629386453840200",
+      "kilder": [
+        "https://x.com/TADWatcherDE/status/2130629386453840200",
+        "https://ec.europa.eu/transparency/comitology-register/screen/documents/119538/1"
       ]
     },
     {

@@ -6,12 +6,19 @@
     <atom:link href="https://tadnorge.no/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Uoffisiell statusside som følger godkjenningen av Tesla FSD Supervised (Tesla Assisted Driving) i Norge og EU. Nyheter med kilder fra Statens vegvesen, RDW, TCMV og EU.</description>
     <language>nb-NO</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:00:00 GMT</lastBuildDate>
     <image>
       <url>https://tadnorge.no/favicon-192.png</url>
       <title>TAD Norge – siste nytt om Tesla FSD i Norge og EU</title>
       <link>https://tadnorge.no/</link>
     </image>
+    <item>
+      <title>Kroatia sier at EU-avstemningen er satt til 15. desember</title>
+      <link>https://tadnorge.no/#kroatia-avstemning-15-desember-2026-12-09</link>
+      <guid isPermaLink="false">kroatia-avstemning-15-desember-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 13:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Kroatias typegodkjenningsmyndighet DZM skriver til @TADWatcherDE 9. desember om Tesla Assisted Driving: «Please be informed that the vote is scheduled for December 15, 2026». Det sier et medlemsland, ikke EU-kommisjonen. Agendaen for TCMV, EUs tekniske komité for motorvogner, har fortsatt «with possible vote», altså mulig avstemning.&lt;/p&gt;&lt;p&gt;Vårt uoffisielle anslag for EU-ja 15. desember går fra 56 til 64 %. Tre ting må skje:&lt;br&gt;– Møtet holdes: 93 %&lt;br&gt;– Det blir avstemning: 80 %&lt;br&gt;– Kvalifisert flertall stemmer ja: 86 %&lt;br&gt;Samlet: 0,93 ganger 0,80 ganger 0,86 = 64 %.&lt;/p&gt;&lt;p&gt;Kilde: &lt;a href="https://x.com/TADWatcherDE/status/2130629386453840200"&gt;https://x.com/TADWatcherDE/status/2130629386453840200&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Tesla sender ut v14.3.13 i EU-landene som har sagt ja</title>
       <link>https://tadnorge.no/#tad-v14-3-13-europa-2026-12-08</link>

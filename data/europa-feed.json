@@ -1,5 +1,5 @@
 {
-  "updated_iso": "2026-12-08T08:05:00+01:00",
+  "updated_iso": "2026-12-09T14:00:00+01:00",
   "standings": {
     "yes_countries": 12,
     "eu_population_pct": 28.6,
@@ -9,6 +9,26 @@
     "next_tcmv_certainty": "15. desember kl. 10.00–15.00 (utkast til agenda), mulig avstemning"
   },
   "items": [
+    {
+      "id": "kroatia-avstemning-15-desember-2026-12-09",
+      "iso": "2026-12-09T14:00:00+01:00",
+      "source": "news",
+      "title": "Kroatia sier at EU-avstemningen er satt til 15. desember",
+      "summary": "Kroatias typegodkjenningsmyndighet DZM skriver til @TADWatcherDE 9. desember om Tesla Assisted Driving: «Please be informed that the vote is scheduled for December 15, 2026». Det sier et medlemsland, ikke EU-kommisjonen. Agendaen for TCMV, EUs tekniske komité for motorvogner, har fortsatt «with possible vote», altså mulig avstemning.\n\nVårt uoffisielle anslag for EU-ja 15. desember går fra 56 til 64 %. Tre ting må skje:\n– Møtet holdes: 93 %\n– Det blir avstemning: 80 %\n– Kvalifisert flertall stemmer ja: 86 %\nSamlet: 0,93 ganger 0,80 ganger 0,86 = 64 %.",
+      "why_it_matters": "",
+      "url": "https://x.com/TADWatcherDE/status/2130629386453840200",
+      "sources": [
+        "https://x.com/TADWatcherDE/status/2130629386453840200",
+        "https://ec.europa.eu/transparency/comitology-register/screen/documents/119538/1"
+      ],
+      "tags": [
+        "kroatia",
+        "tcmv",
+        "tad",
+        "eu",
+        "news"
+      ]
+    },
     {
       "id": "tad-v14-3-13-europa-2026-12-08",
       "iso": "2026-12-08T08:05:00+01:00",

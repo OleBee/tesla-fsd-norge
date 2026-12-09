@@ -89,10 +89,15 @@ def esc(s) -> str:
     return re.sub(r"[&<>\"']", lambda m: f"&#{ord(m.group(0))};", "" if s is None else str(s))
 
 
+def br_lines(escaped: str) -> str:
+    """Enkelt linjeskift i et avsnitt blir <br>, så lister vises linje for linje."""
+    return escaped.replace("\n", "<br>")
+
+
 def summary_paragraphs(text: str) -> str:
     """Del summary på tom linje i flere <p class="feed-summary">. Ett avsnitt om det ikke er skift."""
     parts = [para.strip() for para in re.split(r"\n\s*\n", text or "") if para.strip()]
-    return "".join(f'<p class="feed-summary">{esc(para)}</p>' for para in parts)
+    return "".join(f'<p class="feed-summary">{br_lines(esc(para))}</p>' for para in parts)
 
 
 def feed_href(it: dict, lang: str = "nb") -> str:
@@ -248,7 +253,7 @@ def build_rss(feed: dict, lang: str = "nb") -> str:
             for para in re.split(r"\n\s*\n", it["summary"]):
                 para = para.strip()
                 if para:
-                    desc.append(f"<p>{x(para, quote=False)}</p>")
+                    desc.append(f"<p>{br_lines(x(para, quote=False))}</p>")
         for im in it.get("images") or []:
             if im and im.get("src"):
                 src_abs = im["src"] if im["src"].startswith("http") else f"{SITE}/{im['src'].lstrip('/')}"

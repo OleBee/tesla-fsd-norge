@@ -6,12 +6,19 @@
     <atom:link href="https://tadnorge.no/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Unofficial status site following the approval of Tesla FSD Supervised (Tesla Assisted Driving) in Norway and the EU. News sourced from the Norwegian Public Roads Administration (Statens vegvesen), RDW, TCMV and the EU.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:00:00 GMT</lastBuildDate>
     <image>
       <url>https://tadnorge.no/favicon-192.png</url>
       <title>TAD Norge – latest news on Tesla FSD in Norway and the EU</title>
       <link>https://tadnorge.no/en/</link>
     </image>
+    <item>
+      <title>Croatia says the EU vote is set for 15 December</title>
+      <link>https://tadnorge.no/en/#kroatia-avstemning-15-desember-2026-12-09</link>
+      <guid isPermaLink="false">kroatia-avstemning-15-desember-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 13:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Croatia’s type-approval authority, DZM, wrote to @TADWatcherDE on 9 December about Tesla Assisted Driving: “Please be informed that the vote is scheduled for December 15, 2026”. That comes from a member state, not the European Commission. The agenda for the TCMV, the EU’s Technical Committee on Motor Vehicles, still reads “with possible vote”.&lt;/p&gt;&lt;p&gt;Our unofficial estimate of an EU yes on 15 December rises from 56 to 64 per cent. Three things must happen:&lt;br&gt;– The meeting is held: 93 per cent&lt;br&gt;– There is a vote: 80 per cent&lt;br&gt;– A qualified majority votes yes: 86 per cent&lt;br&gt;Overall: 0.93 times 0.80 times 0.86 = 64 per cent.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://x.com/TADWatcherDE/status/2130629386453840200"&gt;https://x.com/TADWatcherDE/status/2130629386453840200&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Tesla rolls out v14.3.13 in the EU countries that have approved it</title>
       <link>https://tadnorge.no/en/#tad-v14-3-13-europa-2026-12-08</link>
