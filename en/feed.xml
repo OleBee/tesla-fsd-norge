@@ -6,12 +6,19 @@
     <atom:link href="https://tadnorge.no/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Unofficial status site following the approval of Tesla FSD Supervised (Tesla Assisted Driving) in Norway and the EU. News sourced from the Norwegian Public Roads Administration (Statens vegvesen), RDW, TCMV and the EU.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 13:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:15:00 GMT</lastBuildDate>
     <image>
       <url>https://tadnorge.no/favicon-192.png</url>
       <title>TAD Norge – latest news on Tesla FSD in Norway and the EU</title>
       <link>https://tadnorge.no/en/</link>
     </image>
+    <item>
+      <title>German minister sees good chance of EU agreement on Tesla Assisted Driving</title>
+      <link>https://tadnorge.no/en/#tyskland-bilger-eu-enighet-2026-12-09</link>
+      <guid isPermaLink="false">tyskland-bilger-eu-enighet-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 16:15:00 GMT</pubDate>
+      <description>&lt;p&gt;German Transport Minister Steffen Bilger (CDU) said on 9 December, according to Reuters, that a decision is expected in the next few days. Germany has 18.6 per cent of the EU population. This is a signal, not a vote.&lt;/p&gt;&lt;p&gt;“…there's a good chance that we'll actually be able to achieve European consensus within the framework we've established here as ministers.”&lt;/p&gt;&lt;p&gt;Our unofficial estimate of an EU yes on 15 December rises from 64 to 67 per cent. Three things must happen:&lt;br&gt;– The meeting is held: 93 per cent&lt;br&gt;– There is a vote: 80 per cent&lt;br&gt;– A qualified majority votes yes: 90 per cent&lt;br&gt;Overall: 0.93 times 0.80 times 0.90 = 67 per cent.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://uk.finance.yahoo.com/news/germany-expects-eu-agreement-tesla-150638584.html"&gt;https://uk.finance.yahoo.com/news/germany-expects-eu-agreement-tesla-150638584.html&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Croatia says the EU vote is set for 15 December</title>
       <link>https://tadnorge.no/en/#kroatia-avstemning-15-desember-2026-12-09</link>

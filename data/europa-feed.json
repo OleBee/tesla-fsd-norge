@@ -1,5 +1,5 @@
 {
-  "updated_iso": "2026-12-09T14:00:00+01:00",
+  "updated_iso": "2026-12-09T17:15:00+01:00",
   "standings": {
     "yes_countries": 12,
     "eu_population_pct": 28.6,
@@ -9,6 +9,29 @@
     "next_tcmv_certainty": "15. desember kl. 10.00–15.00 (utkast til agenda), mulig avstemning"
   },
   "items": [
+    {
+      "id": "tyskland-bilger-eu-enighet-2026-12-09",
+      "iso": "2026-12-09T17:15:00+01:00",
+      "source": "news",
+      "title": "Tysk minister ser god sjanse for EU-enighet om Tesla Assisted Driving",
+      "summary": "Tysklands samferdselsminister Steffen Bilger (CDU) sa 9. desember, ifølge Reuters, at en avgjørelse ventes om få dager. Tyskland har 18,6 % av EU-befolkningen. Dette er et signal, ikke en stemmegivning.\n\n«…there's a good chance that we'll actually be able to achieve European consensus within the framework we've established here as ministers.»\n\nVårt uoffisielle anslag for EU-ja 15. desember går fra 64 til 67 %. Tre ting må skje:\n– Møtet holdes: 93 %\n– Det blir avstemning: 80 %\n– Kvalifisert flertall stemmer ja: 90 %\nSamlet: 0,93 ganger 0,80 ganger 0,90 = 67 %.",
+      "why_it_matters": "",
+      "url": "https://uk.finance.yahoo.com/news/germany-expects-eu-agreement-tesla-150638584.html",
+      "sources": [
+        "https://uk.finance.yahoo.com/news/germany-expects-eu-agreement-tesla-150638584.html",
+        "https://de.investing.com/news/stock-market-news/teslaaktie-minister-sieht-gute-chancen-fur-fsd-in-europa--entscheidung-am-1512-3805165",
+        "https://www.bmv.de/SharedDocs/DE/Artikel/StV/Digitalisierung-der-Mobilitaet/aktueller-stand-tesla-assistenzsysteme.html",
+        "https://ec.europa.eu/transparency/comitology-register/screen/documents/119538/1"
+      ],
+      "tags": [
+        "germany",
+        "bmv",
+        "tcmv",
+        "tad",
+        "eu",
+        "news"
+      ]
+    },
     {
       "id": "kroatia-avstemning-15-desember-2026-12-09",
       "iso": "2026-12-09T14:00:00+01:00",
