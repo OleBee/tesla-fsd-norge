@@ -6,12 +6,19 @@
     <atom:link href="https://tadnorge.no/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Unofficial status site following the approval of Tesla FSD Supervised (Tesla Assisted Driving) in Norway and the EU. News sourced from the Norwegian Public Roads Administration (Statens vegvesen), RDW, TCMV and the EU.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 16:15:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:35:00 GMT</lastBuildDate>
     <image>
       <url>https://tadnorge.no/favicon-192.png</url>
       <title>TAD Norge – latest news on Tesla FSD in Norway and the EU</title>
       <link>https://tadnorge.no/en/</link>
     </image>
+    <item>
+      <title>Tesla shows TAD in Oslo traffic</title>
+      <link>https://tadnorge.no/en/#tesla-europe-video-norge-2026-12-10</link>
+      <guid isPermaLink="false">tesla-europe-video-norge-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 21:35:00 GMT</pubDate>
+      <description>&lt;p&gt;Tesla Europe posted a video on Thursday evening with driving clips from across Europe and the text “Things we’ve seen while waiting for regulatory approval”.&lt;/p&gt;&lt;p&gt;Four of the clips are from Norway. In one of them, the car slows for the number 34 bus to Tåsen on a narrow road in Oslo. Tesla Assisted Driving is engaged in all the Norwegian clips.&lt;/p&gt;&lt;p&gt;Norwegian owners are still waiting. The next chance is the TCMV meeting on 15 December.&lt;/p&gt;&lt;p&gt;&lt;img src="https://tadnorge.no/assets/nyheter/tesla-europe-tad-norge-buss-2026-12-10.jpg" alt="Still from Tesla Europe’s video, the clip “Slowing for oncoming bus”, labelled “Norway”: a red bus with the destination sign “34 Tåsen” comes towards the car on a narrow road. On the pavement to the right, a person walks with a pram and a dog. Top right, the car’s visualisation shows the text “Tesla Assisted Driving Engaged”."&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Photo: Tesla Europe / X&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://x.com/teslaeurope/status/2131131404226593175"&gt;https://x.com/teslaeurope/status/2131131404226593175&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Draft EU decision on TAD is in the register</title>
       <link>https://tadnorge.no/en/#tcmv-utkast-vedtak-register-2026-12-10</link>

@@ -1,6 +1,18 @@
 {
   "_om": "Engelsk tekst for /en/. Fakta, datoer, kilder og bilder hentes fra data/europa-feed.json; her ligger bare oversatt tekst per sak (id). Se scripts/validate_engelsk.py.",
   "items": {
+    "tesla-europe-video-norge-2026-12-10": {
+      "title": "Tesla shows TAD in Oslo traffic",
+      "summary": "Tesla Europe posted a video on Thursday evening with driving clips from across Europe and the text “Things we’ve seen while waiting for regulatory approval”.\n\nFour of the clips are from Norway. In one of them, the car slows for the number 34 bus to Tåsen on a narrow road in Oslo. Tesla Assisted Driving is engaged in all the Norwegian clips.\n\nNorwegian owners are still waiting. The next chance is the TCMV meeting on 15 December.",
+      "why_it_matters": "",
+      "images": [
+        {
+          "alt": "Still from Tesla Europe’s video, the clip “Slowing for oncoming bus”, labelled “Norway”: a red bus with the destination sign “34 Tåsen” comes towards the car on a narrow road. On the pavement to the right, a person walks with a pram and a dog. Top right, the car’s visualisation shows the text “Tesla Assisted Driving Engaged”.",
+          "caption": "Photo: Tesla Europe / X"
+        }
+      ],
+      "norsk_sha": "b923827d9232"
+    },
     "tcmv-utkast-vedtak-register-2026-12-10": {
       "title": "Draft EU decision on TAD is in the register",
       "summary": "A draft decision was entered on 10 December in the EU register for committee meetings, for the meeting of the motor vehicles committee on 15 December: “COMMISSION IMPLEMENTING DECISION of XXX on authorising the Kingdom of the Netherlands to grant EU type-approval for the ‘Tesla Assisted Driving’ system”. The content is not public.\n\nOur unofficial estimate of an EU yes on 15 December rises from 67 to 71 per cent. Three things must happen:\n– The meeting is held: 93 per cent\n– There is a vote: 85 per cent\n– A qualified majority votes yes: 90 per cent\nOverall: 0.93 times 0.85 times 0.90 = 71 per cent.",
