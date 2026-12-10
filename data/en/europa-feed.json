@@ -2,17 +2,16 @@
   "_om": "Engelsk tekst for /en/. Fakta, datoer, kilder og bilder hentes fra data/europa-feed.json; her ligger bare oversatt tekst per sak (id). Se scripts/validate_engelsk.py.",
   "items": {
     "tesla-europe-video-norge-2026-12-10": {
-      "title": "Tesla Europe shows Tesla Assisted Driving on Norwegian roads",
-      "summary": "Tesla Europe posted a video on X on 10 December at 21.58 with the text “Things we’ve seen while waiting for regulatory approval”. Four of the clips are labelled “Norway”, and all of them show “Tesla Assisted Driving Engaged”. In the clip “Slowing for oncoming bus”, a red bus marked “34 Tåsen” comes towards the car on a narrow road. The video does not say who was driving, or under what permission. Norwegian owners still cannot use the system. The next chance is the TCMV meeting on 15 December.",
+      "title": "Tesla shows TAD in Oslo traffic",
+      "summary": "Tesla Europe posted a video on Thursday evening with driving clips from across Europe and the text “Things we’ve seen while waiting for regulatory approval”.\n\nFour of the clips are from Norway. In one of them, the car slows for the number 34 bus to Tåsen on a narrow road in Oslo. Tesla Assisted Driving is engaged in all the Norwegian clips.\n\nNorwegian owners are still waiting. The next chance is the TCMV meeting on 15 December.",
       "why_it_matters": "",
       "images": [
         {
           "alt": "Still from Tesla Europe’s video, the clip “Slowing for oncoming bus”, labelled “Norway”: a red bus with the destination sign “34 Tåsen” comes towards the car on a narrow road. On the pavement to the right, a person walks with a pram and a dog. Top right, the car’s visualisation shows the text “Tesla Assisted Driving Engaged”.",
-          "caption": "Still from the clip “Slowing for oncoming bus” in Tesla Europe’s video. Photo: Tesla Europe / X",
-          "source_label": "Tesla Europe on X"
+          "caption": "Photo: Tesla Europe / X"
         }
       ],
-      "norsk_sha": "2ee991b0a387"
+      "norsk_sha": "b923827d9232"
     },
     "tcmv-utkast-vedtak-register-2026-12-10": {
       "title": "Draft EU decision on TAD is in the register",

@@ -13,8 +13,8 @@
       "id": "tesla-europe-video-norge-2026-12-10",
       "iso": "2026-12-10T22:35:00+01:00",
       "source": "news",
-      "title": "Tesla Europe viser Tesla Assisted Driving på norske veier",
-      "summary": "Tesla Europe la 10. desember kl. 21.58 ut en video på X med teksten «Things we’ve seen while waiting for regulatory approval». Fire av klippene er merket «Norway», og alle viser «Tesla Assisted Driving Engaged». I klippet «Slowing for oncoming bus» kommer en rød buss merket «34 Tåsen» imot på en smal vei. Videoen opplyser ikke hvem som kjørte, eller med hvilken tillatelse. Norske eiere kan fortsatt ikke bruke systemet. Neste sjanse er TCMV-møtet 15. desember.",
+      "title": "Tesla viser TAD i Oslo-trafikken",
+      "summary": "Tesla Europe la torsdag kveld ut en video med kjøreklipp fra hele Europa og teksten «Things we’ve seen while waiting for regulatory approval».\n\nFire av klippene er fra Norge. I ett av dem bremser bilen for 34-bussen mot Tåsen på en smal vei i Oslo. Tesla Assisted Driving står på i alle de norske klippene.\n\nNorske eiere venter fortsatt. Neste sjanse er TCMV-møtet 15. desember.",
       "why_it_matters": "",
       "url": "https://x.com/teslaeurope/status/2131131404226593175",
       "sources": [
@@ -33,9 +33,7 @@
           "width": 1920,
           "height": 1080,
           "alt": "Stillbilde fra Tesla Europes video, klippet «Slowing for oncoming bus», merket «Norway»: en rød buss med destinasjonsskiltet «34 Tåsen» kommer imot på en smal vei. På fortauet til høyre går en person med barnevogn og en hund. Øverst til høyre vises bilens visualisering med teksten «Tesla Assisted Driving Engaged».",
-          "caption": "Stillbilde fra klippet «Slowing for oncoming bus» i Tesla Europes video. Foto: Tesla Europe / X",
-          "source_url": "https://x.com/teslaeurope/status/2131131404226593175",
-          "source_label": "Tesla Europe på X"
+          "caption": "Foto: Tesla Europe / X"
         }
       ]
     },
