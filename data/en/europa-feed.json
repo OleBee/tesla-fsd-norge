@@ -1,6 +1,12 @@
 {
   "_om": "Engelsk tekst for /en/. Fakta, datoer, kilder og bilder hentes fra data/europa-feed.json; her ligger bare oversatt tekst per sak (id). Se scripts/validate_engelsk.py.",
   "items": {
+    "tcmv-utkast-vedtak-register-2026-12-10": {
+      "title": "Draft EU decision on TAD is in the register",
+      "summary": "A draft decision was entered on 10 December in the EU register for committee meetings, for the meeting of the motor vehicles committee on 15 December: “COMMISSION IMPLEMENTING DECISION of XXX on authorising the Kingdom of the Netherlands to grant EU type-approval for the ‘Tesla Assisted Driving’ system”. The content is not public.\n\nOur unofficial estimate of an EU yes on 15 December rises from 67 to 71 per cent. Three things must happen:\n– The meeting is held: 93 per cent\n– There is a vote: 85 per cent\n– A qualified majority votes yes: 90 per cent\nOverall: 0.93 times 0.85 times 0.90 = 71 per cent.",
+      "why_it_matters": "",
+      "norsk_sha": "a7ad5fcc786c"
+    },
     "tyskland-bilger-eu-enighet-2026-12-09": {
       "title": "German minister sees good chance of EU agreement on Tesla Assisted Driving",
       "summary": "German Transport Minister Steffen Bilger (CDU) said on 9 December, according to Reuters, that a decision is expected in the next few days. Germany has 18.6 per cent of the EU population. This is a signal, not a vote.\n\n“…there's a good chance that we'll actually be able to achieve European consensus within the framework we've established here as ministers.”\n\nOur unofficial estimate of an EU yes on 15 December rises from 64 to 67 per cent. Three things must happen:\n– The meeting is held: 93 per cent\n– There is a vote: 80 per cent\n– A qualified majority votes yes: 90 per cent\nOverall: 0.93 times 0.80 times 0.90 = 67 per cent.",

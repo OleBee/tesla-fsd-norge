@@ -1,8 +1,8 @@
 {
   "sist_sjekket": "2026-12-10",
   "sist_sjekket_nb": "10. desember 2026",
-  "sist_oppdatert_iso": "2026-12-09T17:15:00+01:00",
-  "sist_oppdatert_nb": "9. desember 2026 kl. 17.15",
+  "sist_oppdatert_iso": "2026-12-10T11:55:00+01:00",
+  "sist_oppdatert_nb": "10. desember 2026 kl. 11.55",
   "svv_sist_oppdatert_nb": "3. desember 2026",
   "norge_kundegodkjent": false,
   "norge_status": "Statens vegvesen åpner fortsatt ikke for vanlig kundekjøring. Etaten er i dialog med Tesla og skriver 3. desember at den så langt ikke har fått de hendelsesrapportene den trenger om kjøring i Norge. Tesla Norge har lov til å teste med tre biler – begrenset testing, ikke din bil. Etter at Finland sa ja, sa Vegvesenet til ITavisen 17. november at etaten fortsatt har tre forbehold: hender av rattet i tettbygde strøk, fartsmarginen på 10 prosent og hvordan farten tilpasses når trafikken rundt kjører fortere enn fartsgrensen. Tyskland godtar den samme 10-prosentgrensen.",
@@ -82,10 +82,10 @@
     "neste_sikkerhet": "15. desember kl. 10.00–15.00 (utkast til agenda fra EU-kommisjonen), mulig avstemning",
     "dager_til": 5,
     "oktober_godkjenning_prosent": 0,
-    "sjanse_prosent": 67,
+    "sjanse_prosent": 71,
     "etikett": "Sjanse for TCMV-ja 15. desember – mulig avstemning, ikke lovet",
     "sannsynlig_utfall": "mulig ja",
-    "kommentar": "TCMV møtes tirsdag 15. desember 2026 kl. 10.00–15.00. Tesla Assisted Driving står som punkt 4 på utkastet til agenda, kl. 10.40–11.10, med mulig avstemning. Ifølge et svarbrev fra EU-kommisjonen, delt på X 30. november, lager Kommisjonen nå utkastet til gjennomføringsbeslutning som trolig blir lagt fram for komiteen i desember. Brevet er udatert og ikke lagt ut offisielt. Mulig avstemning er ikke et lovet ja: Komiteen kan også nøye seg med å drøfte saken videre. Statens vegvesen skriver nå at neste EU-møte er 15. desember, men at det ikke er avklart om det blir avstemning. Kroatias typegodkjenningsmyndighet DZM svarte 9. desember at «the vote is scheduled for December 15, 2026». Det er et medlemsland som sier det, ikke Kommisjonen, og agendaen har fortsatt «with possible vote». Tysklands samferdselsminister Steffen Bilger sa 9. desember i Berlin, ifølge Reuters, at han ser god sjanse for europeisk enighet og venter en avgjørelse i løpet av få dager. Tyskland har 18,6 % av EU-befolkningen. Det er et signal, ikke en tysk stemmegivning. Tesla-sjef Elon Musk sa 3. desember at Tesla trolig får EU-ja denne måneden. Det er hans forventning, ikke et vedtak. Vårt uoffisielle anslag for et ja 15. desember er 67 %. Det er beregnet som 93 % for at møtet holdes, 80 % for at det blir avstemning, og 90 % for kvalifisert flertall dersom det blir avstemning (93 % × 80 % × 90 % ≈ 67 %). Frankrikes samferdselsminister Philippe Tabarot sa 4. desember at Frankrike vil stemme ja dersom det blir avstemning.",
+    "kommentar": "TCMV møtes tirsdag 15. desember 2026 kl. 10.00–15.00. Tesla Assisted Driving står som punkt 4 på utkastet til agenda, kl. 10.40–11.10, med mulig avstemning. Ifølge et svarbrev fra EU-kommisjonen, delt på X 30. november, lager Kommisjonen nå utkastet til gjennomføringsbeslutning som trolig blir lagt fram for komiteen i desember. Brevet er udatert og ikke lagt ut offisielt. Mulig avstemning er ikke et lovet ja: Komiteen kan også nøye seg med å drøfte saken videre. Statens vegvesen skriver nå at neste EU-møte er 15. desember, men at det ikke er avklart om det blir avstemning. Kroatias typegodkjenningsmyndighet DZM svarte 9. desember at «the vote is scheduled for December 15, 2026». Det er et medlemsland som sier det, ikke Kommisjonen, og agendaen har fortsatt «with possible vote». Tysklands samferdselsminister Steffen Bilger sa 9. desember i Berlin, ifølge Reuters, at han ser god sjanse for europeisk enighet og venter en avgjørelse i løpet av få dager. Tyskland har 18,6 % av EU-befolkningen. Det er et signal, ikke en tysk stemmegivning. Tesla-sjef Elon Musk sa 3. desember at Tesla trolig får EU-ja denne måneden. Det er hans forventning, ikke et vedtak. Et utkast til gjennomføringsvedtak om Tesla Assisted Driving ble 10. desember lagt inn i komitologiregisteret, knyttet til møtet 15. desember. Innholdet er ikke offentlig. Vårt uoffisielle anslag for et ja 15. desember er 71 %. Det er beregnet som 93 % for at møtet holdes, 85 % for at det blir avstemning, og 90 % for kvalifisert flertall dersom det blir avstemning (93 % × 85 % × 90 % ≈ 71 %). Frankrikes samferdselsminister Philippe Tabarot sa 4. desember at Frankrike vil stemme ja dersom det blir avstemning.",
     "neste_iso": "2026-12-15T10:00:00+01:00",
     "neste_dato_nb": "15. desember 2026 – mulig avstemning",
     "neste_dato_er_anslag": false,
@@ -373,6 +373,11 @@
       "dato": "2026-12-09",
       "prosent": 67,
       "merknad": "beregnet fra faktorer; Bilger 9.12"
+    },
+    {
+      "dato": "2026-12-10",
+      "prosent": 71,
+      "merknad": "beregnet fra faktorer; utkast til vedtak i registeret 10.12"
     }
   ],
   "series_02": {
@@ -600,6 +605,16 @@
         "https://uk.finance.yahoo.com/news/germany-expects-eu-agreement-tesla-150638584.html",
         "https://de.investing.com/news/stock-market-news/teslaaktie-minister-sieht-gute-chancen-fur-fsd-in-europa--entscheidung-am-1512-3805165",
         "https://www.bmv.de/SharedDocs/DE/Artikel/StV/Digitalisierung-der-Mobilitaet/aktueller-stand-tesla-assistenzsysteme.html",
+        "https://ec.europa.eu/transparency/comitology-register/screen/documents/119538/1"
+      ]
+    },
+    {
+      "dato": "2026-12-10",
+      "tekst": "Et utkast til gjennomføringsvedtak om Tesla Assisted Driving ble lagt inn i EUs komitologiregister 10. desember kl. 10.51 norsk tid, knyttet til TCMV-møtet 15. desember. Registeret viser status «transmitted». Innholdet er ikke offentlig. Agendaen har fortsatt «with possible vote».",
+      "fase": "passert",
+      "kilde": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120043/1/consult?lang=en",
+      "kilder": [
+        "https://ec.europa.eu/transparency/comitology-register/screen/documents/120043/1/consult?lang=en",
         "https://ec.europa.eu/transparency/comitology-register/screen/documents/119538/1"
       ]
     },
