@@ -1,8 +1,8 @@
 {
   "sist_sjekket": "2026-12-10",
   "sist_sjekket_nb": "10. desember 2026",
-  "sist_oppdatert_iso": "2026-12-10T11:55:00+01:00",
-  "sist_oppdatert_nb": "10. desember 2026 kl. 11.55",
+  "sist_oppdatert_iso": "2026-12-10T22:35:00+01:00",
+  "sist_oppdatert_nb": "10. desember 2026 kl. 22.35",
   "svv_sist_oppdatert_nb": "3. desember 2026",
   "norge_kundegodkjent": false,
   "norge_status": "Statens vegvesen åpner fortsatt ikke for vanlig kundekjøring. Etaten er i dialog med Tesla og skriver 3. desember at den så langt ikke har fått de hendelsesrapportene den trenger om kjøring i Norge. Tesla Norge har lov til å teste med tre biler – begrenset testing, ikke din bil. Etter at Finland sa ja, sa Vegvesenet til ITavisen 17. november at etaten fortsatt har tre forbehold: hender av rattet i tettbygde strøk, fartsmarginen på 10 prosent og hvordan farten tilpasses når trafikken rundt kjører fortere enn fartsgrensen. Tyskland godtar den samme 10-prosentgrensen.",
@@ -616,6 +616,15 @@
       "kilder": [
         "https://ec.europa.eu/transparency/comitology-register/screen/documents/120043/1/consult?lang=en",
         "https://ec.europa.eu/transparency/comitology-register/screen/documents/119538/1"
+      ]
+    },
+    {
+      "dato": "2026-12-10",
+      "tekst": "Tesla Europe legger ut en video på X med teksten «Things we’ve seen while waiting for regulatory approval». Fire av klippene er merket «Norway», og alle viser «Tesla Assisted Driving Engaged». I ett av dem kommer en rød buss merket «34 Tåsen» imot.",
+      "fase": "passert",
+      "kilde": "https://x.com/teslaeurope/status/2131131404226593175",
+      "kilder": [
+        "https://x.com/teslaeurope/status/2131131404226593175"
       ]
     },
     {

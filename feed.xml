@@ -6,12 +6,19 @@
     <atom:link href="https://tadnorge.no/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Uoffisiell statusside som følger godkjenningen av Tesla FSD Supervised (Tesla Assisted Driving) i Norge og EU. Nyheter med kilder fra Statens vegvesen, RDW, TCMV og EU.</description>
     <language>nb-NO</language>
-    <lastBuildDate>Wed, 09 Dec 2026 16:15:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:35:00 GMT</lastBuildDate>
     <image>
       <url>https://tadnorge.no/favicon-192.png</url>
       <title>TAD Norge – siste nytt om Tesla FSD i Norge og EU</title>
       <link>https://tadnorge.no/</link>
     </image>
+    <item>
+      <title>Tesla Europe viser Tesla Assisted Driving på norske veier</title>
+      <link>https://tadnorge.no/#tesla-europe-video-norge-2026-12-10</link>
+      <guid isPermaLink="false">tesla-europe-video-norge-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 21:35:00 GMT</pubDate>
+      <description>&lt;p&gt;Tesla Europe la 10. desember kl. 21.58 ut en video på X med teksten «Things we’ve seen while waiting for regulatory approval». Fire av klippene er merket «Norway», og alle viser «Tesla Assisted Driving Engaged». I klippet «Slowing for oncoming bus» kommer en rød buss merket «34 Tåsen» imot på en smal vei. Videoen opplyser ikke hvem som kjørte, eller med hvilken tillatelse. Norske eiere kan fortsatt ikke bruke systemet. Neste sjanse er TCMV-møtet 15. desember.&lt;/p&gt;&lt;p&gt;&lt;img src="https://tadnorge.no/assets/nyheter/tesla-europe-tad-norge-buss-2026-12-10.jpg" alt="Stillbilde fra Tesla Europes video, klippet «Slowing for oncoming bus», merket «Norway»: en rød buss med destinasjonsskiltet «34 Tåsen» kommer imot på en smal vei. På fortauet til høyre går en person med barnevogn og en hund. Øverst til høyre vises bilens visualisering med teksten «Tesla Assisted Driving Engaged»."&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Stillbilde fra klippet «Slowing for oncoming bus» i Tesla Europes video. Foto: Tesla Europe / X&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Kilde: &lt;a href="https://x.com/teslaeurope/status/2131131404226593175"&gt;https://x.com/teslaeurope/status/2131131404226593175&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Utkast til EU-vedtak om TAD ligger i registeret</title>
       <link>https://tadnorge.no/#tcmv-utkast-vedtak-register-2026-12-10</link>
