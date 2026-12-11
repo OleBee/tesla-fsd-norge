@@ -198,12 +198,38 @@ def replace_block(text: str, name: str, body: str) -> str:
     return text[:m.start()] + block + text[m.end():]
 
 
+MAANEDER_NB = ["januar", "februar", "mars", "april", "mai", "juni", "juli", "august", "september", "oktober", "november", "desember"]
+MONTHS_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+
+
+def maaned_aar(lang: str = "nb", naa: datetime | None = None) -> str:
+    """Inneværende måned og år i norsk tid (Europe/Oslo), f.eks. «desember 2026» / «December 2026»."""
+    d = (naa or datetime.now(timezone.utc)).astimezone(ZoneInfo("Europe/Oslo"))
+    return f"{(MONTHS_EN if lang == 'en' else MAANEDER_NB)[d.month - 1]} {d.year}"
+
+
+def fyll_maaned_aar(tekst: str, lang: str = "nb") -> str:
+    v = maaned_aar(lang)
+    return tekst.replace("{maaned_aar}", v).replace("{month_year}", v)
+
+
+def sett_norge_etikett(text: str, status: dict, lang: str = "nb") -> str:
+    """Skriver etiketten på Norge-kortet (statisk fallback) fra status, med måned og år satt inn."""
+    etikett = ((status.get("norge_denne_maneden") or {}).get("etikett") or "").strip()
+    if not etikett:
+        return text
+    ny = html.escape(fyll_maaned_aar(etikett, lang), quote=False)
+    return re.sub(r'(<p class="stat-label" id="norge-etikett">).*?(</p>)',
+                  lambda m: m.group(1) + ny + m.group(2), text, count=1, flags=re.S)
+
+
 def build_index(feed: dict, status: dict, lang: str = "nb") -> str:
     p = ROOT / ("en/index.html" if lang == "en" else "index.html")
     text = p.read_text(encoding="utf-8")
     indent = "            "
     text = replace_block(text, "FEED", static_feed(feed.get("items") or [], indent, lang))
     text = replace_block(text, "TIDSLINJE", static_timeline(status, indent, lang))
+    text = sett_norge_etikett(text, status, lang)
     return text
 
 

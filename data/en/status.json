@@ -3,7 +3,7 @@
   "norsk_sha": {
     "norge_status": "ea1534b9e61e",
     "tcmv": "26967a9667a5",
-    "norge_denne_maneden": "914c3e46f07e",
+    "norge_denne_maneden": "538b2eddb99a",
     "series_02": "264f390d6a7f"
   },
   "norge_status": "Statens vegvesen, the Norwegian Public Roads Administration, still does not allow ordinary customer use. The agency is in dialogue with Tesla and wrote on 3 December that it has so far not received the incident reports it needs about driving in Norway. Tesla Norway is allowed to test with three cars – limited testing, not your car. After Finland said yes, the agency told ITavisen on 17 November that it still has three reservations: hands off the wheel in built-up areas, the 10 per cent speed margin, and how speed is adapted when surrounding traffic is travelling faster than the speed limit. Germany accepts the same 10 per cent cap.",
@@ -17,7 +17,7 @@
     "anslag_begrunnelse": "The date and time appear in the draft agenda for the 120th TCMV meeting, dated Brussels, 24 November 2026 (Ares(2026)10983140). The document is in the European Commission’s public register of committee meetings (the comitology register). The meeting is on 15 December from 10.00 to 15.00, and the Tesla case is item 4 from 10.40 to 11.10, “with possible vote”. The countdown runs to the start of the meeting at 10.00. The meeting was first set for 1 December, according to RDW. The Commission told Reuters on 25 November that it had been postponed to 15 December. The agenda is a draft, and whether the committee will actually vote, and vote yes, is still uncertain. The same date is used in the countdown model."
   },
   "norge_denne_maneden": {
-    "etikett": "Chance that you as a Tesla owner in Norway can use TAD before the end of this month",
+    "etikett": "Chance that you as a Tesla owner in Norway can use TAD before the end of {month_year}",
     "kommentar": "Unofficial judgement figure – not from Statens vegvesen. The October meeting was held without a vote. SVV is not considering introducing the system in Norway ahead of the EU as long as it does not meet UN Reg. 171. The next TCMV meeting is on 15 December 2026, and the Tesla case is on the agenda with a possible vote. The transport minister told the Christian Democrats (KrF) on 16 October that Norway is awaiting the EU’s decision."
   },
   "series_02": {

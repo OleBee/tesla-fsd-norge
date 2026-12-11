@@ -315,6 +315,44 @@
     });
   }
 
+  /* Norge-kortet: {maaned_aar} / {month_year} i etiketten blir inneværende måned og år
+     i norsk tid (Europe/Oslo), så kortet følger måneden automatisk (Ole 11.12.2026). */
+  var MAANEDER_NB = ["januar", "februar", "mars", "april", "mai", "juni", "juli", "august", "september", "oktober", "november", "desember"];
+  var MONTHS_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  function maanedAarOslo(en) {
+    var naa = new Date();
+    var m, y;
+    try {
+      var deler = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Oslo", month: "numeric", year: "numeric" }).formatToParts(naa);
+      deler.forEach(function (d) {
+        if (d.type === "month") m = parseInt(d.value, 10);
+        if (d.type === "year") y = parseInt(d.value, 10);
+      });
+    } catch (e) { /* faller tilbake under */ }
+    if (!(m >= 1 && m <= 12) || !y) {
+      /* Uten tidssonestøtte: UTC forskjøvet med norsk tid (+1 t vinter, +2 t sommer) */
+      var u = new Date(naa.getTime() + 60 * 60000);
+      var mm = u.getUTCMonth();
+      var sisteSondag = function (aar, mnd) {
+        var d = new Date(Date.UTC(aar, mnd + 1, 0));
+        return d.getUTCDate() - d.getUTCDay();
+      };
+      var sommer = (mm > 2 && mm < 9) ||
+        (mm === 2 && (u.getUTCDate() > sisteSondag(u.getUTCFullYear(), 2) || (u.getUTCDate() === sisteSondag(u.getUTCFullYear(), 2) && u.getUTCHours() >= 1))) ||
+        (mm === 9 && !(u.getUTCDate() > sisteSondag(u.getUTCFullYear(), 9) || (u.getUTCDate() === sisteSondag(u.getUTCFullYear(), 9) && u.getUTCHours() >= 1)));
+      if (sommer) u = new Date(u.getTime() + 60 * 60000);
+      m = u.getUTCMonth() + 1;
+      y = u.getUTCFullYear();
+    }
+    return (en ? MONTHS_EN : MAANEDER_NB)[m - 1] + " " + y;
+  }
+  function fyllMaanedAar(tekst, en) {
+    if (typeof tekst !== "string") return tekst;
+    if (tekst.indexOf("{maaned_aar}") < 0 && tekst.indexOf("{month_year}") < 0) return tekst;
+    var v = maanedAarOslo(en);
+    return tekst.split("{maaned_aar}").join(v).split("{month_year}").join(v);
+  }
+
   /* —— Status cards —— */
   function applyStatus(data) {
     if (!data) return;
@@ -323,7 +361,7 @@
     if (Object.prototype.hasOwnProperty.call(nm, "prosent")) {
       setChance("kort-norge", "norge-tall", "norge-fyll", nm.prosent);
     }
-    if (nm.etikett) setText("norge-etikett", nm.etikett);
+    if (nm.etikett) setText("norge-etikett", fyllMaanedAar(nm.etikett, EN));
 
     var tm = data.tcmv || {};
     if (tm.neste_iso) state.tcmvIso = tm.neste_iso;
