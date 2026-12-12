@@ -175,7 +175,9 @@ def static_feed(items: list[dict], indent: str, lang: str = "nb") -> str:
 def static_timeline(status: dict, indent: str, lang: str = "nb") -> str:
     date_fn = en_date if lang == "en" else nb_date
     out = []
-    for it in status.get("timeline") or []:
+    # Nyeste dato først (Ole 12.12.2026). Oppføringer med samme dato står sist lagt inn først.
+    tl = status.get("timeline") or []
+    for it in sorted(reversed(tl), key=lambda e: str(e.get("dato") or ""), reverse=True):
         fase = it.get("fase") or "passert"
         cls = ' class="neste"' if fase in ("neste", "next") else (' class="langsiktig"' if fase == "langsiktig" else "")
         when = it.get("dato_visning") or (date_fn(it["dato"]) if it.get("dato") else "—")

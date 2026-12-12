@@ -292,11 +292,22 @@
     return items;
   }
 
+  /* Tidslinjen vises med nyeste dato først (Ole 12.12.2026). Sorteringen skjer på en kopi,
+     så rekkefølgen i data/status.json, som de engelske nøklene «dato#n» følger, er uendret.
+     Oppføringer med samme dato står med den sist innlagte først. */
+  function nyesteForst(items) {
+    return (items || []).map(function (it, i) { return { it: it, i: i }; }).sort(function (a, b) {
+      var d = String(b.it.dato || "").localeCompare(String(a.it.dato || ""));
+      return d !== 0 ? d : b.i - a.i;
+    }).map(function (x) { return x.it; });
+  }
+
   function renderTimeline(status) {
     var list = document.getElementById("tl-list") || document.getElementById("timeline");   /* /en/: id="timeline" er fanen */
     var items = (status && status.timeline && status.timeline.length)
       ? status.timeline
       : buildFallbackTimeline(status || {});
+    items = nyesteForst(items);
     list.innerHTML = "";
     items.forEach(function (it) {
       var li = document.createElement("li");
