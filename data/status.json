@@ -1,8 +1,8 @@
 {
   "sist_sjekket": "2026-12-13",
   "sist_sjekket_nb": "13. desember 2026",
-  "sist_oppdatert_iso": "2026-12-10T22:35:00+01:00",
-  "sist_oppdatert_nb": "10. desember 2026 kl. 22.35",
+  "sist_oppdatert_iso": "2026-12-14T06:00:00+01:00",
+  "sist_oppdatert_nb": "14. desember 2026 kl. 06.00",
   "svv_sist_oppdatert_nb": "3. desember 2026",
   "norge_kundegodkjent": false,
   "norge_status": "Statens vegvesen åpner fortsatt ikke for vanlig kundekjøring. Etaten er i dialog med Tesla og skriver 3. desember at den så langt ikke har fått de hendelsesrapportene den trenger om kjøring i Norge. Tesla Norge har lov til å teste med tre biler – begrenset testing, ikke din bil. Etter at Finland sa ja, sa Vegvesenet til ITavisen 17. november at etaten fortsatt har tre forbehold: hender av rattet i tettbygde strøk, fartsmarginen på 10 prosent og hvordan farten tilpasses når trafikken rundt kjører fortere enn fartsgrensen. Tyskland godtar den samme 10-prosentgrensen.",
@@ -625,6 +625,17 @@
       "kilde": "https://x.com/teslaeurope/status/2131131404226593175",
       "kilder": [
         "https://x.com/teslaeurope/status/2131131404226593175"
+      ]
+    },
+    {
+      "dato": "2026-12-13",
+      "tekst": "Tesla Europe svarer EU-kommisjonen på X kl. 22.21: «💯 Ready to contribute». Svaret siterer Teslas post fra 4. desember om at FSD siden april har vært «over 3x safer than manual driving» over 226 millioner kilometer i 12 EU-land. Kommisjonen skrev at 19 350 mennesker døde på veiene i EU i 2025.",
+      "fase": "passert",
+      "kilde": "https://x.com/teslaeurope/status/2132224444852830364",
+      "kilder": [
+        "https://x.com/teslaeurope/status/2132224444852830364",
+        "https://x.com/EU_Commission/status/2132057616939364661",
+        "https://x.com/teslaeurope/status/2128765632338354667"
       ]
     },
     {
