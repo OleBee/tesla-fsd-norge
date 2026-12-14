@@ -1,5 +1,5 @@
 {
-  "updated_iso": "2026-12-10T22:35:00+01:00",
+  "updated_iso": "2026-12-14T06:00:00+01:00",
   "standings": {
     "yes_countries": 12,
     "eu_population_pct": 28.6,
@@ -9,6 +9,27 @@
     "next_tcmv_certainty": "15. desember kl. 10.00–15.00 (utkast til agenda), mulig avstemning"
   },
   "items": [
+    {
+      "id": "tesla-svar-eu-kommisjonen-2026-12-13",
+      "iso": "2026-12-14T06:00:00+01:00",
+      "source": "news",
+      "title": "Tesla svarer EU-kommisjonen med FSD-sikkerhetstall",
+      "summary": "EU-kommisjonen skrev på X 13. desember: «On average, someone dies on an EU road every 27 minutes. 19,350 people died in 2025.»\n\nSamme kveld kl. 22.21 svarte Tesla Europe: «💯 Ready to contribute». Svaret siterer Teslas egen post fra 4. desember: «Since April, FSD has been over 3x safer than manual driving – across 226 million kilometers in 12 EU countries».\n\nSvaret kommer dagen før TCMV-møtet 15. desember, der Tesla Assisted Driving står med mulig avstemning. Norske eiere venter fortsatt.",
+      "why_it_matters": "",
+      "url": "https://x.com/teslaeurope/status/2132224444852830364",
+      "sources": [
+        "https://x.com/teslaeurope/status/2132224444852830364",
+        "https://x.com/EU_Commission/status/2132057616939364661",
+        "https://x.com/teslaeurope/status/2128765632338354667"
+      ],
+      "tags": [
+        "tesla",
+        "tad",
+        "eu",
+        "sikkerhet",
+        "news"
+      ]
+    },
     {
       "id": "tesla-europe-video-norge-2026-12-10",
       "iso": "2026-12-10T22:35:00+01:00",
