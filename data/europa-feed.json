@@ -1,5 +1,5 @@
 {
-  "updated_iso": "2026-12-14T06:00:00+01:00",
+  "updated_iso": "2026-12-14T14:40:00+01:00",
   "standings": {
     "yes_countries": 12,
     "eu_population_pct": 28.6,
@@ -9,6 +9,26 @@
     "next_tcmv_certainty": "15. desember kl. 10.00–15.00 (utkast til agenda), mulig avstemning"
   },
   "items": [
+    {
+      "id": "tryg-tad-rabatt-danmark-2026-12-14",
+      "iso": "2026-12-14T14:40:00+01:00",
+      "source": "news",
+      "title": "Tryg gir 10 % rabatt ved bruk av Tesla Assisted Driving",
+      "summary": "Tryg, Danmarks største forsikringsselskap, skrev på LinkedIn 14. desember: «kunder gennem InsureMyTesla får 10 procent rabat, når de anvender det avancerede førerassistancesystem, Tesla Assisted Driving (TAD).»\n\nTryg viser til Tesla Danmark: Data fra over 200 millioner kilometer i Europa viser at TAD er «over tre gange sikrere end manuel kørsel alene».\n\nTryg skriver ikke når rabatten starter, eller om den kommer i tillegg til InsureMyTeslas 15 %.\n\nInnlegget kom dagen før TCMV-møtet 15. desember.",
+      "why_it_matters": "",
+      "url": "https://www.linkedin.com/posts/tryg_f%C3%B8rerassistentsystemer-udvikler-sig-hurtigt-activity-7538166087864086528-7yht",
+      "sources": [
+        "https://www.linkedin.com/posts/tryg_f%C3%B8rerassistentsystemer-udvikler-sig-hurtigt-activity-7538166087864086528-7yht",
+        "https://tryg.dk/insuremytesla"
+      ],
+      "tags": [
+        "tesla",
+        "tad",
+        "forsikring",
+        "danmark",
+        "news"
+      ]
+    },
     {
       "id": "tesla-svar-eu-kommisjonen-2026-12-13",
       "iso": "2026-12-14T06:00:00+01:00",
