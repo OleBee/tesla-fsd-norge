@@ -1,8 +1,8 @@
 {
   "sist_sjekket": "2026-12-14",
   "sist_sjekket_nb": "14. desember 2026",
-  "sist_oppdatert_iso": "2026-12-14T06:00:00+01:00",
-  "sist_oppdatert_nb": "14. desember 2026 kl. 06.00",
+  "sist_oppdatert_iso": "2026-12-14T14:40:00+01:00",
+  "sist_oppdatert_nb": "14. desember 2026 kl. 14.40",
   "svv_sist_oppdatert_nb": "3. desember 2026",
   "norge_kundegodkjent": false,
   "norge_status": "Statens vegvesen åpner fortsatt ikke for vanlig kundekjøring. Etaten er i dialog med Tesla og skriver 3. desember at den så langt ikke har fått de hendelsesrapportene den trenger om kjøring i Norge. Tesla Norge har lov til å teste med tre biler – begrenset testing, ikke din bil. Etter at Finland sa ja, sa Vegvesenet til ITavisen 17. november at etaten fortsatt har tre forbehold: hender av rattet i tettbygde strøk, fartsmarginen på 10 prosent og hvordan farten tilpasses når trafikken rundt kjører fortere enn fartsgrensen. Tyskland godtar den samme 10-prosentgrensen.",
@@ -636,6 +636,16 @@
         "https://x.com/teslaeurope/status/2132224444852830364",
         "https://x.com/EU_Commission/status/2132057616939364661",
         "https://x.com/teslaeurope/status/2128765632338354667"
+      ]
+    },
+    {
+      "dato": "2026-12-14",
+      "tekst": "Tryg, Danmarks største forsikringsselskap, skriver på LinkedIn kl. 10.00 at kunder gjennom InsureMyTesla får 10 prosent rabatt når de bruker Tesla Assisted Driving (TAD). Tryg viser til Tesla Danmark, som opplyser at data fra over 200 millioner kilometer i Europa viser at kjøring med TAD er over tre ganger sikrere enn manuell kjøring alene.",
+      "fase": "passert",
+      "kilde": "https://www.linkedin.com/posts/tryg_f%C3%B8rerassistentsystemer-udvikler-sig-hurtigt-activity-7538166087864086528-7yht",
+      "kilder": [
+        "https://www.linkedin.com/posts/tryg_f%C3%B8rerassistentsystemer-udvikler-sig-hurtigt-activity-7538166087864086528-7yht",
+        "https://tryg.dk/insuremytesla"
       ]
     },
     {

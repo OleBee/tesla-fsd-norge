@@ -1,6 +1,12 @@
 {
   "_om": "Engelsk tekst for /en/. Fakta, datoer, kilder og bilder hentes fra data/europa-feed.json; her ligger bare oversatt tekst per sak (id). Se scripts/validate_engelsk.py.",
   "items": {
+    "tryg-tad-rabatt-danmark-2026-12-14": {
+      "title": "Tryg gives 10% discount for using Tesla Assisted Driving",
+      "summary": "Tryg, Denmark’s largest insurer, wrote on LinkedIn on 14 December: “kunder gennem InsureMyTesla får 10 procent rabat, når de anvender det avancerede førerassistancesystem, Tesla Assisted Driving (TAD).”\n\nTryg cites Tesla Denmark: Data from more than 200 million kilometres in Europe shows that TAD is “over tre gange sikrere end manuel kørsel alene”.\n\nTryg does not say when the discount starts, or whether it comes on top of InsureMyTesla’s 15%.\n\nThe post came the day before the TCMV meeting on 15 December.",
+      "why_it_matters": "",
+      "norsk_sha": "c52ffdda327a"
+    },
     "tesla-svar-eu-kommisjonen-2026-12-13": {
       "title": "Tesla answers the European Commission with FSD safety figures",
       "summary": "The European Commission wrote on X on 13 December: “On average, someone dies on an EU road every 27 minutes. 19,350 people died in 2025.”\n\nAt 22.21 the same evening, Tesla Europe replied: “💯 Ready to contribute”. The reply quotes Tesla’s own post from 4 December: “Since April, FSD has been over 3x safer than manual driving – across 226 million kilometers in 12 EU countries”.\n\nThe reply comes two days before the TCMV meeting on 15 December, where Tesla Assisted Driving is on the agenda with a possible vote.",
