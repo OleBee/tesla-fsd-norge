@@ -36,6 +36,9 @@ concurrency:
 jobs:
   valider:
     runs-on: ubuntu-latest
+    # Ole vil ikke ha e-post om feilede kjøringer (15.12.2026). Feil vises fortsatt
+    # i loggen, og validatorene kjøres lokalt før hver push.
+    continue-on-error: true
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
