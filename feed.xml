@@ -6,12 +6,19 @@
     <atom:link href="https://tadnorge.no/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Uoffisiell statusside som følger godkjenningen av Tesla FSD Supervised (Tesla Assisted Driving) i Norge og EU. Nyheter med kilder fra Statens vegvesen, RDW, TCMV og EU.</description>
     <language>nb-NO</language>
-    <lastBuildDate>Tue, 15 Dec 2026 13:53:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 20:05:00 GMT</lastBuildDate>
     <image>
       <url>https://tadnorge.no/favicon-192.png</url>
       <title>TAD Norge – siste nytt om Tesla FSD i Norge og EU</title>
       <link>https://tadnorge.no/</link>
     </image>
+    <item>
+      <title>22 land stemte ja til Tesla Assisted Driving, ingen stemte mot</title>
+      <link>https://tadnorge.no/#22-land-stemte-ja-ingen-mot-2026-12-15</link>
+      <guid isPermaLink="false">22-land-stemte-ja-ingen-mot-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 20:05:00 GMT</pubDate>
+      <description>&lt;p&gt;Ifølge en EU-tjenestemann stemte 22 medlemsland for Tesla Assisted Driving i TCMV tirsdag 15. desember. Ett land avsto, og ingen stemte mot. De fire andre møtte ikke.&lt;/p&gt;&lt;p&gt;«No EU member voted against approval of tesla's assisted driving system, 22 voted in favour, 1 abstained and others did not attend.»&lt;/p&gt;&lt;p&gt;Det tyske samferdselsdepartementet bekrefter at Tyskland stemte ja: «Deutschland hat der Anerkennung zugestimmt.»&lt;/p&gt;&lt;p&gt;Kilde: &lt;a href="https://www.financialjuice.com/News/9894980/EU-Official-No-EU-member-voted-against-approval-of-teslas-assisted-driving-system-22-voted-in-favour-1-abstained-and-others-did-not-attend.aspx"&gt;https://www.financialjuice.com/News/9894980/EU-Official-No-EU-member-voted-against-approval-of-teslas-assisted-driving-system-22-voted-in-favour-1-abstained-and-others-did-not-attend.aspx&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>RDW: Tesla Assisted Driving er godkjent i hele EU fra 15. desember</title>
       <link>https://tadnorge.no/#rdw-godkjent-hele-eu-fra-15-desember-2026-12-15</link>
