@@ -165,30 +165,6 @@
   .tm-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
   .tm-more { margin-top: 14px; font-size: 13px; }
   .tm-more a { display: inline-flex; align-items: center; min-height: 44px; }
-  .nt-card { background: var(--panel); border-radius: var(--r); box-shadow: var(--panel-inset); padding: 16px 16px 14px; border-left: 3px solid var(--lavender); min-width: 0; }
-  .nt-card.s-lansert { border-left-color: var(--mint); }
-  .nt-card.s-godkjent, .nt-card.s-anerkj { border-left-color: var(--peach); }
-  .nt-card.s-eu { border-left-color: var(--lavender); }
-  .nt-card.s-ukjent { border-left-color: #3a4457; }
-  .nt-card.is-norge { border-left-color: var(--salmon); box-shadow: var(--panel-inset), 0 0 0 1px rgba(205, 98, 106, .55); }
-  .nt-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
-  .nt-iso { font-size: 11px; font-weight: 600; color: var(--muted); background: var(--panel-2); border-radius: 6px; padding: 2px 7px; letter-spacing: .04em; }
-  .nt-land { font-size: 17px; font-weight: 600; letter-spacing: -.02em; }
-  .nt-when { font-size: 13px; font-weight: 500; color: var(--muted); margin: 6px 0 2px; }
-  .nt-big { font-size: 20px; font-weight: 600; letter-spacing: -.02em; color: #fff; }
-  .nt-card .units { grid-template-columns: repeat(3, 1fr); margin: 10px 0 4px; }
-  .nt-why { margin-top: 10px; font-size: 13px; line-height: 1.5; color: var(--body); }
-  .nt-foot { margin-top: 10px; font-size: 12px; color: var(--meta); display: flex; flex-wrap: wrap; gap: 4px 10px; }
-  .nt-foot a { color: var(--mint); }
-  .nt-norge-lede { margin-top: 10px; font-size: 14px; line-height: 1.5; color: #c5cddb; }
-  .nt-cd-lbl { margin-top: 10px; font-size: 12px; color: var(--meta); }
-  .nt-steg { font-size: 12px; color: var(--meta); margin-left: 4px; }
-  .badge.s-lansert i { background: var(--mint); }
-  .badge.s-godkjent i, .badge.s-anerkj i { background: var(--peach); }
-  .badge.s-eu i { background: var(--lavender); }
-  .badge.s-ukjent i { background: #6b7588; }
-  .badge.est-tag { color: var(--peach); border-color: rgba(223, 159, 112, .35); }
-  .badge.mod-tag { color: var(--lavender); border-color: rgba(167, 139, 250, .4); }
 }
 
 /* Mellom 721 og 767 px har .wrap 28 px sidemarg (site.css) */
@@ -204,3 +180,31 @@
   .tm-tabs .tm-on { transition: none; }
   .tm-tabs .tm-on.tm-enter { opacity: 1; transform: none; }
 }
+
+/* Norge-nedtellingen i Status-kolonnen, alle skjermbredder (Ole 15.12 kl. 19.38) */
+#status .tm-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+#tm-nt-empty { font-size: 13px; color: var(--meta); }
+.nt-card { background: var(--panel); border-radius: var(--r); box-shadow: var(--panel-inset); padding: 16px 16px 14px; border-left: 3px solid var(--lavender); min-width: 0; }
+.nt-card.s-lansert { border-left-color: var(--mint); }
+.nt-card.s-godkjent, .nt-card.s-anerkj { border-left-color: var(--peach); }
+.nt-card.s-eu { border-left-color: var(--lavender); }
+.nt-card.s-ukjent { border-left-color: #3a4457; }
+.nt-card.is-norge { border-left-color: var(--salmon); box-shadow: var(--panel-inset), 0 0 0 1px rgba(205, 98, 106, .55); }
+.nt-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+.nt-iso { font-size: 11px; font-weight: 600; color: var(--muted); background: var(--panel-2); border-radius: 6px; padding: 2px 7px; letter-spacing: .04em; }
+.nt-land { font-size: 17px; font-weight: 600; letter-spacing: -.02em; }
+.nt-when { font-size: 13px; font-weight: 500; color: var(--muted); margin: 6px 0 2px; }
+.nt-big { font-size: 20px; font-weight: 600; letter-spacing: -.02em; color: #fff; }
+.nt-card .units { grid-template-columns: repeat(3, 1fr); margin: 10px 0 4px; }
+.nt-why { margin-top: 10px; font-size: 13px; line-height: 1.5; color: var(--body); }
+.nt-foot { margin-top: 10px; font-size: 12px; color: var(--meta); display: flex; flex-wrap: wrap; gap: 4px 10px; }
+.nt-foot a { color: var(--mint); }
+.nt-norge-lede { margin-top: 10px; font-size: 14px; line-height: 1.5; color: #c5cddb; }
+.nt-cd-lbl { margin-top: 10px; font-size: 12px; color: var(--meta); }
+.nt-steg { font-size: 12px; color: var(--meta); margin-left: 4px; }
+.badge.s-lansert i { background: var(--mint); }
+.badge.s-godkjent i, .badge.s-anerkj i { background: var(--peach); }
+.badge.s-eu i { background: var(--lavender); }
+.badge.s-ukjent i { background: #6b7588; }
+.badge.est-tag { color: var(--peach); border-color: rgba(223, 159, 112, .35); }
+.badge.mod-tag { color: var(--lavender); border-color: rgba(167, 139, 250, .4); }

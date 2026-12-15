@@ -406,7 +406,7 @@
           ? L.ledeSpenn(esc(fmtMonth(c.estimert_tidligst)), esc(EOS), esc(fmtMonth(c.estimert_senest)))
           : L.ledeEn(esc(EOS))) + "</p>";
     }
-    h += '<p class="nt-why">' + esc(c.begrunnelse) + "</p>";
+    if (!isNorge) h += '<p class="nt-why">' + esc(c.begrunnelse) + "</p>";
     h += '<div class="nt-foot"><span>' + L.sikkerhetLbl + esc(L.sikkerhet[c.sikkerhet] || c.sikkerhet) + "</span><span>" + L.sjekket + esc(fmtDate(c.sist_oppdatert)) + "</span></div>";
     h += '<div class="nt-foot">' + L.kilder + sourcesHtml(c.kilder) + "</div>";
     return h;
@@ -464,6 +464,7 @@
     if (no) document.getElementById("tm-nt-norge").appendChild(makeCard(no, true));
     [["tm-nt-est", est], ["tm-nt-mod", mod], ["tm-nt-lansert", lansert]].forEach(function (g) {
       var box = document.getElementById(g[0]);
+      if (!box) return;
       g[1].forEach(function (c) { box.appendChild(makeCard(c, false)); });
       if (!g[1].length) box.previousElementSibling.hidden = true;
     });
@@ -473,7 +474,7 @@
 
   var loaded = false;
   function load() {
-    if (loaded || !mq.matches) return;
+    if (loaded || !document.getElementById("tm-nt-norge")) return;
     loaded = true;
     var empty = document.getElementById("tm-nt-empty");
     /* På /en/ fletter window.TADSPRAK (/sprak.js) inn engelsk tekst fra data/en/nedtelling.json */
