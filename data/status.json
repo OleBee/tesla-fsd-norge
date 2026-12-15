@@ -1,11 +1,11 @@
 {
   "sist_sjekket": "2026-12-15",
   "sist_sjekket_nb": "15. desember 2026",
-  "sist_oppdatert_iso": "2026-12-15T11:35:00+01:00",
-  "sist_oppdatert_nb": "15. desember 2026 kl. 11.35",
+  "sist_oppdatert_iso": "2026-12-15T13:40:00+01:00",
+  "sist_oppdatert_nb": "15. desember 2026 kl. 13:40",
   "svv_sist_oppdatert_nb": "3. desember 2026",
   "norge_kundegodkjent": false,
-  "norge_status": "Statens vegvesen åpner fortsatt ikke for vanlig kundekjøring. Etaten er i dialog med Tesla og skriver 3. desember at den så langt ikke har fått de hendelsesrapportene den trenger om kjøring i Norge. Tesla Norge har lov til å teste med tre biler – begrenset testing, ikke din bil. Etter at Finland sa ja, sa Vegvesenet til ITavisen 17. november at etaten fortsatt har tre forbehold: hender av rattet i tettbygde strøk, fartsmarginen på 10 prosent og hvordan farten tilpasses når trafikken rundt kjører fortere enn fartsgrensen. Tyskland godtar den samme 10-prosentgrensen. Tesla Europe meldte 15. desember 2026 kl. 11.27 at EU-landene har stemt ja til Assisted Driving. EU-kommisjonen må fortsatt vedta og publisere beslutningen, og har ennå ikke bekreftet utfallet.",
+  "norge_status": "Statens vegvesen åpner fortsatt ikke for vanlig kundekjøring. Etaten er i dialog med Tesla og skriver 3. desember at den så langt ikke har fått de hendelsesrapportene den trenger om kjøring i Norge. Tesla Norge har lov til å teste med tre biler – begrenset testing, ikke din bil. Etter at Finland sa ja, sa Vegvesenet til ITavisen 17. november at etaten fortsatt har tre forbehold: hender av rattet i tettbygde strøk, fartsmarginen på 10 prosent og hvordan farten tilpasses når trafikken rundt kjører fortere enn fartsgrensen. Tyskland godtar den samme 10-prosentgrensen. Tesla Europe meldte 15. desember 2026 kl. 11.27 at EU-landene har stemt ja til Assisted Driving. EU-kommisjonen må fortsatt vedta og publisere beslutningen. En talsperson for EU-kommisjonen sa til Reuters at et kvalifisert flertall av EU-landene stemte for å godkjenne systemet.",
   "norge_status_kilder": [
     "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/",
     "https://itavisen.no/2026/11/17/tesla-fsd-norge-vegvesenet-finland-godkjenning/",
@@ -77,19 +77,19 @@
   "programvaregren": "v14.3.13",
   "tcmv": {
     "siste_mote": "2026-12-15",
-    "siste_utfall": "Tesla Europe melder ja; ikke offisielt bekreftet",
+    "siste_utfall": "Ja, bekreftet av en talsperson for EU-kommisjonen ifølge Reuters",
     "neste_dato": null,
-    "neste_sikkerhet": "TCMV-møtet 15. desember 2026 kl. 10.00–15.00 er holdt. Tesla Europe meldte kl. 11.27 at EU-landene har stemt ja. EU-kommisjonen, komitologiregisteret og RDW har ennå ikke bekreftet utfallet.",
+    "neste_sikkerhet": "TCMV-møtet 15. desember 2026 kl. 10.00–15.00 er holdt. Tesla Europe meldte kl. 11.27 at EU-landene har stemt ja. En talsperson for EU-kommisjonen sa til Reuters at et kvalifisert flertall av EU-landene stemte for å godkjenne systemet.",
     "dager_til": 0,
     "oktober_godkjenning_prosent": 0,
-    "sjanse_prosent": 77,
+    "sjanse_prosent": 85,
     "etikett": "Sjanse for at EU-beslutningen om TAD blir vedtatt og publisert",
-    "sannsynlig_utfall": "ja meldt av Tesla Europe; ikke offisielt bekreftet",
-    "kommentar": "TCMV, EUs tekniske komité for motorvogner, holdt sitt 120. møte tirsdag 15. desember 2026 kl. 10.00–15.00. Tesla Assisted Driving sto som punkt 4 på utkastet til agenda, med mulig avstemning. Tesla Europe skrev på X kl. 11.27 at EU-landene har stemt ja til Assisted Driving. Nå må EU-kommisjonen vedta og publisere beslutningen. Kommisjonen, komitologiregisteret og RDW har ennå ikke bekreftet utfallet av avstemningen.\nVårt uoffisielle anslag for at EU-beslutningen om Tesla Assisted Driving blir vedtatt og publisert, er 77 %. Tre ting må skje:\n– Avstemningen var et ja: 90 %\n– Kommisjonen vedtar beslutningen: 95 %\n– Beslutningen blir publisert: 90 %\nSamlet: 0,90 ganger 0,95 ganger 0,90 = 77 %.",
+    "sannsynlig_utfall": "ja, bekreftet av en talsperson for EU-kommisjonen ifølge Reuters",
+    "kommentar": "TCMV, EUs tekniske komité for motorvogner, holdt sitt 120. møte tirsdag 15. desember 2026 kl. 10.00–15.00. Tesla Assisted Driving sto som punkt 4 på utkastet til agenda, med mulig avstemning. Tesla Europe skrev på X kl. 11.27 at EU-landene har stemt ja til Assisted Driving. Nå må EU-kommisjonen vedta og publisere beslutningen. En talsperson for EU-kommisjonen sa til Reuters at et kvalifisert flertall av EU-landene stemte for å godkjenne systemet.\nVårt uoffisielle anslag for at EU-beslutningen om Tesla Assisted Driving blir vedtatt og publisert, er 85 %. Tre ting må skje:\n– Avstemningen var et ja: 99 %\n– Kommisjonen vedtar beslutningen: 95 %\n– Beslutningen blir publisert: 90 %\nSamlet: 0,99 ganger 0,95 ganger 0,90 = 85 %.",
     "neste_iso": null,
     "neste_dato_nb": "TCMV-møtet 15. desember 2026",
     "neste_dato_er_anslag": false,
-    "anslag_begrunnelse": "Datoen og klokkeslettet sto i utkastet til agenda for det 120. TCMV-møtet, datert Brussel 24. november 2026 (Ares(2026)10983140). Dokumentet ligger i EU-kommisjonens offentlige register for komitémøter (komitologiregisteret). Møtet var 15. desember kl. 10.00–15.00, og Tesla-saken var punkt 4 kl. 10.40–11.10, «with possible vote», altså med mulig avstemning. Møtet var først satt til 1. desember, ifølge RDW. Kommisjonen sa 25. november til Reuters at det var utsatt til 15. desember. Tesla Europe skrev på X 15. desember kl. 11.27 at EU-landene har stemt ja. EU-kommisjonen, komitologiregisteret og RDW har ennå ikke bekreftet utfallet. Samme møtedato brukes i nedtellingsmodellen.",
+    "anslag_begrunnelse": "Datoen og klokkeslettet sto i utkastet til agenda for det 120. TCMV-møtet, datert Brussel 24. november 2026 (Ares(2026)10983140). Dokumentet ligger i EU-kommisjonens offentlige register for komitémøter (komitologiregisteret). Møtet var 15. desember kl. 10.00–15.00, og Tesla-saken var punkt 4 kl. 10.40–11.10, «with possible vote», altså med mulig avstemning. Møtet var først satt til 1. desember, ifølge RDW. Kommisjonen sa 25. november til Reuters at det var utsatt til 15. desember. Tesla Europe skrev på X 15. desember kl. 11.27 at EU-landene har stemt ja. En talsperson for EU-kommisjonen sa til Reuters at et kvalifisert flertall av EU-landene stemte for å godkjenne systemet. Samme møtedato brukes i nedtellingsmodellen.",
     "anslag_kilder": [
       "https://ec.europa.eu/transparency/comitology-register/screen/documents/119538/1",
       "https://ec.europa.eu/transparency/comitology-register/core/api/integration/ers/556176/119538/1/attachment",
@@ -99,7 +99,7 @@
       "https://circabc.europa.eu/ui/group/4273d650-b8a9-4093-ac03-18854fbba4b5/library/42688f28-3c8a-4141-806d-51c4be10f96c",
       "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/"
     ],
-    "votum_bekreftet": false,
+    "votum_bekreftet": true,
     "votum_mulig": true,
     "agenda": {
       "dokument": "Draft Agenda TCMV 15.12.2026",
@@ -116,7 +116,7 @@
   "norge_denne_maneden": {
     "prosent": 1,
     "etikett": "Sjanse for at du som eier Tesla i Norge kan bruke TAD før utgangen av {maaned_aar}",
-    "kommentar": "Beregnet anslag – ikke fra Statens vegvesen. Ingen norsk kundegodkjenning. Tesla Europe meldte 15. desember 2026 kl. 11.27 at EU-landene har stemt ja til Tesla Assisted Driving. EU-kommisjonen må fortsatt vedta og publisere beslutningen, og har ennå ikke bekreftet utfallet. Deretter må beslutningen inn i EØS-avtalen, og Statens vegvesen må følge opp. Statens vegvesen vurderer ikke noen tidligere innføring i Norge så lenge systemet ikke oppfyller FN Reg. 171, og samferdselsministeren svarte KrF 16. oktober at Norge avventer EUs beslutning. Vårt modellerte estimat for Norge er tidligst 30. april 2027.\nTre ting må skje:\n– EU-beslutningen er publisert innen utgangen av desember: 70 %\n– Beslutningen er tatt inn i EØS-avtalen i tide: 5 %\n– Statens vegvesen åpner for vanlig kundekjøring i tide: 30 %\nSamlet: 0,70 ganger 0,05 ganger 0,30 = 1 %."
+    "kommentar": "Beregnet anslag – ikke fra Statens vegvesen. Ingen norsk kundegodkjenning. Tesla Europe meldte 15. desember 2026 kl. 11.27 at EU-landene har stemt ja til Tesla Assisted Driving. EU-kommisjonen må fortsatt vedta og publisere beslutningen. En talsperson for EU-kommisjonen sa til Reuters at et kvalifisert flertall av EU-landene stemte for å godkjenne systemet. Deretter må beslutningen inn i EØS-avtalen, og Statens vegvesen må følge opp. Statens vegvesen vurderer ikke noen tidligere innføring i Norge så lenge systemet ikke oppfyller FN Reg. 171, og samferdselsministeren svarte KrF 16. oktober at Norge avventer EUs beslutning. Vårt modellerte estimat for Norge er tidligst 30. april 2027.\nTre ting må skje:\n– EU-beslutningen er publisert innen utgangen av desember: 70 %\n– Beslutningen er tatt inn i EØS-avtalen i tide: 5 %\n– Statens vegvesen åpner for vanlig kundekjøring i tide: 30 %\nSamlet: 0,70 ganger 0,05 ganger 0,30 = 1 %."
   },
   "sjanse_historikk": [
     {
@@ -383,6 +383,11 @@
       "dato": "2026-12-15",
       "prosent": 77,
       "merknad": "beregnet fra faktorer; Tesla Europe melder ja 15.12"
+    },
+    {
+      "dato": "2026-12-15",
+      "prosent": 85,
+      "merknad": "beregnet fra faktorer; EU-kommisjonens talsperson bekrefter kvalifisert flertall ifølge Reuters 15.12"
     }
   ],
   "series_02": {
@@ -669,12 +674,25 @@
     },
     {
       "dato": "2026-12-15",
-      "tekst": "Tesla Europe skriver på X kl. 11.27: «EU countries have voted to approve Assisted Driving across the continent 🇪🇺». 25 sekunder senere skriver Tesla Europe: «Rollout will begin once the European Commission publishes approval – the software is ready to go». EU-kommisjonen, komitologiregisteret og RDW har ennå ikke bekreftet utfallet av avstemningen.",
+      "tekst": "Tesla Europe skriver på X kl. 11.27: «EU countries have voted to approve Assisted Driving across the continent 🇪🇺». 25 sekunder senere skriver Tesla Europe: «Rollout will begin once the European Commission publishes approval – the software is ready to go». En talsperson for EU-kommisjonen sa senere til Reuters at et kvalifisert flertall av EU-landene stemte for å godkjenne systemet.",
       "fase": "passert",
       "kilde": "https://x.com/teslaeurope/status/2132784551839637855",
       "kilder": [
         "https://x.com/teslaeurope/status/2132784551839637855",
         "https://x.com/teslaeurope/status/2132784660543390140"
+      ]
+    },
+    {
+      "dato": "2026-12-15",
+      "tekst": "Reuters skriver at en talsperson for EU-kommisjonen sier at et kvalifisert flertall av EU-landene stemte for å godkjenne Tesla Assisted Driving: «A spokesperson for the European Commission said a qualified majority of EU members voted to approve the system». Frankrikes samferdselsminister Philippe Tabarot skriver på X kl. 12.41: «J'accueille avec satisfaction le vote intervenu aujourd’hui au sein de l’Union européenne en faveur du déploiement du système de conduite assistée de Tesla (TCA).»",
+      "fase": "passert",
+      "etikett": "EU-kommisjonen",
+      "kilde": "https://www.reuters.com/markets/europe/eu-countries-approve-tesla-assisted-driving-across-europe-2026-12-15/",
+      "kilder": [
+        "https://www.reuters.com/markets/europe/eu-countries-approve-tesla-assisted-driving-across-europe-2026-12-15/",
+        "https://www.investing.com/news/stock-market-news/eu-countries-approve-teslaassisted-driving-across-europe-5086909",
+        "https://x.com/PhilippeTabarot/status/2132803202512785856",
+        "https://www.info.gouv.fr/personnalite/philippe-tabarot"
       ]
     },
     {

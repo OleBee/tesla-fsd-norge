@@ -6,12 +6,19 @@
     <atom:link href="https://tadnorge.no/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Uoffisiell statusside som følger godkjenningen av Tesla FSD Supervised (Tesla Assisted Driving) i Norge og EU. Nyheter med kilder fra Statens vegvesen, RDW, TCMV og EU.</description>
     <language>nb-NO</language>
-    <lastBuildDate>Tue, 15 Dec 2026 10:35:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:40:00 GMT</lastBuildDate>
     <image>
       <url>https://tadnorge.no/favicon-192.png</url>
       <title>TAD Norge – siste nytt om Tesla FSD i Norge og EU</title>
       <link>https://tadnorge.no/</link>
     </image>
+    <item>
+      <title>EU-kommisjonen bekrefter: Kvalifisert flertall stemte ja til Tesla Assisted Driving</title>
+      <link>https://tadnorge.no/#eu-kommisjonen-bekrefter-kvalifisert-flertall-2026-12-15</link>
+      <guid isPermaLink="false">eu-kommisjonen-bekrefter-kvalifisert-flertall-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 12:40:00 GMT</pubDate>
+      <description>&lt;p&gt;Reuters skrev tirsdag: «A spokesperson for the European Commission said a qualified majority of EU members voted to approve the system»&lt;/p&gt;&lt;p&gt;Frankrikes samferdselsminister Philippe Tabarot skrev på X kl. 12.41: «J'accueille avec satisfaction le vote intervenu aujourd’hui au sein de l’Union européenne en faveur du déploiement du système de conduite assistée de Tesla (TCA).»&lt;/p&gt;&lt;p&gt;EU-kommisjonen må fortsatt vedta og publisere beslutningen.&lt;/p&gt;&lt;p&gt;Kilde: &lt;a href="https://www.reuters.com/markets/europe/eu-countries-approve-tesla-assisted-driving-across-europe-2026-12-15/"&gt;https://www.reuters.com/markets/europe/eu-countries-approve-tesla-assisted-driving-across-europe-2026-12-15/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Tesla Europe: EU-landene har stemt ja til Assisted Driving</title>
       <link>https://tadnorge.no/#tesla-europe-eu-landene-stemt-ja-2026-12-15</link>
