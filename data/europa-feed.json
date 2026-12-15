@@ -1,5 +1,5 @@
 {
-  "updated_iso": "2026-12-15T14:53:00+01:00",
+  "updated_iso": "2026-12-15T21:05:00+01:00",
   "standings": {
     "yes_countries": 12,
     "eu_population_pct": 28.6,
@@ -9,6 +9,25 @@
     "next_tcmv_certainty": "15. desember kl. 10.00–15.00 (utkast til agenda), mulig avstemning"
   },
   "items": [
+    {
+      "id": "22-land-stemte-ja-ingen-mot-2026-12-15",
+      "iso": "2026-12-15T21:05:00+01:00",
+      "source": "eu",
+      "title": "22 land stemte ja til Tesla Assisted Driving, ingen stemte mot",
+      "summary": "Ifølge en EU-tjenestemann stemte 22 medlemsland for Tesla Assisted Driving i TCMV tirsdag 15. desember. Ett land avsto, og ingen stemte mot. De fire andre møtte ikke.\n\n«No EU member voted against approval of tesla's assisted driving system, 22 voted in favour, 1 abstained and others did not attend.»\n\nDet tyske samferdselsdepartementet bekrefter at Tyskland stemte ja: «Deutschland hat der Anerkennung zugestimmt.»",
+      "why_it_matters": "",
+      "url": "https://www.financialjuice.com/News/9894980/EU-Official-No-EU-member-voted-against-approval-of-teslas-assisted-driving-system-22-voted-in-favour-1-abstained-and-others-did-not-attend.aspx",
+      "sources": [
+        "https://www.financialjuice.com/News/9894980/EU-Official-No-EU-member-voted-against-approval-of-teslas-assisted-driving-system-22-voted-in-favour-1-abstained-and-others-did-not-attend.aspx",
+        "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/118-bilger-wichtiger-schritt-fuer-die-mobilitaet-der-zukunft-in-europa.html"
+      ],
+      "tags": [
+        "eu",
+        "tcmv",
+        "tad",
+        "avstemning"
+      ]
+    },
     {
       "id": "rdw-godkjent-hele-eu-fra-15-desember-2026-12-15",
       "iso": "2026-12-15T14:53:00+01:00",

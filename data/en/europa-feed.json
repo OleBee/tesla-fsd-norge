@@ -1,6 +1,12 @@
 {
   "_om": "Engelsk tekst for /en/. Fakta, datoer, kilder og bilder hentes fra data/europa-feed.json; her ligger bare oversatt tekst per sak (id). Se scripts/validate_engelsk.py.",
   "items": {
+    "22-land-stemte-ja-ingen-mot-2026-12-15": {
+      "title": "22 countries voted yes to Tesla Assisted Driving, none against",
+      "summary": "According to an EU official, 22 member states voted for Tesla Assisted Driving in the TCMV on Tuesday 15 December. One abstained and none voted against. The other four did not attend.\n\n“No EU member voted against approval of tesla's assisted driving system, 22 voted in favour, 1 abstained and others did not attend.”\n\nThe German transport ministry confirms that Germany voted yes: “Deutschland hat der Anerkennung zugestimmt.”",
+      "why_it_matters": "",
+      "norsk_sha": "4f5f7f56920e"
+    },
     "rdw-godkjent-hele-eu-fra-15-desember-2026-12-15": {
       "title": "RDW: Tesla Assisted Driving approved across the EU from 15 December",
       "summary": "RDW writes on 15 December 2026: “From 15 December 2026, the Tesla Assisted Driving (TAD) driver assistance system, formerly known as FSD Supervised, is approved for use throughout the European Union. This follows a decision by the European Commission.”\n\nAfter signing, RDW says the act must be translated and published in the EU Official Journal, before RDW amends the type approval and Tesla rolls out the update.\n\nAccording to Dow Jones, a Commission spokesperson said it will be adopted in January.",
