@@ -32,7 +32,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/site.css?v=404c05f4">
-  <link rel="stylesheet" href="/mobil-meny.css?v=2e9c079a">
+  <link rel="stylesheet" href="/mobil-meny.css?v=624212f0">
 </head>
 <body>
   <div class="wrap" id="top">
@@ -48,7 +48,6 @@
         <li><a href="#siste-nytt" data-tm="siste-nytt" aria-current="true">Siste nytt</a></li>
         <li><a href="#tidslinje" data-tm="tidslinje">Historikk/tidslinje</a></li>
         <li><a href="#status" data-tm="status">Status</a></li>
-        <li><a href="#nedtelling-land" data-tm="nedtelling-land">Nedtelling per land (estimat)</a></li>
       </ul>
     </nav>
     </div>
@@ -161,6 +160,9 @@ Tre ting må skje:
 Samlet: 0,02 ganger 0,05 ganger 0,30 = 0 %.</p>
           </div>
 
+          <div class="tm-grid" id="tm-nt-norge"></div>
+          <p class="feed-empty" id="tm-nt-empty">Laster …</p>
+
           <div class="stat-card countdown-card" id="kort-norge-spenn" hidden style="display:none">
             <div class="cd-title">FSD Supervised i Norge – modellert estimat</div>
             <div class="spenn-range" id="norge-spenn">Januar 2027 – mai 2028</div>
@@ -222,26 +224,10 @@ Samlet: 0,80 ganger 0,95 ganger 0,90 = 68 %.</p>
       </aside>
     </div>
 
-    <!-- Bare på mobil: nedtelling per land fra data/nedtelling.json -->
-    <section class="tm-nedtelling" id="nedtelling-land" aria-labelledby="tm-nt-head">
-      <h2 class="col-head" id="tm-nt-head">Nedtelling per land (estimat)</h2>
-      <p><span class="tm-flag">Alle datoer i nedtellingen er estimater, ikke vedtak</span></p>
-      <p class="feed-empty" id="tm-nt-empty">Laster …</p>
-      <div class="tm-grid" id="tm-nt-norge"></div>
-      <h3 class="tm-h3">Estimat ut fra kildene</h3>
-      <div class="tm-grid" id="tm-nt-est"></div>
-      <h3 class="tm-h3">Modellert estimat</h3>
-      <div class="tm-grid" id="tm-nt-mod"></div>
-      <h3 class="tm-h3">Allerede lansert</h3>
-      <div class="tm-grid" id="tm-nt-lansert"></div>
-      <p class="tm-more"><a href="/nedtelling/#metode">Slik lager vi estimatene</a></p>
-    </section>
-
     <footer class="site-footer">
       <p><strong>TAD Norge</strong> — uoffisiell statusside for Tesla FSD Supervised i Norge.<br>
       TAD står for Tesla Assisted Driving, navnet Tesla nå bruker på europeiske nettsider for systemet som før het FSD Supervised. Nytt navn, samme system. Vi har sett navnet direkte på Teslas nederlandske side. For Tyskland og Norge har vi bare skjermbilder delt på X. Navnet er Teslas eget og ikke vedtatt av EU.<br>
-      FSD Supervised er SAE nivå 2-førerstøtte. Du er alltid ansvarlig. Ingen tilknytning til Tesla eller Statens vegvesen.<br>
-      <a href="/nedtelling/">Nedtelling per land (estimat)</a></p>
+      FSD Supervised er SAE nivå 2-førerstøtte. Du er alltid ansvarlig. Ingen tilknytning til Tesla eller Statens vegvesen.</p>
     </footer>
   </div>
 
@@ -654,7 +640,7 @@ Samlet: 0,80 ganger 0,95 ganger 0,90 = 68 %.</p>
     });
   })();
   </script>
-<script src="/mobil-meny.js?v=1749e57b" defer></script>
+<script src="/mobil-meny.js?v=4655c6a7" defer></script>
 <script data-goatcounter="https://fsdnorge.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

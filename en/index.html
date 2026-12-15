@@ -36,7 +36,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/site.css?v=404c05f4">
-  <link rel="stylesheet" href="/mobil-meny.css?v=2e9c079a">
+  <link rel="stylesheet" href="/mobil-meny.css?v=624212f0">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -109,7 +109,6 @@
         <li><a href="#latest-news" data-tm="latest-news" aria-current="true">Latest news</a></li>
         <li><a href="#timeline" data-tm="timeline">History/timeline</a></li>
         <li><a href="#status" data-tm="status">Status</a></li>
-        <li><a href="#countdown-by-country" data-tm="countdown-by-country">Countdown by country (estimate)</a></li>
       </ul>
     </nav>
     </div>
@@ -221,6 +220,9 @@ Three things must happen:
 Combined: 0.02 times 0.05 times 0.30 = 0 per cent.</p>
           </div>
 
+          <div class="tm-grid" id="tm-nt-norge"></div>
+          <p class="feed-empty" id="tm-nt-empty">Loading …</p>
+
           <div class="stat-card countdown-card" id="kort-norge-spenn" hidden style="display:none">
             <div class="cd-title">FSD Supervised in Norway – modelled estimate</div>
             <div class="spenn-range" id="norge-spenn">January 2027 – May 2028</div>
@@ -283,31 +285,18 @@ Combined: 0.80 times 0.95 times 0.90 = 68 per cent.</p>
     </div>
 
     <!-- Phone only: countdown by country from data/nedtelling.json + data/en/nedtelling.json -->
-    <section class="tm-nedtelling" id="countdown-by-country" aria-labelledby="tm-nt-head">
-      <h2 class="col-head" id="tm-nt-head">Countdown by country (estimate)</h2>
-      <p><span class="tm-flag">All dates in the countdown are estimates, not decisions</span></p>
-      <p class="feed-empty" id="tm-nt-empty">Loading …</p>
-      <div class="tm-grid" id="tm-nt-norge"></div>
-      <h3 class="tm-h3">Estimate based on sources</h3>
-      <div class="tm-grid" id="tm-nt-est"></div>
-      <h3 class="tm-h3">Modelled estimate</h3>
-      <div class="tm-grid" id="tm-nt-mod"></div>
-      <h3 class="tm-h3">Already launched</h3>
-      <div class="tm-grid" id="tm-nt-lansert"></div>
-      <p class="tm-more"><a href="/en/countdown/#method">How we make the estimates</a></p>
-    </section>
 
     <footer class="site-footer">
       <p><strong>TAD Norge</strong> — unofficial status site for Tesla FSD Supervised in Norway.<br>
       TAD stands for Tesla Assisted Driving, the name Tesla now uses on its European websites for the system previously called FSD Supervised. New name, same system. Tesla implemented the name change on its own initiative, BNR Nieuwsradio writes after speaking to RDW. We have seen the name directly on Tesla’s Dutch site. For Germany and Norway we only have screenshots shared on X. The name is Tesla’s own and has not been adopted by the EU.<br>
       FSD Supervised is SAE Level 2 driver assistance. You are always responsible. No affiliation with Tesla or the Norwegian Public Roads Administration (Statens vegvesen).<br>
-      <a href="/en/countdown/">Countdown by country (estimate)</a> · <a href="/" lang="nb" hreflang="no">Norsk versjon</a></p>
+      <a href="/" lang="nb" hreflang="no">Norsk versjon</a></p>
     </footer>
   </div>
 
   <script src="/sprak.js?v=335e5542" defer></script>
   <script src="/forside.js?v=6782034b" defer></script>
-<script src="/mobil-meny.js?v=1749e57b" defer></script>
+<script src="/mobil-meny.js?v=4655c6a7" defer></script>
 <script data-goatcounter="https://fsdnorge.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
