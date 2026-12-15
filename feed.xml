@@ -6,12 +6,19 @@
     <atom:link href="https://tadnorge.no/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Uoffisiell statusside som følger godkjenningen av Tesla FSD Supervised (Tesla Assisted Driving) i Norge og EU. Nyheter med kilder fra Statens vegvesen, RDW, TCMV og EU.</description>
     <language>nb-NO</language>
-    <lastBuildDate>Tue, 15 Dec 2026 13:25:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:53:00 GMT</lastBuildDate>
     <image>
       <url>https://tadnorge.no/favicon-192.png</url>
       <title>TAD Norge – siste nytt om Tesla FSD i Norge og EU</title>
       <link>https://tadnorge.no/</link>
     </image>
+    <item>
+      <title>RDW: Tesla Assisted Driving er godkjent i hele EU fra 15. desember</title>
+      <link>https://tadnorge.no/#rdw-godkjent-hele-eu-fra-15-desember-2026-12-15</link>
+      <guid isPermaLink="false">rdw-godkjent-hele-eu-fra-15-desember-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 13:53:00 GMT</pubDate>
+      <description>&lt;p&gt;RDW skriver tirsdag 15. desember 2026: «From 15 December 2026, the Tesla Assisted Driving (TAD) driver assistance system, formerly known as FSD Supervised, is approved for use throughout the European Union. This follows a decision by the European Commission.»&lt;/p&gt;&lt;p&gt;Etter signeringen skal rettsakten ifølge RDW oversettes og publiseres i EUs tidende, før RDW endrer typegodkjenningen og Tesla ruller ut oppdateringen.&lt;/p&gt;&lt;p&gt;Ifølge Dow Jones sa en talsperson for EU-kommisjonen at beslutningen vedtas i januar.&lt;/p&gt;&lt;p&gt;Kilde: &lt;a href="https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving"&gt;https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Vegvesenet ble sendt ut under EU-avstemningen: Unntaket ventes i kraft i midten av januar 2027</title>
       <link>https://tadnorge.no/#vegvesenet-sendt-ut-eu-januar-2027-2026-12-15</link>

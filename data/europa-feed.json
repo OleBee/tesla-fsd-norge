@@ -1,5 +1,5 @@
 {
-  "updated_iso": "2026-12-15T14:25:00+01:00",
+  "updated_iso": "2026-12-15T14:53:00+01:00",
   "standings": {
     "yes_countries": 12,
     "eu_population_pct": 28.6,
@@ -9,6 +9,26 @@
     "next_tcmv_certainty": "15. desember kl. 10.00–15.00 (utkast til agenda), mulig avstemning"
   },
   "items": [
+    {
+      "id": "rdw-godkjent-hele-eu-fra-15-desember-2026-12-15",
+      "iso": "2026-12-15T14:53:00+01:00",
+      "source": "rdw",
+      "title": "RDW: Tesla Assisted Driving er godkjent i hele EU fra 15. desember",
+      "summary": "RDW skriver tirsdag 15. desember 2026: «From 15 December 2026, the Tesla Assisted Driving (TAD) driver assistance system, formerly known as FSD Supervised, is approved for use throughout the European Union. This follows a decision by the European Commission.»\n\nEtter signeringen skal rettsakten ifølge RDW oversettes og publiseres i EUs tidende, før RDW endrer typegodkjenningen og Tesla ruller ut oppdateringen.\n\nIfølge Dow Jones sa en talsperson for EU-kommisjonen at beslutningen vedtas i januar.",
+      "why_it_matters": "",
+      "url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving",
+      "sources": [
+        "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving",
+        "https://www.rdw.nl/over-rdw/nieuws/2026/toelichting-rdw-op-de-europese-typegoedkeuring-voor-tesla-assisted-driving",
+        "https://longbridge.com/en/news/308799673.md"
+      ],
+      "tags": [
+        "rdw",
+        "eu",
+        "tad",
+        "typegodkjenning"
+      ]
+    },
     {
       "id": "vegvesenet-sendt-ut-eu-januar-2027-2026-12-15",
       "iso": "2026-12-15T14:25:00+01:00",
