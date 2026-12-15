@@ -1,6 +1,12 @@
 {
   "_om": "Engelsk tekst for /en/. Fakta, datoer, kilder og bilder hentes fra data/europa-feed.json; her ligger bare oversatt tekst per sak (id). Se scripts/validate_engelsk.py.",
   "items": {
+    "tesla-europe-eu-landene-stemt-ja-2026-12-15": {
+      "title": "Tesla Europe: EU countries have voted yes to Assisted Driving",
+      "summary": "Tesla Europe wrote on X at 11.27: “EU countries have voted to approve Assisted Driving across the continent 🇪🇺”\n\n25 seconds later, Tesla Europe followed up: “Rollout will begin once the European Commission publishes approval – the software is ready to go”\n\nThe European Commission, the comitology register and RDW have not yet confirmed the outcome of the vote.",
+      "why_it_matters": "",
+      "norsk_sha": "38b6e393e427"
+    },
     "tryg-tad-rabatt-danmark-2026-12-14": {
       "title": "Tryg gives 10% discount for using Tesla Assisted Driving",
       "summary": "Tryg, Denmark’s largest insurer, wrote on LinkedIn on 14 December: “kunder gennem InsureMyTesla får 10 procent rabat, når de anvender det avancerede førerassistancesystem, Tesla Assisted Driving (TAD).”\n\nTryg cites Tesla Denmark: Data from more than 200 million kilometres in Europe shows that TAD is “over tre gange sikrere end manuel kørsel alene”.\n\nTryg does not say when the discount starts, or whether it comes on top of InsureMyTesla’s 15%.\n\nThe post came the day before the TCMV meeting on 15 December.",

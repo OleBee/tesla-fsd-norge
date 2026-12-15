@@ -1,5 +1,5 @@
 {
-  "updated_iso": "2026-12-14T14:40:00+01:00",
+  "updated_iso": "2026-12-15T11:35:00+01:00",
   "standings": {
     "yes_countries": 12,
     "eu_population_pct": 28.6,
@@ -9,6 +9,27 @@
     "next_tcmv_certainty": "15. desember kl. 10.00–15.00 (utkast til agenda), mulig avstemning"
   },
   "items": [
+    {
+      "id": "tesla-europe-eu-landene-stemt-ja-2026-12-15",
+      "iso": "2026-12-15T11:35:00+01:00",
+      "source": "news",
+      "title": "Tesla Europe: EU-landene har stemt ja til Assisted Driving",
+      "summary": "Tesla Europe skrev på X kl. 11.27: «EU countries have voted to approve Assisted Driving across the continent 🇪🇺»\n\n25 sekunder senere fulgte Tesla Europe opp: «Rollout will begin once the European Commission publishes approval – the software is ready to go»\n\nEU-kommisjonen, komitologiregisteret og RDW har ennå ikke bekreftet utfallet av avstemningen.",
+      "why_it_matters": "",
+      "url": "https://x.com/teslaeurope/status/2132784551839637855",
+      "sources": [
+        "https://x.com/teslaeurope/status/2132784551839637855",
+        "https://x.com/teslaeurope/status/2132784660543390140",
+        "https://ec.europa.eu/transparency/comitology-register/screen/documents/120043/1/consult?lang=en"
+      ],
+      "tags": [
+        "tesla",
+        "tad",
+        "eu",
+        "tcmv",
+        "news"
+      ]
+    },
     {
       "id": "tryg-tad-rabatt-danmark-2026-12-14",
       "iso": "2026-12-14T14:40:00+01:00",
