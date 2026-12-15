@@ -1,11 +1,11 @@
 {
   "sist_sjekket": "2026-12-15",
   "sist_sjekket_nb": "15. desember 2026",
-  "sist_oppdatert_iso": "2026-12-15T14:53:00+01:00",
-  "sist_oppdatert_nb": "15. desember 2026 kl. 14:53",
+  "sist_oppdatert_iso": "2026-12-15T15:00:00+01:00",
+  "sist_oppdatert_nb": "15. desember 2026 kl. 15:00",
   "svv_sist_oppdatert_nb": "3. desember 2026",
   "norge_kundegodkjent": false,
-  "norge_status": "Statens vegvesen åpner fortsatt ikke for vanlig kundekjøring. Etaten er i dialog med Tesla og skriver 3. desember at den så langt ikke har fått de hendelsesrapportene den trenger om kjøring i Norge. Tesla Norge har lov til å teste med tre biler – begrenset testing, ikke din bil. Etter at Finland sa ja, sa Vegvesenet til ITavisen 17. november at etaten fortsatt har tre forbehold: hender av rattet i tettbygde strøk, fartsmarginen på 10 prosent og hvordan farten tilpasses når trafikken rundt kjører fortere enn fartsgrensen. Tyskland godtar den samme 10-prosentgrensen. Tesla Europe meldte 15. desember 2026 kl. 11.27 at EU-landene har stemt ja til Assisted Driving. EU-kommisjonen må fortsatt vedta og publisere beslutningen. En talsperson for EU-kommisjonen sa til Reuters at et kvalifisert flertall av EU-landene stemte for å godkjenne systemet. Stein-Helge Mundal i Statens vegvesen skrev til ITavisen 15. desember at EU estimerer at den vedtatte unntaksbestemmelsen vil tre i kraft i midten av januar 2027. RDW, den nederlandske typegodkjenningsmyndigheten, skrev 15. desember 2026 at Tesla Assisted Driving er godkjent for bruk i hele EU fra 15. desember 2026: «From 15 December 2026, the Tesla Assisted Driving (TAD) driver assistance system, formerly known as FSD Supervised, is approved for use throughout the European Union. This follows a decision by the European Commission.» Etter signeringen skal rettsakten ifølge RDW oversettes og publiseres i EUs tidende, før RDW endrer typegodkjenningen og Tesla ruller ut oppdateringen.",
+  "norge_status": "Statens vegvesen åpner fortsatt ikke for vanlig kundekjøring. Etaten er i dialog med Tesla og skriver 3. desember at den så langt ikke har fått de hendelsesrapportene den trenger om kjøring i Norge. Tesla Norge har lov til å teste med tre biler – begrenset testing, ikke din bil. Etter at Finland sa ja, sa Vegvesenet til ITavisen 17. november at etaten fortsatt har tre forbehold: hender av rattet i tettbygde strøk, fartsmarginen på 10 prosent og hvordan farten tilpasses når trafikken rundt kjører fortere enn fartsgrensen. Tyskland godtar den samme 10-prosentgrensen. Tesla Europe meldte 15. desember 2026 kl. 11.27 at EU-landene har stemt ja til Assisted Driving. En talsperson for EU-kommisjonen sa til Reuters at et kvalifisert flertall av EU-landene stemte for å godkjenne systemet. Stein-Helge Mundal i Statens vegvesen skrev til ITavisen 15. desember at EU estimerer at den vedtatte unntaksbestemmelsen vil tre i kraft i midten av januar 2027. RDW, den nederlandske typegodkjenningsmyndigheten, skrev 15. desember 2026 at Tesla Assisted Driving er godkjent for bruk i hele EU fra 15. desember 2026: «From 15 December 2026, the Tesla Assisted Driving (TAD) driver assistance system, formerly known as FSD Supervised, is approved for use throughout the European Union. This follows a decision by the European Commission.» Etter signeringen skal rettsakten ifølge RDW oversettes og publiseres i EUs tidende, før RDW endrer typegodkjenningen og Tesla ruller ut oppdateringen.",
   "norge_status_kilder": [
     "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/",
     "https://itavisen.no/2026/11/17/tesla-fsd-norge-vegvesenet-finland-godkjenning/",
@@ -81,15 +81,15 @@
     "siste_mote": "2026-12-15",
     "siste_utfall": "Ja, bekreftet av en talsperson for EU-kommisjonen ifølge Reuters",
     "neste_dato": null,
-    "neste_sikkerhet": "TCMV-møtet 15. desember 2026 kl. 10.00–15.00 er holdt. Tesla Europe meldte kl. 11.27 at EU-landene har stemt ja. En talsperson for EU-kommisjonen sa til Reuters at et kvalifisert flertall av EU-landene stemte for å godkjenne systemet. Ifølge Dow Jones sa en talsperson for EU-kommisjonen at Kommisjonen vil vedta beslutningen i januar. Mundal i Statens vegvesen skrev til ITavisen at EU estimerer at bestemmelsen vil tre i kraft i midten av januar 2027. RDW, den nederlandske typegodkjenningsmyndigheten, skrev 15. desember 2026 at Tesla Assisted Driving er godkjent for bruk i hele EU fra 15. desember 2026: «From 15 December 2026, the Tesla Assisted Driving (TAD) driver assistance system, formerly known as FSD Supervised, is approved for use throughout the European Union. This follows a decision by the European Commission.» Etter signeringen skal rettsakten ifølge RDW oversettes og publiseres i EUs tidende, før RDW endrer typegodkjenningen og Tesla ruller ut oppdateringen.",
+    "neste_sikkerhet": "Etter avstemningen i TCMV 15. desember 2026 gjenstår utrullingen. RDW skrev samme dag at Tesla Assisted Driving er godkjent for bruk i hele EU fra 15. desember 2026. Etter signeringen skal rettsakten ifølge RDW oversettes og publiseres i EUs tidende, før RDW endrer typegodkjenningen og Tesla ruller ut oppdateringen. Ifølge Dow Jones sa en talsperson for EU-kommisjonen at Kommisjonen vil vedta beslutningen i januar. Mundal i Statens vegvesen skrev til ITavisen at EU estimerer at bestemmelsen vil tre i kraft i midten av januar 2027.",
     "dager_til": 0,
     "oktober_godkjenning_prosent": 0,
-    "sjanse_prosent": 85,
-    "etikett": "Sjanse for at EU-beslutningen om TAD blir vedtatt og publisert",
+    "sjanse_prosent": 68,
+    "etikett": "Sjanse for at Tesla ruller ut TAD i EU innen 31. januar 2027",
     "sannsynlig_utfall": "ja, bekreftet av en talsperson for EU-kommisjonen ifølge Reuters",
-    "kommentar": "TCMV, EUs tekniske komité for motorvogner, holdt sitt 120. møte tirsdag 15. desember 2026 kl. 10.00–15.00. Tesla Assisted Driving sto som punkt 4 på utkastet til agenda, med mulig avstemning. Tesla Europe skrev på X kl. 11.27 at EU-landene har stemt ja til Assisted Driving. Nå må EU-kommisjonen vedta og publisere beslutningen. En talsperson for EU-kommisjonen sa til Reuters at et kvalifisert flertall av EU-landene stemte for å godkjenne systemet. RDW, den nederlandske typegodkjenningsmyndigheten, skrev 15. desember 2026 at Tesla Assisted Driving er godkjent for bruk i hele EU fra 15. desember 2026: «From 15 December 2026, the Tesla Assisted Driving (TAD) driver assistance system, formerly known as FSD Supervised, is approved for use throughout the European Union. This follows a decision by the European Commission.» Etter signeringen skal rettsakten ifølge RDW oversettes og publiseres i EUs tidende, før RDW endrer typegodkjenningen og Tesla ruller ut oppdateringen.\nVårt uoffisielle anslag for at EU-beslutningen om Tesla Assisted Driving blir vedtatt og publisert, er 85 %. Tre ting må skje:\n– Avstemningen var et ja: 99 %\n– Kommisjonen vedtar beslutningen: 95 %\n– Beslutningen blir publisert: 90 %\nSamlet: 0,99 ganger 0,95 ganger 0,90 = 85 %.",
-    "neste_iso": null,
-    "neste_dato_nb": "TCMV-møtet 15. desember 2026",
+    "kommentar": "RDW, den nederlandske typegodkjenningsmyndigheten, skrev 15. desember 2026: «From 15 December 2026, the Tesla Assisted Driving (TAD) driver assistance system, formerly known as FSD Supervised, is approved for use throughout the European Union. This follows a decision by the European Commission.» Tesla Europe skrev samme dag på X kl. 11.27 at EU-landene har stemt ja til Assisted Driving, og at utrullingen begynner når EU-kommisjonen publiserer godkjenningen: «Rollout will begin once the European Commission publishes approval – the software is ready to go». Ifølge Dow Jones sa en talsperson for EU-kommisjonen at Kommisjonen vil vedta beslutningen i januar. Stein-Helge Mundal i Statens vegvesen skrev til ITavisen 15. desember at EU estimerer at bestemmelsen vil tre i kraft i midten av januar 2027. Etter signeringen skal rettsakten ifølge RDW oversettes og publiseres i EUs tidende. Deretter endrer RDW typegodkjenningen, noe RDW kaller en administrativ prosess, og Tesla ruller ut oppdateringen til biler med HW4/AI4 eller nyere.\nVårt uoffisielle anslag for at Tesla ruller ut TAD i EU innen 31. januar 2027, er 68 %. Tre ting må skje:\n– Beslutningen er signert og publisert i EUs tidende i tide: 80 %\n– RDW endrer typegodkjenningen i tide: 95 %\n– Tesla ruller ut oppdateringen i tide: 90 %\nSamlet: 0,80 ganger 0,95 ganger 0,90 = 68 %.",
+    "neste_iso": "2027-02-01T00:00:00+01:00",
+    "neste_dato_nb": "Utrulling i EU innen 31. januar 2027",
     "neste_dato_er_anslag": false,
     "anslag_begrunnelse": "Datoen og klokkeslettet sto i utkastet til agenda for det 120. TCMV-møtet, datert Brussel 24. november 2026 (Ares(2026)10983140). Dokumentet ligger i EU-kommisjonens offentlige register for komitémøter (komitologiregisteret). Møtet var 15. desember kl. 10.00–15.00, og Tesla-saken var punkt 4 kl. 10.40–11.10, «with possible vote», altså med mulig avstemning. Møtet var først satt til 1. desember, ifølge RDW. Kommisjonen sa 25. november til Reuters at det var utsatt til 15. desember. Tesla Europe skrev på X 15. desember kl. 11.27 at EU-landene har stemt ja. En talsperson for EU-kommisjonen sa til Reuters at et kvalifisert flertall av EU-landene stemte for å godkjenne systemet. Samme møtedato brukes i nedtellingsmodellen.",
     "anslag_kilder": [
@@ -113,12 +113,14 @@
       "punkt": 4,
       "punkt_tid": "10.40–11.10",
       "punkt_ordrett": "Further examination on draft Commission implementing decision authorising the Kingdom of the Netherlands to grant EU type-approval for the ‘Tesla Assisted Driving’ system (with possible vote)"
-    }
+    },
+    "utrulling_innen": "2027-01-31"
   },
   "norge_denne_maneden": {
-    "prosent": 0,
-    "etikett": "Sjanse for at du som eier Tesla i Norge kan bruke TAD før utgangen av {maaned_aar}",
-    "kommentar": "Beregnet anslag – ikke fra Statens vegvesen. Ingen norsk kundegodkjenning. Tesla Europe meldte 15. desember 2026 kl. 11.27 at EU-landene har stemt ja til Tesla Assisted Driving. EU-kommisjonen må fortsatt vedta og publisere beslutningen. En talsperson for EU-kommisjonen sa til Reuters at et kvalifisert flertall av EU-landene stemte for å godkjenne systemet. Stein-Helge Mundal i Statens vegvesen skrev til ITavisen 15. desember at EU estimerer at den vedtatte unntaksbestemmelsen vil tre i kraft i midten av januar 2027. RDW, den nederlandske typegodkjenningsmyndigheten, skrev 15. desember 2026 at Tesla Assisted Driving er godkjent for bruk i hele EU fra 15. desember 2026: «From 15 December 2026, the Tesla Assisted Driving (TAD) driver assistance system, formerly known as FSD Supervised, is approved for use throughout the European Union. This follows a decision by the European Commission.» Etter signeringen skal rettsakten ifølge RDW oversettes og publiseres i EUs tidende, før RDW endrer typegodkjenningen og Tesla ruller ut oppdateringen. Deretter må beslutningen inn i EØS-avtalen, og Statens vegvesen må følge opp. Statens vegvesen vurderer ikke noen tidligere innføring i Norge så lenge systemet ikke oppfyller FN Reg. 171, og samferdselsministeren svarte KrF 16. oktober at Norge avventer EUs beslutning. Vårt modellerte estimat for Norge er tidligst 19. januar 2027.\nTre ting må skje:\n– EU-beslutningen er publisert innen utgangen av desember: 2 %\n– Beslutningen er tatt inn i EØS-avtalen i tide: 5 %\n– Statens vegvesen åpner for vanlig kundekjøring i tide: 30 %\nSamlet: 0,02 ganger 0,05 ganger 0,30 = 0 %."
+    "prosent": 14,
+    "etikett": "Sjanse for at TAD rulles ut i Norge innen 31. mars 2027",
+    "kommentar": "Beregnet anslag – ikke fra Statens vegvesen. Ingen norsk kundegodkjenning. RDW skrev 15. desember 2026 at Tesla Assisted Driving er godkjent for bruk i hele EU fra 15. desember 2026. Ifølge Dow Jones sa en talsperson for EU-kommisjonen at Kommisjonen vil vedta beslutningen i januar, og Mundal i Statens vegvesen skrev til ITavisen at EU estimerer at bestemmelsen vil tre i kraft i midten av januar 2027. Når beslutningen er publisert i EUs tidende og RDW har endret typegodkjenningen, kan Tesla rulle ut i EU. For Norge må beslutningen deretter inn i EØS-avtalen, og Statens vegvesen må følge opp. Statens vegvesen vurderer ikke noen tidligere innføring i Norge så lenge systemet ikke oppfyller FN Reg. 171, og samferdselsministeren svarte KrF 16. oktober at Norge avventer EUs beslutning. Mundal skrev også: «Vi må ta stilling til den endelige vedtatte unntaksbestemmelsen før jeg kan si noe om videre prosess i Norge.» Vårt modellerte estimat for Norge er tidligst 19. januar 2027.\nTre ting må skje:\n– Tesla har rullet ut TAD i EU innen 31. januar 2027: 68 %\n– Beslutningen er tatt inn i EØS-avtalen innen 31. mars 2027: 50 %\n– Statens vegvesen åpner for vanlig kundekjøring innen 31. mars 2027: 40 %\nSamlet: 0,68 ganger 0,50 ganger 0,40 = 14 %.",
+    "innen_dato": "2027-03-31"
   },
   "sjanse_historikk": [
     {
@@ -410,6 +412,18 @@
       "dato": "2026-12-15",
       "prosent": 0,
       "merknad": "Norge-sjansen for desember vurdert på nytt etter RDW; uendret 0 %: 0,02 ganger 0,05 ganger 0,30. RDW oppgir ingen dato for publiseringen i EUs tidende, og EU-kommisjonen vil vedta beslutningen i januar ifølge Dow Jones"
+    },
+    {
+      "dato": "2026-12-15",
+      "serie": "eu_utrulling",
+      "prosent": 68,
+      "merknad": "Ny serie: sjanse for at Tesla ruller ut TAD i EU innen 31. januar 2027; 0,80 ganger 0,95 ganger 0,90 = 68 %. Den forrige EU-serien gjaldt om EU-beslutningen blir vedtatt og publisert (sist 85 %)."
+    },
+    {
+      "dato": "2026-12-15",
+      "serie": "norge_utrulling",
+      "prosent": 14,
+      "merknad": "Ny serie: sjanse for at TAD rulles ut i Norge innen 31. mars 2027; 0,68 ganger 0,50 ganger 0,40 = 14 %. Den forrige Norge-serien gjaldt før utgangen av desember 2026 (sist 0 %)."
     }
   ],
   "series_02": {

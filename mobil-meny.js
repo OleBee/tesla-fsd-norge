@@ -287,7 +287,7 @@
 
   /* —— Nedtelling per land (estimat) —— */
   var L = EN ? {
-    status: { "lansert": "Launched", "godkjent, utrulling snart": "Approved, rollout soon", "venter på anerkjennelse": "Awaiting recognition", "venter på EU-vedtak": "Awaiting EU decision", "ukjent": "Unknown" },
+    status: { "lansert": "Launched", "godkjent, utrulling snart": "Approved, rollout soon", "venter på anerkjennelse": "Awaiting recognition", "venter på EU-vedtak": "Awaiting rollout", "ukjent": "Unknown" },
     sikkerhet: { "lav": "low", "middels": "medium", "høy": "high" },
     steg: { "1 (lengste ventetid)": "1 (longest wait)" },
     lansert: "Launched", godkjent: "Approved", ikkeBekreftet: " · rollout date not confirmed",
@@ -295,13 +295,13 @@
     tilTidligste: "Countdown to the earliest date", dager: "days", timer: "hrs", min: "min",
     passert: "The estimate has passed – we are waiting for a confirmed rollout",
     ingenDato: "Tesla has not given a rollout date", mangler: "Date missing from the data",
-    lede: "Danish owners have been driving with FSD Supervised since June. Norwegian owners are waiting for Brussels. ",
+    lede: "Danish owners have been driving with FSD Supervised since June. Norwegian owners are waiting for the rollout. ",
     ledeSpenn: function (fra, eos, til) { return "If Norway follows the EU quickly, the system could arrive in " + fra + ". If it goes as slowly as with BlueCruise, when Statens vegvesen took " + eos + " days, it will be " + til + "."; },
     ledeEn: function (eos) { return "Then they wait for Statens vegvesen, which took " + eos + " days on BlueCruise."; },
     sikkerhetLbl: "Certainty: ", sjekket: "Checked ", kilder: "Sources: ", kilde: "source",
     feil: "Could not load data/nedtelling.json.", locale: "en-GB", sort: "en"
   } : {
-    status: { "lansert": "Lansert", "godkjent, utrulling snart": "Godkjent, utrulling snart", "venter på anerkjennelse": "Venter på anerkjennelse", "venter på EU-vedtak": "Venter på EU-vedtak", "ukjent": "Ukjent" },
+    status: { "lansert": "Lansert", "godkjent, utrulling snart": "Godkjent, utrulling snart", "venter på anerkjennelse": "Venter på anerkjennelse", "venter på EU-vedtak": "Venter på utrulling", "ukjent": "Ukjent" },
     sikkerhet: {},
     steg: {},
     lansert: "Lansert", godkjent: "Godkjent", ikkeBekreftet: " · utrullingsdato ikke bekreftet",
@@ -309,7 +309,7 @@
     tilTidligste: "Nedtelling til tidligste dato", dager: "dager", timer: "timer", min: "min",
     passert: "Estimatet er passert – vi venter på bekreftet utrulling",
     ingenDato: "Tesla har ikke oppgitt noen dato for utrullingen", mangler: "Dato mangler i datagrunnlaget",
-    lede: "Danske eiere har kjørt med FSD Supervised siden juni. Norske eiere venter på Brussel. ",
+    lede: "Danske eiere har kjørt med FSD Supervised siden juni. Norske eiere venter på utrullingen. ",
     ledeSpenn: function (fra, eos, til) { return "Følger Norge EU raskt, kan systemet komme i " + fra + ". Går det like tregt som med BlueCruise, der Statens vegvesen brukte " + eos + " dager, blir det " + til + "."; },
     ledeEn: function (eos) { return "Deretter venter de på Statens vegvesen, som brukte " + eos + " dager på BlueCruise."; },
     sikkerhetLbl: "Sikkerhet: ", sjekket: "Sjekket ", kilder: "Kilder: ", kilde: "kilde",
