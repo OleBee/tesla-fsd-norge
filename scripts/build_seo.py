@@ -178,6 +178,8 @@ def static_timeline(status: dict, indent: str, lang: str = "nb") -> str:
     # Nyeste dato først (Ole 12.12.2026). Oppføringer med samme dato står sist lagt inn først.
     tl = status.get("timeline") or []
     for it in sorted(reversed(tl), key=lambda e: str(e.get("dato") or ""), reverse=True):
+        if it.get("skjult") or it.get("etikett") == "Series 02":
+            continue  # skjulte oppføringer (R171 Series 02 skjult av Ole 15.12.2026)
         fase = it.get("fase") or "passert"
         cls = ' class="neste"' if fase in ("neste", "next") else (' class="langsiktig"' if fase == "langsiktig" else "")
         when = it.get("dato_visning") or (date_fn(it["dato"]) if it.get("dato") else "—")
