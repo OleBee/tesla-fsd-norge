@@ -373,6 +373,7 @@
       setChance("kort-norge", "norge-tall", "norge-fyll", nm.prosent);
     }
     if (nm.etikett) setText("norge-etikett", fyllMaanedAar(nm.etikett, EN));
+    if (nm.kommentar) setText("norge-note", fyllMaanedAar(nm.kommentar, EN));
 
     var tm = data.tcmv || {};
     if (tm.neste_iso) state.tcmvIso = tm.neste_iso;

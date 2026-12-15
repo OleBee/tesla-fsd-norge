@@ -434,7 +434,7 @@ a:hover { text-decoration: underline; }
   line-height: 1.45;
   color: var(--meta);
 }
-#tcmv-cd-note { white-space: pre-line; }
+#tcmv-cd-note, #norge-note { white-space: pre-line; }
 .cd-done {
   margin: 14px 0 4px;
   padding: 14px 12px;
