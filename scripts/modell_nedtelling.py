@@ -99,8 +99,8 @@ def beregn(d, today):
     uk_m = m["ukjent_margin_dager"]
     ie_m = m["ikke_eu_margin_dager"]
 
-    tcmv_txt = ((f"Tesla Europe meldte {nb(tcmv)} at EU-landene har stemt ja til Tesla Assisted Driving i TCMV. "
-                 f"EU-kommisjonen må fortsatt vedta og publisere beslutningen. En talsperson for EU-kommisjonen sa til Reuters at et kvalifisert flertall av EU-landene stemte for å godkjenne systemet.")
+    tcmv_txt = ((f"EU-landene stemte {nb(tcmv)} ja til Tesla Assisted Driving i TCMV, EUs tekniske komité for motorvogner. "
+                 f"En talsperson for EU-kommisjonen sa til Reuters at et kvalifisert flertall av EU-landene stemte for å godkjenne systemet.")
                 if m.get("tcmv_dato_antatt", True) and m.get("votum_mulig") else
                 f"Vi antar et ja i TCMV {nb(tcmv)}. Det er en antagelse; ingen avstemning er satt opp."
                 if m.get("tcmv_dato_antatt", True) else
@@ -188,8 +188,8 @@ def beregn_en(d, en, today):
     eu, tcmv = D(param["eu_scenario_dato"]), D(m["tcmv_dato"])
     eu_kraft = D(param["eu_vedtak_dato"])
     eos, uk_m, ie_m = m["eos_etterslep_dager"], m["ukjent_margin_dager"], m["ikke_eu_margin_dager"]
-    tcmv_txt = ((f"Tesla Europe reported on {en_dato(tcmv)} that EU countries have voted yes to Tesla Assisted Driving in TCMV. "
-                 f"The European Commission still has to adopt and publish the decision. A European Commission spokesperson told Reuters that a qualified majority of EU members voted to approve the system.")
+    tcmv_txt = ((f"On {en_dato(tcmv)}, EU countries voted yes to Tesla Assisted Driving in TCMV, the EU’s Technical Committee on Motor Vehicles. "
+                 f"A European Commission spokesperson told Reuters that a qualified majority of EU members voted to approve the system.")
                 if m.get("tcmv_dato_antatt", True) and m.get("votum_mulig") else
                 f"We assume a yes in TCMV on {en_dato(tcmv)}. That is an assumption; no vote has been scheduled."
                 if m.get("tcmv_dato_antatt", True) else

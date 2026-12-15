@@ -29,7 +29,7 @@
     s02: "UN R171 Series 02 is expected to enter into force.",
     anslagPassert: "The estimated date has passed",
     anslagMot: "The countdown runs to our estimate, ",
-    holdt: "The meeting has been held",
+    holdt: "The date has passed",
     s02Dato: "Late January 2027",
     usikker: "Uncertain",
     desimal: "."
@@ -52,7 +52,7 @@
     s02: "UN R171 Series 02 ventes i kraft.",
     anslagPassert: "Den anslåtte datoen er passert",
     anslagMot: "Nedtellingen går mot vårt anslag, ",
-    holdt: "Møtet er holdt",
+    holdt: "Datoen er passert",
     s02Dato: "Sent i januar 2027",
     usikker: "Usikkert",
     desimal: ","
@@ -62,7 +62,7 @@
   var A = EN ? { feed: "#latest-news", tl: "#timeline", status: "#status" } : { feed: "#siste-nytt", tl: "#tidslinje", status: "#status" };
 
   var state = {
-    tcmvIso: "2026-12-15T10:00:00+01:00",
+    tcmvIso: "2027-02-01T00:00:00+01:00",
     seriesIso: "2027-01-25T00:00:00+01:00"
   };
 
