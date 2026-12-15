@@ -140,7 +140,7 @@
             <div class="lbl">av EU-befolkningen</div>
           </div>
         </div>
-        <p>EUs tekniske komité for motorkjøretøy (TCMV) møttes 6. oktober, men stemte ikke over FSD Supervised. Neste møte er 15. desember 2026, og saken står på agendaen med mulig avstemning. Det er ikke et lovet ja. Et ja krever 15 av 27 land og 65 % av EU-befolkningen.</p>
+        <p>EUs tekniske komité for motorkjøretøy (TCMV) møttes 6. oktober, men stemte ikke over FSD Supervised. TCMV møttes igjen 15. desember 2026, og Tesla Europe meldte samme dag at EU-landene har stemt ja. EU-kommisjonen, komitologiregisteret og RDW har ennå ikke bekreftet utfallet. Et ja krever 15 av 27 land og 65 % av EU-befolkningen.</p>
       </div>
     </div>
 
@@ -407,8 +407,8 @@
       }
       if (mo.tcmv_dato) {
         setTxt("nt-tcmv", mo.tcmv_dato_antatt && mo.votum_mulig
-          ? "Tesla-saken står på agendaen til EUs tekniske komité for motorkjøretøy (TCMV) " + fmtDate(mo.tcmv_dato) +
-            ", med mulig avstemning. Vi antar et ja, men det er en antagelse."
+          ? "Tesla Europe meldte at EU-landene stemte ja til Tesla Assisted Driving i EUs tekniske komité for motorkjøretøy (TCMV) " + fmtDate(mo.tcmv_dato) +
+            ". EU-kommisjonen, komitologiregisteret og RDW har ennå ikke bekreftet utfallet."
           : mo.tcmv_dato_antatt
           ? "Vi antar at EUs tekniske komité for motorkjøretøy (TCMV) sier ja " + fmtDate(mo.tcmv_dato) +
             ". Det er en antagelse, og ingen avstemning er satt opp."
