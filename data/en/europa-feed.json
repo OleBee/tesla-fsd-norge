@@ -1,6 +1,12 @@
 {
   "_om": "Engelsk tekst for /en/. Fakta, datoer, kilder og bilder hentes fra data/europa-feed.json; her ligger bare oversatt tekst per sak (id). Se scripts/validate_engelsk.py.",
   "items": {
+    "vegvesenet-sendt-ut-eu-januar-2027-2026-12-15": {
+      "title": "Statens vegvesen was sent out during the EU vote: the exemption is expected to take effect in mid-January 2027",
+      "summary": "Stein-Helge Mundal of Statens vegvesen, the Norwegian Public Roads Administration, wrote to ITavisen while the meeting in Brussels was still under way: “Takk for informasjonen, jeg ble sendt ut av rommet under avstemningen, så jeg vet ikke hva resultatet ble”\n\nMundal also wrote: “Vi må ta stilling til den endelige vedtatte unntaksbestemmelsen før jeg kan si noe om videre prosess i Norge. EU estimerer at bestemmelsen vil tre i kraft i midten av januar 2027”",
+      "why_it_matters": "",
+      "norsk_sha": "f190e66117e1"
+    },
     "eu-kommisjonen-bekrefter-kvalifisert-flertall-2026-12-15": {
       "title": "European Commission confirms: qualified majority voted yes to Tesla Assisted Driving",
       "summary": "Reuters wrote on Tuesday: “A spokesperson for the European Commission said a qualified majority of EU members voted to approve the system”\n\nFrance’s transport minister, Philippe Tabarot, wrote on X at 12.41 CET: “J'accueille avec satisfaction le vote intervenu aujourd’hui au sein de l’Union européenne en faveur du déploiement du système de conduite assistée de Tesla (TCA).”\n\nThe European Commission still has to adopt and publish the decision.",

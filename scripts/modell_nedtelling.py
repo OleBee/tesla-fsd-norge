@@ -89,7 +89,11 @@ def beregn(d, today):
     maks = max(dager)
 
     tcmv = D(m["tcmv_dato"])
-    eu_kraft = tcmv + timedelta(days=m["eu_ikrafttredelse_dager"])
+    if m.get("eu_kraft_dato"):
+        # Kommisjonen/EU har oppgitt når beslutningen ventes (se eu_kraft_kilde)
+        eu_kraft = D(m["eu_kraft_dato"])
+    else:
+        eu_kraft = tcmv + timedelta(days=m["eu_ikrafttredelse_dager"])
     eu = eu_kraft + timedelta(days=r)
     eos = m["eos_etterslep_dager"]
     uk_m = m["ukjent_margin_dager"]
@@ -101,9 +105,14 @@ def beregn(d, today):
                 f"Vi antar et ja i TCMV {nb(tcmv)}. Det er en antagelse; ingen avstemning er satt opp."
                 if m.get("tcmv_dato_antatt", True) else
                 f"TCMV skal stemme {nb(tcmv)}, og vi antar et ja.")
-    eu_txt = (f"Modellsteg 2 (EU-scenariet): {tcmv_txt} For Fords BlueCruise gikk det "
-              f"{m['eu_ikrafttredelse_dager']} dager fra ja i TCMV til EU-godkjenningen var på plass. "
-              f"Med {antall(r)} til utrulling gir det {nb(eu)}.")
+    if m.get("eu_kraft_dato"):
+        eu_txt = (f"Modellsteg 2 (EU-scenariet): {tcmv_txt} {m['eu_kraft_tekst_nb']} "
+                  f"Vi regner derfor med at beslutningen er på plass {nb(eu_kraft)}. "
+                  f"Med {antall(r)} til utrulling gir det {nb(eu)}.")
+    else:
+        eu_txt = (f"Modellsteg 2 (EU-scenariet): {tcmv_txt} For Fords BlueCruise gikk det "
+                  f"{m['eu_ikrafttredelse_dager']} dager fra ja i TCMV til EU-godkjenningen var på plass. "
+                  f"Med {antall(r)} til utrulling gir det {nb(eu)}.")
 
     ut = {}
     for c in d["land"]:
@@ -177,6 +186,7 @@ def beregn_en(d, en, today):
     m = d["modell"]
     r, med, maks = param["utrulling_dager"], param["signal_brukt_dager"], param["signal_maks_dager"]
     eu, tcmv = D(param["eu_scenario_dato"]), D(m["tcmv_dato"])
+    eu_kraft = D(param["eu_vedtak_dato"])
     eos, uk_m, ie_m = m["eos_etterslep_dager"], m["ukjent_margin_dager"], m["ikke_eu_margin_dager"]
     tcmv_txt = ((f"Tesla Europe reported on {en_dato(tcmv)} that EU countries have voted yes to Tesla Assisted Driving in TCMV. "
                  f"The European Commission still has to adopt and publish the decision. A European Commission spokesperson told Reuters that a qualified majority of EU members voted to approve the system.")
@@ -184,9 +194,14 @@ def beregn_en(d, en, today):
                 f"We assume a yes in TCMV on {en_dato(tcmv)}. That is an assumption; no vote has been scheduled."
                 if m.get("tcmv_dato_antatt", True) else
                 f"TCMV is due to vote on {en_dato(tcmv)}, and we assume a yes.")
-    eu_txt = (f"Model step 2 (the EU scenario): {tcmv_txt} For Ford’s BlueCruise, {m['eu_ikrafttredelse_dager']} days "
-              f"passed from a yes in TCMV until the EU approval was in place. Adding {en_antall(r)} until rollout "
-              f"gives {en_dato(eu)}.")
+    if m.get("eu_kraft_dato"):
+        eu_txt = (f"Model step 2 (the EU scenario): {tcmv_txt} {m['eu_kraft_tekst_en']} "
+                  f"We therefore assume the decision is in place on {en_dato(eu_kraft)}. "
+                  f"Adding {en_antall(r)} until rollout gives {en_dato(eu)}.")
+    else:
+        eu_txt = (f"Model step 2 (the EU scenario): {tcmv_txt} For Ford’s BlueCruise, {m['eu_ikrafttredelse_dager']} days "
+                  f"passed from a yes in TCMV until the EU approval was in place. Adding {en_antall(r)} until rollout "
+                  f"gives {en_dato(eu)}.")
     navn = (en or {}).get("navn") or {}
     fakta = {iso: (v or {}).get("fakta") or "" for iso, v in ((en or {}).get("land") or {}).items()}
     ut_en = {}
