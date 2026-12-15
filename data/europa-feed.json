@@ -1,5 +1,5 @@
 {
-  "updated_iso": "2026-12-15T11:35:00+01:00",
+  "updated_iso": "2026-12-15T13:40:00+01:00",
   "standings": {
     "yes_countries": 12,
     "eu_population_pct": 28.6,
@@ -9,6 +9,26 @@
     "next_tcmv_certainty": "15. desember kl. 10.00–15.00 (utkast til agenda), mulig avstemning"
   },
   "items": [
+    {
+      "id": "eu-kommisjonen-bekrefter-kvalifisert-flertall-2026-12-15",
+      "iso": "2026-12-15T13:40:00+01:00",
+      "source": "news",
+      "title": "EU-kommisjonen bekrefter: Kvalifisert flertall stemte ja til Tesla Assisted Driving",
+      "summary": "Reuters skrev tirsdag: «A spokesperson for the European Commission said a qualified majority of EU members voted to approve the system»\n\nFrankrikes samferdselsminister Philippe Tabarot skrev på X kl. 12.41: «J'accueille avec satisfaction le vote intervenu aujourd’hui au sein de l’Union européenne en faveur du déploiement du système de conduite assistée de Tesla (TCA).»\n\nEU-kommisjonen må fortsatt vedta og publisere beslutningen.",
+      "why_it_matters": "",
+      "url": "https://www.reuters.com/markets/europe/eu-countries-approve-tesla-assisted-driving-across-europe-2026-12-15/",
+      "sources": [
+        "https://www.reuters.com/markets/europe/eu-countries-approve-tesla-assisted-driving-across-europe-2026-12-15/",
+        "https://www.investing.com/news/stock-market-news/eu-countries-approve-teslaassisted-driving-across-europe-5086909",
+        "https://x.com/PhilippeTabarot/status/2132803202512785856"
+      ],
+      "tags": [
+        "eu",
+        "tcmv",
+        "tad",
+        "news"
+      ]
+    },
     {
       "id": "tesla-europe-eu-landene-stemt-ja-2026-12-15",
       "iso": "2026-12-15T11:35:00+01:00",
