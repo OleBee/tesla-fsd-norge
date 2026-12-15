@@ -307,7 +307,7 @@
     var items = (status && status.timeline && status.timeline.length)
       ? status.timeline
       : buildFallbackTimeline(status || {});
-    items = nyesteForst(items);
+    items = nyesteForst(items).filter(function (it) { return !it.skjult && it.etikett !== "Series 02"; });   /* R171 Series 02 skjult (Ole 15.12 kl. 20.00) */
     list.innerHTML = "";
     items.forEach(function (it) {
       var li = document.createElement("li");

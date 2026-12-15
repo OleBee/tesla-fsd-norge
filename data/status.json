@@ -755,6 +755,7 @@
     },
     {
       "dato": "2027-01-25",
+      "skjult": true,
       "tekst": "Den nye versjonen av FN-regelverket R171 (Series 02) ventes å tre i kraft. Det er et langsiktig spor ved siden av artikkel 39.",
       "fase": "langsiktig",
       "etikett": "Series 02"
