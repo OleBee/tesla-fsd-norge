@@ -1,6 +1,12 @@
 {
   "_om": "Engelsk tekst for /en/. Fakta, datoer, kilder og bilder hentes fra data/europa-feed.json; her ligger bare oversatt tekst per sak (id). Se scripts/validate_engelsk.py.",
   "items": {
+    "rdw-godkjent-hele-eu-fra-15-desember-2026-12-15": {
+      "title": "RDW: Tesla Assisted Driving approved across the EU from 15 December",
+      "summary": "RDW writes on 15 December 2026: “From 15 December 2026, the Tesla Assisted Driving (TAD) driver assistance system, formerly known as FSD Supervised, is approved for use throughout the European Union. This follows a decision by the European Commission.”\n\nAfter signing, RDW says the act must be translated and published in the EU Official Journal, before RDW amends the type approval and Tesla rolls out the update.\n\nAccording to Dow Jones, a Commission spokesperson said it will be adopted in January.",
+      "why_it_matters": "",
+      "norsk_sha": "acc14838d615"
+    },
     "vegvesenet-sendt-ut-eu-januar-2027-2026-12-15": {
       "title": "Statens vegvesen was sent out during the EU vote: the exemption is expected to take effect in mid-January 2027",
       "summary": "Stein-Helge Mundal of Statens vegvesen, the Norwegian Public Roads Administration, wrote to ITavisen while the meeting in Brussels was still under way: “Takk for informasjonen, jeg ble sendt ut av rommet under avstemningen, så jeg vet ikke hva resultatet ble”\n\nMundal also wrote: “Vi må ta stilling til den endelige vedtatte unntaksbestemmelsen før jeg kan si noe om videre prosess i Norge. EU estimerer at bestemmelsen vil tre i kraft i midten av januar 2027”",
