@@ -1,5 +1,5 @@
 {
-  "updated_iso": "2026-12-16T13:28:40+01:00",
+  "updated_iso": "2026-12-16T14:59:30+01:00",
   "standings": {
     "yes_countries": 12,
     "eu_population_pct": 28.6,
@@ -9,6 +9,23 @@
     "next_tcmv_certainty": "15. desember kl. 10.00–15.00 (utkast til agenda), mulig avstemning"
   },
   "items": [
+    {
+      "id": "svv-bekrefter-eu-ja-tesla-assistert-kjoring-2026-12-16",
+      "iso": "2026-12-16T14:59:30+01:00",
+      "source": "svv",
+      "title": "Vegvesenet bekrefter at EU-landene stemte ja til Tesla Assistert Kjøring",
+      "summary": "Statens vegvesen har oppdatert Tesla-siden sin: «15. desember 2026 stemte EU-landene for å tillate Tesla Assistert Kjøring på alle typer veier. EU vil nå lage endelige beslutningsdokumenter.»\n\n«Statens vegvesen vil gå i dialog med Samferdselsdepartementet, og deretter med Tesla, for å avklare videre prosess når dokumentene fra EU er klare. EU estimerer at disse dokumentene kan være klare i midten av januar 2027.»\n\n«Det er derfor ingen umiddelbar endring i hvilke systemer som er tillatt å bruke på norske kjøretøy.»",
+      "why_it_matters": "",
+      "url": "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/",
+      "sources": [
+        "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/"
+      ],
+      "tags": [
+        "svv",
+        "norge",
+        "tad"
+      ]
+    },
     {
       "id": "vegvesenet-samlet-godkjenning-80000-teslaer-2026-12-16",
       "iso": "2026-12-16T13:28:40+01:00",

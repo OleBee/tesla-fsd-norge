@@ -6,12 +6,19 @@
     <atom:link href="https://tadnorge.no/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Uoffisiell statusside som følger godkjenningen av Tesla FSD Supervised (Tesla Assisted Driving) i Norge og EU. Nyheter med kilder fra Statens vegvesen, RDW, TCMV og EU.</description>
     <language>nb-NO</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:28:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:59:30 GMT</lastBuildDate>
     <image>
       <url>https://tadnorge.no/favicon-192.png</url>
       <title>TAD Norge – siste nytt om Tesla FSD i Norge og EU</title>
       <link>https://tadnorge.no/</link>
     </image>
+    <item>
+      <title>Vegvesenet bekrefter at EU-landene stemte ja til Tesla Assistert Kjøring</title>
+      <link>https://tadnorge.no/#svv-bekrefter-eu-ja-tesla-assistert-kjoring-2026-12-16</link>
+      <guid isPermaLink="false">svv-bekrefter-eu-ja-tesla-assistert-kjoring-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 13:59:30 GMT</pubDate>
+      <description>&lt;p&gt;Statens vegvesen har oppdatert Tesla-siden sin: «15. desember 2026 stemte EU-landene for å tillate Tesla Assistert Kjøring på alle typer veier. EU vil nå lage endelige beslutningsdokumenter.»&lt;/p&gt;&lt;p&gt;«Statens vegvesen vil gå i dialog med Samferdselsdepartementet, og deretter med Tesla, for å avklare videre prosess når dokumentene fra EU er klare. EU estimerer at disse dokumentene kan være klare i midten av januar 2027.»&lt;/p&gt;&lt;p&gt;«Det er derfor ingen umiddelbar endring i hvilke systemer som er tillatt å bruke på norske kjøretøy.»&lt;/p&gt;&lt;p&gt;Kilde: &lt;a href="https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/"&gt;https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Vegvesenet kan gi samlet godkjenning av TAD for rundt 80 000 Teslaer</title>
       <link>https://tadnorge.no/#vegvesenet-samlet-godkjenning-80000-teslaer-2026-12-16</link>
