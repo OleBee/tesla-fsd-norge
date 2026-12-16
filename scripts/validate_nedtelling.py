@@ -190,7 +190,9 @@ def main():
         es = d.get("eu_spor", {})
         if es.get("dato_for_votum_kjent") and (mo["tcmv_dato_antatt"] or mo["tcmv_dato"] != es.get("neste_tcmv")):
             F("eu_spor sier at votumdato er kjent: sett modell.tcmv_dato = eu_spor.neste_tcmv og tcmv_dato_antatt = false")
-        if tc and tc < today and mo["tcmv_dato_antatt"]:
+        # Etter et kjent ja (votum_mulig + votum_meldt_av_tesla) viser siden «EU-landene stemte … ja»; da er en passert dato riktig.
+        votum_ja = bool(mo.get("votum_mulig") and es.get("votum_meldt_av_tesla"))
+        if tc and tc < today and mo["tcmv_dato_antatt"] and not votum_ja:
             F(f"antatt TCMV-dato {tc} er passert uten kjent votum – flytt antagelsen (neste realistiske møte) og kjør modellen")
         if not feil:
             try:
