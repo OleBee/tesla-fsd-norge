@@ -1,5 +1,5 @@
 {
-  "updated_iso": "2026-12-15T21:05:00+01:00",
+  "updated_iso": "2026-12-16T13:28:40+01:00",
   "standings": {
     "yes_countries": 12,
     "eu_population_pct": 28.6,
@@ -9,6 +9,25 @@
     "next_tcmv_certainty": "15. desember kl. 10.00–15.00 (utkast til agenda), mulig avstemning"
   },
   "items": [
+    {
+      "id": "vegvesenet-samlet-godkjenning-80000-teslaer-2026-12-16",
+      "iso": "2026-12-16T13:28:40+01:00",
+      "source": "itavisen",
+      "title": "Vegvesenet kan gi samlet godkjenning av TAD for rundt 80 000 Teslaer",
+      "summary": "Stein-Helge Mundal i Statens vegvesen sier til ITavisen at Vegvesenet kan gi en samlet godkjenning av Tesla Assisted Driving for rundt 80 000 allerede registrerte Teslaer. Da slipper eierne å møte på trafikkstasjonen.\n\n«Det er mulig å gi en samlet godkjenning til Tesla, ved å gi unntak for kravet om visning på trafikkstasjonen.»\n\nVegvesenet gjorde det samme for Ford BlueCruise, som gjaldt ca. 9000 kjøretøy. Saksbehandlingen har ikke startet ennå, fordi Vegvesenet fortsatt venter på dokumentasjon fra Tesla.",
+      "why_it_matters": "",
+      "url": "https://itavisen.no/2026/12/16/tesla-tad-norge-godkjenning/",
+      "sources": [
+        "https://itavisen.no/2026/12/16/tesla-tad-norge-godkjenning/",
+        "https://x.com/itavisen/status/2133148135111422235"
+      ],
+      "tags": [
+        "svv",
+        "norge",
+        "tad",
+        "itavisen"
+      ]
+    },
     {
       "id": "22-land-stemte-ja-ingen-mot-2026-12-15",
       "iso": "2026-12-15T21:05:00+01:00",
