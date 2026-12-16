@@ -481,6 +481,12 @@
       "summary": "Statens vegvesen, the Norwegian Public Roads Administration, has updated its Tesla page: “15. desember 2026 stemte EU-landene for å tillate Tesla Assistert Kjøring på alle typer veier. EU vil nå lage endelige beslutningsdokumenter.”\n\n“Statens vegvesen vil gå i dialog med Samferdselsdepartementet, og deretter med Tesla, for å avklare videre prosess når dokumentene fra EU er klare. EU estimerer at disse dokumentene kan være klare i midten av januar 2027.”\n\n“Det er derfor ingen umiddelbar endring i hvilke systemer som er tillatt å bruke på norske kjøretøy.”",
       "why_it_matters": "",
       "norsk_sha": "6bc67a281498"
+    },
+    "eu-formelt-stemmeresultat-tad-2026-12-16": {
+      "title": "The EU has published the formal voting result for Tesla Assisted Driving",
+      "summary": "The EU’s comitology register has published the formal result of the vote in the TCMV on 15 December. The committee’s opinion is positive.\n\n22 member states voted in favour, none voted against, and one abstained. Four member states were not represented.",
+      "why_it_matters": "",
+      "norsk_sha": "b728c043fb3d"
     }
   }
 }

@@ -6,12 +6,19 @@
     <atom:link href="https://tadnorge.no/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Uoffisiell statusside som følger godkjenningen av Tesla FSD Supervised (Tesla Assisted Driving) i Norge og EU. Nyheter med kilder fra Statens vegvesen, RDW, TCMV og EU.</description>
     <language>nb-NO</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:59:30 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:51:17 GMT</lastBuildDate>
     <image>
       <url>https://tadnorge.no/favicon-192.png</url>
       <title>TAD Norge – siste nytt om Tesla FSD i Norge og EU</title>
       <link>https://tadnorge.no/</link>
     </image>
+    <item>
+      <title>EU har lagt ut det formelle stemmeresultatet for Tesla Assisted Driving</title>
+      <link>https://tadnorge.no/#eu-formelt-stemmeresultat-tad-2026-12-16</link>
+      <guid isPermaLink="false">eu-formelt-stemmeresultat-tad-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 15:51:17 GMT</pubDate>
+      <description>&lt;p&gt;EUs komitologiregister har lagt ut det formelle resultatet fra avstemningen i TCMV 15. desember. Komiteens uttalelse er positiv.&lt;/p&gt;&lt;p&gt;22 medlemsland stemte for, ingen stemte mot, og ett avsto. Fire medlemsland var ikke representert.&lt;/p&gt;&lt;p&gt;Kilde: &lt;a href="https://ec.europa.eu/transparency/comitology-register/screen/documents/120276/1/consult?lang=en"&gt;https://ec.europa.eu/transparency/comitology-register/screen/documents/120276/1/consult?lang=en&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Vegvesenet bekrefter at EU-landene stemte ja til Tesla Assistert Kjøring</title>
       <link>https://tadnorge.no/#svv-bekrefter-eu-ja-tesla-assistert-kjoring-2026-12-16</link>

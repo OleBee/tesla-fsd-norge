@@ -1,5 +1,5 @@
 {
-  "updated_iso": "2026-12-16T14:59:30+01:00",
+  "updated_iso": "2026-12-16T16:51:17+01:00",
   "standings": {
     "yes_countries": 12,
     "eu_population_pct": 28.6,
@@ -9,6 +9,24 @@
     "next_tcmv_certainty": "15. desember kl. 10.00–15.00 (utkast til agenda), mulig avstemning"
   },
   "items": [
+    {
+      "id": "eu-formelt-stemmeresultat-tad-2026-12-16",
+      "iso": "2026-12-16T16:51:17+01:00",
+      "source": "eu",
+      "title": "EU har lagt ut det formelle stemmeresultatet for Tesla Assisted Driving",
+      "summary": "EUs komitologiregister har lagt ut det formelle resultatet fra avstemningen i TCMV 15. desember. Komiteens uttalelse er positiv.\n\n22 medlemsland stemte for, ingen stemte mot, og ett avsto. Fire medlemsland var ikke representert.",
+      "why_it_matters": "",
+      "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120276/1/consult?lang=en",
+      "sources": [
+        "https://ec.europa.eu/transparency/comitology-register/screen/documents/120276/1/consult?lang=en"
+      ],
+      "tags": [
+        "eu",
+        "tcmv",
+        "tad",
+        "avstemning"
+      ]
+    },
     {
       "id": "svv-bekrefter-eu-ja-tesla-assistert-kjoring-2026-12-16",
       "iso": "2026-12-16T14:59:30+01:00",
