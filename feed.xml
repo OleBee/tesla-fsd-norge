@@ -6,12 +6,19 @@
     <atom:link href="https://tadnorge.no/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Uoffisiell statusside som følger godkjenningen av Tesla FSD Supervised (Tesla Assisted Driving) i Norge og EU. Nyheter med kilder fra Statens vegvesen, RDW, TCMV og EU.</description>
     <language>nb-NO</language>
-    <lastBuildDate>Tue, 15 Dec 2026 20:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:28:40 GMT</lastBuildDate>
     <image>
       <url>https://tadnorge.no/favicon-192.png</url>
       <title>TAD Norge – siste nytt om Tesla FSD i Norge og EU</title>
       <link>https://tadnorge.no/</link>
     </image>
+    <item>
+      <title>Vegvesenet kan gi samlet godkjenning av TAD for rundt 80 000 Teslaer</title>
+      <link>https://tadnorge.no/#vegvesenet-samlet-godkjenning-80000-teslaer-2026-12-16</link>
+      <guid isPermaLink="false">vegvesenet-samlet-godkjenning-80000-teslaer-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 12:28:40 GMT</pubDate>
+      <description>&lt;p&gt;Stein-Helge Mundal i Statens vegvesen sier til ITavisen at Vegvesenet kan gi en samlet godkjenning av Tesla Assisted Driving for rundt 80 000 allerede registrerte Teslaer. Da slipper eierne å møte på trafikkstasjonen.&lt;/p&gt;&lt;p&gt;«Det er mulig å gi en samlet godkjenning til Tesla, ved å gi unntak for kravet om visning på trafikkstasjonen.»&lt;/p&gt;&lt;p&gt;Vegvesenet gjorde det samme for Ford BlueCruise, som gjaldt ca. 9000 kjøretøy. Saksbehandlingen har ikke startet ennå, fordi Vegvesenet fortsatt venter på dokumentasjon fra Tesla.&lt;/p&gt;&lt;p&gt;Kilde: &lt;a href="https://itavisen.no/2026/12/16/tesla-tad-norge-godkjenning/"&gt;https://itavisen.no/2026/12/16/tesla-tad-norge-godkjenning/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>22 land stemte ja til Tesla Assisted Driving, ingen stemte mot</title>
       <link>https://tadnorge.no/#22-land-stemte-ja-ingen-mot-2026-12-15</link>
