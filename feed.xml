@@ -6,12 +6,19 @@
     <atom:link href="https://tadnorge.no/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Uoffisiell statusside som følger godkjenningen av Tesla FSD Supervised (Tesla Assisted Driving) i Norge og EU. Nyheter med kilder fra Statens vegvesen, RDW, TCMV og EU.</description>
     <language>nb-NO</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:51:17 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:42:30 GMT</lastBuildDate>
     <image>
       <url>https://tadnorge.no/favicon-192.png</url>
       <title>TAD Norge – siste nytt om Tesla FSD i Norge og EU</title>
       <link>https://tadnorge.no/</link>
     </image>
+    <item>
+      <title>Samferdselsministeren er bekymret for Tesla Assisted Driving</title>
+      <link>https://tadnorge.no/#samferdselsminister-bekymret-tad-2026-12-16</link>
+      <guid isPermaLink="false">samferdselsminister-bekymret-tad-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 19:42:30 GMT</pubDate>
+      <description>&lt;p&gt;Samferdselsminister Kamzy Gunaratnam (Ap) sier til Finansavisen at departementet er bekymret for tre sider ved Tesla Assisted Driving. Hun venter nå på EUs formelle beslutning og vil deretter avklare videre prosess med Statens vegvesen.&lt;/p&gt;&lt;p&gt;«Vi er særlig bekymret for risikoen ved situasjoner der systemet forventer at føreren umiddelbart skal ta kontrollen og ved kjøring over fartsgrensen og uten hendene på rattet i tettbygde strøk, der uforutsette situasjoner raskt kan oppstå.»&lt;/p&gt;&lt;p&gt;Vegvesenet er kritisk til at systemet kan kjøre inntil 10 prosent over fartsgrensen. Norge må som hovedregel godta en endelig EU-godkjenning, men Vegvesenet kan gripe inn hvis systemet er en alvorlig sikkerhetsrisiko.&lt;/p&gt;&lt;p&gt;Kilde: &lt;a href="https://www.finansavisen.no/motor/2026/12/16/8404075/statsrad-kamzy-gunaratnam-om-teslas-selvkjoring-vi-er-bekymret"&gt;https://www.finansavisen.no/motor/2026/12/16/8404075/statsrad-kamzy-gunaratnam-om-teslas-selvkjoring-vi-er-bekymret&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>EU har lagt ut det formelle stemmeresultatet for Tesla Assisted Driving</title>
       <link>https://tadnorge.no/#eu-formelt-stemmeresultat-tad-2026-12-16</link>

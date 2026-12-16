@@ -1,5 +1,5 @@
 {
-  "updated_iso": "2026-12-16T16:51:17+01:00",
+  "updated_iso": "2026-12-16T20:42:30+01:00",
   "standings": {
     "yes_countries": 12,
     "eu_population_pct": 28.6,
@@ -9,6 +9,24 @@
     "next_tcmv_certainty": "15. desember kl. 10.00–15.00 (utkast til agenda), mulig avstemning"
   },
   "items": [
+    {
+      "id": "samferdselsminister-bekymret-tad-2026-12-16",
+      "iso": "2026-12-16T20:42:30+01:00",
+      "source": "Finansavisen",
+      "title": "Samferdselsministeren er bekymret for Tesla Assisted Driving",
+      "summary": "Samferdselsminister Kamzy Gunaratnam (Ap) sier til Finansavisen at departementet er bekymret for tre sider ved Tesla Assisted Driving. Hun venter nå på EUs formelle beslutning og vil deretter avklare videre prosess med Statens vegvesen.\n\n«Vi er særlig bekymret for risikoen ved situasjoner der systemet forventer at føreren umiddelbart skal ta kontrollen og ved kjøring over fartsgrensen og uten hendene på rattet i tettbygde strøk, der uforutsette situasjoner raskt kan oppstå.»\n\nVegvesenet er kritisk til at systemet kan kjøre inntil 10 prosent over fartsgrensen. Norge må som hovedregel godta en endelig EU-godkjenning, men Vegvesenet kan gripe inn hvis systemet er en alvorlig sikkerhetsrisiko.",
+      "why_it_matters": "",
+      "url": "https://www.finansavisen.no/motor/2026/12/16/8404075/statsrad-kamzy-gunaratnam-om-teslas-selvkjoring-vi-er-bekymret",
+      "sources": [
+        "https://www.finansavisen.no/motor/2026/12/16/8404075/statsrad-kamzy-gunaratnam-om-teslas-selvkjoring-vi-er-bekymret"
+      ],
+      "tags": [
+        "svv",
+        "norge",
+        "tad",
+        "news"
+      ]
+    },
     {
       "id": "eu-formelt-stemmeresultat-tad-2026-12-16",
       "iso": "2026-12-16T16:51:17+01:00",
