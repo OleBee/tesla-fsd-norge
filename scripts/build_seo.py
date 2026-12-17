@@ -94,10 +94,21 @@ def br_lines(escaped: str) -> str:
     return escaped.replace("\n", "<br>")
 
 
+def linkify(html: str) -> str:
+    """Gjør http(s)-adresser i ferdig escapet HTML klikkbare (samme som renderSummary() i /forside.js)."""
+    def rep(m: re.Match) -> str:
+        u, tail = m.group(0), ""
+        while u and u[-1] in ".,;:!?)":
+            tail = u[-1] + tail
+            u = u[:-1]
+        return f'<a href="{u}" rel="noopener" target="_blank">{u}</a>{tail}'
+    return re.sub(r"https?://[^\s<]+", rep, html)
+
+
 def summary_paragraphs(text: str) -> str:
     """Del summary på tom linje i flere <p class="feed-summary">. Ett avsnitt om det ikke er skift."""
     parts = [para.strip() for para in re.split(r"\n\s*\n", text or "") if para.strip()]
-    return "".join(f'<p class="feed-summary">{br_lines(esc(para))}</p>' for para in parts)
+    return "".join(f'<p class="feed-summary">{linkify(br_lines(esc(para)))}</p>' for para in parts)
 
 
 def feed_href(it: dict, lang: str = "nb") -> str:

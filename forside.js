@@ -191,7 +191,12 @@
     if (!text) return "";
     return String(text).split(/\n\s*\n/).map(function (p) {
       p = p.trim();
-      return p ? '<p class="feed-summary">' + esc(p).replace(/\n/g, "<br>") + "</p>" : "";
+      // Gjør http(s)-adresser i teksten klikkbare (Ole 17.12: «Lag en lenke til posten vi hentet dette fra.»)
+      return p ? '<p class="feed-summary">' + esc(p).replace(/\n/g, "<br>").replace(/https?:\/\/[^\s<]+/g, function (u) {
+        var tail = "";
+        while (/[.,;:!?)]$/.test(u)) { tail = u.slice(-1) + tail; u = u.slice(0, -1); }
+        return '<a href="' + u + '" rel="noopener" target="_blank">' + u + "</a>" + tail;
+      }) + "</p>" : "";
     }).join("");
   }
 

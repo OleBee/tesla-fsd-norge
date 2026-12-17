@@ -6,12 +6,19 @@
     <atom:link href="https://tadnorge.no/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Uoffisiell statusside som følger godkjenningen av Tesla FSD Supervised (Tesla Assisted Driving) i Norge og EU. Nyheter med kilder fra Statens vegvesen, RDW, TCMV og EU.</description>
     <language>nb-NO</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:42:30 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:53:49 GMT</lastBuildDate>
     <image>
       <url>https://tadnorge.no/favicon-192.png</url>
       <title>TAD Norge – siste nytt om Tesla FSD i Norge og EU</title>
       <link>https://tadnorge.no/</link>
     </image>
+    <item>
+      <title>NRK Dagsrevyen viste Tesla Assisted Driving i København</title>
+      <link>https://tadnorge.no/#nrk-dagsrevyen-tad-kobenhavn-2026-12-17</link>
+      <guid isPermaLink="false">nrk-dagsrevyen-tad-kobenhavn-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 13:53:49 GMT</pubDate>
+      <description>&lt;p&gt;Onsdag 16. desember hadde Dagsrevyen Elbil24s fagredaktør Fred Magne Skillebæk i studio. Han hadde testet Tesla Assisted Driving i København og kjørte gjennom bytrafikken med hendene i fanget.&lt;/p&gt;&lt;p&gt;«Vi kjørte i noen timer i Danmark. Vi ga den flere ruter, men aldri måtte vi inn og korrigere eller hjelpe bilen.»&lt;/p&gt;&lt;p&gt;Om Norge sa han at Statens vegvesen vil ta en dialog så snart EU legger fram den endelige godkjenningen.&lt;/p&gt;&lt;p&gt;Kilde: https://tv.nrk.no/serie/dagsrevyen/sesong/202612/episode/NNFA19121626&lt;br&gt;Klipp på X: https://x.com/geirhovland/status/2133309614037041597&lt;/p&gt;&lt;p&gt;Kilde: &lt;a href="https://tv.nrk.no/serie/dagsrevyen/sesong/202612/episode/NNFA19121626"&gt;https://tv.nrk.no/serie/dagsrevyen/sesong/202612/episode/NNFA19121626&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Samferdselsministeren er bekymret for Tesla Assisted Driving</title>
       <link>https://tadnorge.no/#samferdselsminister-bekymret-tad-2026-12-16</link>

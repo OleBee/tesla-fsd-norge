@@ -1,5 +1,5 @@
 {
-  "updated_iso": "2026-12-16T20:42:30+01:00",
+  "updated_iso": "2026-12-17T14:53:49+01:00",
   "standings": {
     "yes_countries": 12,
     "eu_population_pct": 28.6,
@@ -9,6 +9,25 @@
     "next_tcmv_certainty": "15. desember kl. 10.00–15.00 (utkast til agenda), mulig avstemning"
   },
   "items": [
+    {
+      "id": "nrk-dagsrevyen-tad-kobenhavn-2026-12-17",
+      "iso": "2026-12-17T14:53:49+01:00",
+      "source": "news",
+      "title": "NRK Dagsrevyen viste Tesla Assisted Driving i København",
+      "summary": "Onsdag 16. desember hadde Dagsrevyen Elbil24s fagredaktør Fred Magne Skillebæk i studio. Han hadde testet Tesla Assisted Driving i København og kjørte gjennom bytrafikken med hendene i fanget.\n\n«Vi kjørte i noen timer i Danmark. Vi ga den flere ruter, men aldri måtte vi inn og korrigere eller hjelpe bilen.»\n\nOm Norge sa han at Statens vegvesen vil ta en dialog så snart EU legger fram den endelige godkjenningen.\n\nKilde: https://tv.nrk.no/serie/dagsrevyen/sesong/202612/episode/NNFA19121626\nKlipp på X: https://x.com/geirhovland/status/2133309614037041597",
+      "why_it_matters": "",
+      "url": "https://tv.nrk.no/serie/dagsrevyen/sesong/202612/episode/NNFA19121626",
+      "sources": [
+        "https://tv.nrk.no/serie/dagsrevyen/sesong/202612/episode/NNFA19121626",
+        "https://x.com/geirhovland/status/2133309614037041597"
+      ],
+      "tags": [
+        "nrk",
+        "norge",
+        "tad",
+        "news"
+      ]
+    },
     {
       "id": "samferdselsminister-bekymret-tad-2026-12-16",
       "iso": "2026-12-16T20:42:30+01:00",
