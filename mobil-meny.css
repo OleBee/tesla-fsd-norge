@@ -81,6 +81,17 @@
     mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent);
   }
   .tm-nav li { flex: none; scroll-snap-align: start; }
+  /* Tre faner (Ole 17.12 kl. 06.23: «Kan disse sentreres og spres ut?»):
+     midterste fane står midt på skjermen, og de to andre midt i hver sin side.
+     På svært smale skjermer (rundt 320 px) får ikke sidekolonnene plass til teksten,
+     og midtfanen skyves litt til siden. Raden kan fortsatt rulles om noe blir for bredt. */
+  .tm-nav ul:has(> li:nth-child(3)):not(:has(> li:nth-child(4))) {
+    display: grid;
+    grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr);
+    gap: 0 12px;
+  }
+  .tm-nav ul:has(> li:nth-child(3)):not(:has(> li:nth-child(4))) > li:first-child { justify-self: center; }
+  .tm-nav ul:has(> li:nth-child(3)):not(:has(> li:nth-child(4))) > li:last-of-type { justify-self: center; }
   .tm-nav a {
     display: flex;
     align-items: flex-end;
