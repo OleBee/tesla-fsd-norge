@@ -553,3 +553,7 @@ a:hover { text-decoration: underline; }
   overflow: hidden; clip: rect(0 0 0 0);
   white-space: nowrap; border: 0;
 }
+
+/* Lange lenker (f.eks. Kilde-URL-er) skal brytes inne i kortet, aldri flyte ut */
+.feed-item, .feed-summary, .feed-why, .feed-fig figcaption, .timeline .what { min-width: 0; overflow-wrap: anywhere; word-break: break-word; }
+.feed-summary a, .feed-why a, .timeline a { overflow-wrap: anywhere; word-break: break-word; }
