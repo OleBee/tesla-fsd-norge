@@ -6,12 +6,19 @@
     <atom:link href="https://tadnorge.no/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Uoffisiell statusside som følger godkjenningen av Tesla FSD Supervised (Tesla Assisted Driving) i Norge og EU. Nyheter med kilder fra Statens vegvesen, RDW, TCMV og EU.</description>
     <language>nb-NO</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:53:49 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:55:00 GMT</lastBuildDate>
     <image>
       <url>https://tadnorge.no/favicon-192.png</url>
       <title>TAD Norge – siste nytt om Tesla FSD i Norge og EU</title>
       <link>https://tadnorge.no/</link>
     </image>
+    <item>
+      <title>KrF ber Norge følge EU og godkjenne Tesla Assisted Driving</title>
+      <link>https://tadnorge.no/#krf-ber-norge-folge-eu-tad-2026-12-19</link>
+      <guid isPermaLink="false">krf-ber-norge-folge-eu-tad-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 02:37:00 GMT</pubDate>
+      <description>&lt;p&gt;KrFs transportpolitiske talsperson Jørgen Kristiansen reagerer i Finansavisen på at regjeringen og Statens vegvesen fortsatt har innvendinger etter at 22 EU-land stemte ja til Tesla Assisted Driving 15. desember.&lt;/p&gt;&lt;p&gt;«Statsråden sa i oktober at Norge ville forholde seg til en EU-godkjenning, men nå kan det jo fremstå som regjeringen flytter målstengene. EU har gitt grønt lys, men likevel kommer det innvendinger.»&lt;/p&gt;&lt;p&gt;Statens vegvesen opplyser til avisen at etaten nå gjør EØS-rettslige vurderinger av saken.&lt;/p&gt;&lt;p&gt;Kilde: https://www.abcnyheter.no/nyheter/krf-politiker-ber-norge-folge-eu-og-godkjenne-teslas-selvkjoring/1768226&lt;/p&gt;&lt;p&gt;Kilde: &lt;a href="https://www.abcnyheter.no/nyheter/krf-politiker-ber-norge-folge-eu-og-godkjenne-teslas-selvkjoring/1768226"&gt;https://www.abcnyheter.no/nyheter/krf-politiker-ber-norge-folge-eu-og-godkjenne-teslas-selvkjoring/1768226&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>NRK Dagsrevyen viste Tesla Assisted Driving i København</title>
       <link>https://tadnorge.no/#nrk-dagsrevyen-tad-kobenhavn-2026-12-17</link>
