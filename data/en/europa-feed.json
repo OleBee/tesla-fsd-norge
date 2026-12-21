@@ -1,6 +1,12 @@
 {
   "_om": "Engelsk tekst for /en/. Fakta, datoer, kilder og bilder hentes fra data/europa-feed.json; her ligger bare oversatt tekst per sak (id). Se scripts/validate_engelsk.py.",
   "items": {
+    "fdm-hverdagstest-tad-2026-12-21": {
+      "title": "FDM impressed after ten days with Tesla Assisted Driving",
+      "summary": "The Danish motoring organisation FDM has tested Tesla Assisted Driving in a Model 3 for ten days, writing that the system “det meste af tiden kører bedre end mange bilister” (drives better than many drivers most of the time) and is “så imponerende, at man nærmest glemmer at køre bil” (so impressive you almost forget to drive). The car handled roadworks, very narrow passages and speed bumps well, though FDM also noted errors with arrow signals and speed limits. FDM’s head of policy Torben Lund Kudsk: “Langt de fleste trafikulykker skyldes menneskelige fejl, og her kan teknologien give os bilister en hjælpende hånd” (most road accidents are caused by human error, and the technology can lend drivers a helping hand).",
+      "why_it_matters": "",
+      "norsk_sha": "bddfe31c1860"
+    },
     "tesla-utrulling-sveits-2026-12-21": {
       "title": "Tesla starts rollout in Switzerland",
       "summary": "Tesla Europe wrote on Monday 21 December at 11.10: “A Christmas miracle now rolling out to Swiss owners 🎄”. The post does not name TAD or FSD, but the image shows Tesla’s driving visualisation with a blue driving path on a snowy mountain road. Nine seconds later came the reply “Local laws apply”. Switzerland is outside both the EU and the EEA.",
