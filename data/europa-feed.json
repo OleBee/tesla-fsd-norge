@@ -10,6 +10,25 @@
   },
   "items": [
     {
+      "id": "fdm-hverdagstest-tad-2026-12-21",
+      "iso": "2026-12-21T10:35:37+01:00",
+      "source": "FDM",
+      "title": "FDM imponert etter ti dager med Tesla Assisted Driving",
+      "summary": "Danske FDM har testet Tesla Assisted Driving i en Model 3 i ti dager, og skriver at systemet «det meste af tiden kører bedre end mange bilister» og er «så imponerende, at man nærmest glemmer at køre bil». Bilen taklet veiarbeid, svært smale passasjer og fartsdumper flott, selv om FDM også noterte feil ved pilsignaler og fartsgrenser. FDMs politiske sjef Torben Lund Kudsk: «Langt de fleste trafikulykker skyldes menneskelige fejl, og her kan teknologien give os bilister en hjælpende hånd».",
+      "why_it_matters": "",
+      "url": "https://fdm.dk/nyheder/nyt-om-trafik-og-biler/hverdagstest-af-teslas-koereassistent-den-er-imponerende-men-desvaerre-ogsaa-umoden",
+      "sources": [
+        "https://fdm.dk/nyheder/nyt-om-trafik-og-biler/hverdagstest-af-teslas-koereassistent-den-er-imponerende-men-desvaerre-ogsaa-umoden"
+      ],
+      "tags": [
+        "danmark",
+        "fdm",
+        "tad",
+        "test",
+        "news"
+      ]
+    },
+    {
       "id": "tesla-utrulling-sveits-2026-12-21",
       "iso": "2026-12-21T11:10:03+01:00",
       "source": "Tesla Europe",
