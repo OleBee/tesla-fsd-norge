@@ -174,9 +174,8 @@
       "begrunnelse": "We have found no public national case. As a rule, EEA countries must follow EU decisions on exemptions. Model step 3 gives a range: 19 January 2027 to 1 May 2028. Earliest: the EU scenario (17 January 2027) plus two days. Latest: the same EEA lag Norway had with BlueCruise, 470 days. Both dates are assumptions for Liechtenstein."
     },
     "CH": {
-      "norsk_sha": "94bee52f4437",
-      "fakta": "Tesla has applied to the Swiss Federal Roads Office (ASTRA/FEDRO) for an exemption for Tesla Assisted Driving, ASTRA spokesperson Lorenzo Quolantoni told the newspaper Il Mattino della Domenica on 6 December 2026. ASTRA aims to take a position on the application by the end of 2026.",
-      "begrunnelse": "Tesla has applied to the Swiss Federal Roads Office (ASTRA/FEDRO) for an exemption for Tesla Assisted Driving, ASTRA spokesperson Lorenzo Quolantoni told the newspaper Il Mattino della Domenica on 6 December 2026. ASTRA aims to take a position on the application by the end of 2026. Model step 1: The first public signal of a national case came on 6 December 2026. In the countries that have approved, a median of 47 days passed from such a signal to a decision. Adding two days until rollout gives 24 January 2027."
+      "norsk_sha": "ba90ac5d3af7",
+      "begrunnelse": "On Monday 21 December 2026 at 11.10, Tesla Europe wrote that the rollout to Swiss owners has started: “A Christmas miracle now rolling out to Swiss owners 🎄”. Nine seconds later it replied: “Local laws apply”. ASTRA has not published a decision, so we use 21 December as the launch date."
     },
     "GB": {
       "norsk_sha": "28bb18306ee7",

@@ -1,5 +1,5 @@
 {
-  "updated_iso": "2026-12-19T08:04:00+01:00",
+  "updated_iso": "2026-12-21T11:39:00+01:00",
   "standings": {
     "yes_countries": 12,
     "eu_population_pct": 28.6,
@@ -9,6 +9,26 @@
     "next_tcmv_certainty": "15. desember kl. 10.00–15.00 (utkast til agenda), mulig avstemning"
   },
   "items": [
+    {
+      "id": "tesla-utrulling-sveits-2026-12-21",
+      "iso": "2026-12-21T11:10:03+01:00",
+      "source": "Tesla Europe",
+      "title": "Tesla starter utrulling i Sveits",
+      "summary": "Tesla Europe skrev mandag 21. desember kl. 11.10: «A Christmas miracle now rolling out to Swiss owners 🎄». Innlegget nevner ikke TAD eller FSD ved navn, men bildet viser Teslas kjørevisualisering med blå kjørelinje på en snødekt fjellvei. Ni sekunder senere fulgte svaret «Local laws apply». Sveits står utenfor både EU og EØS.",
+      "why_it_matters": "",
+      "url": "https://x.com/teslaeurope/status/2134954543490425252",
+      "sources": [
+        "https://x.com/teslaeurope/status/2134954543490425252",
+        "https://x.com/teslaeurope/status/2134954581046014335"
+      ],
+      "tags": [
+        "sveits",
+        "tesla",
+        "tad",
+        "utrulling",
+        "news"
+      ]
+    },
     {
       "id": "krf-ber-norge-folge-eu-tad-2026-12-19",
       "iso": "2026-12-18T14:09:00+01:00",

@@ -93,7 +93,7 @@ def main():
         if st == "lansert":
             if e is not None: F(f"{n}: lansert land skal ha estimert_dato null (bruk lansert_dato)")
             if "lansert_dato" not in c: F(f"{n}: lansert land mangler lansert_dato (kan være null)")
-            if not g: F(f"{n}: lansert land mangler godkjent_dato")
+            if not g and not c.get("lansert_dato"): F(f"{n}: lansert land mangler både godkjent_dato og lansert_dato")
             ld = ymd(c["lansert_dato"], f"{n} lansert_dato") if c.get("lansert_dato") else None
             if ld and g:
                 if ld < g: F(f"{n}: lansert_dato før godkjent_dato")
