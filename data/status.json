@@ -754,6 +754,17 @@
       ]
     },
     {
+      "dato": "2026-12-21",
+      "tekst": "Tesla Europe skriver på X kl. 11.10: «A Christmas miracle now rolling out to Swiss owners 🎄». Ni sekunder senere skriver Tesla Europe: «Local laws apply». Bildet viser Teslas kjørevisualisering på en snødekt fjellvei. Sveits står utenfor både EU og EØS, og ASTRA har ikke publisert noe vedtak.",
+      "fase": "passert",
+      "etikett": "Sveits",
+      "kilde": "https://x.com/teslaeurope/status/2134954543490425252",
+      "kilder": [
+        "https://x.com/teslaeurope/status/2134954543490425252",
+        "https://x.com/teslaeurope/status/2134954581046014335"
+      ]
+    },
+    {
       "dato": "2027-01-25",
       "skjult": true,
       "tekst": "Den nye versjonen av FN-regelverket R171 (Series 02) ventes å tre i kraft. Det er et langsiktig spor ved siden av artikkel 39.",

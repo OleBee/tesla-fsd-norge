@@ -6,12 +6,19 @@
     <atom:link href="https://tadnorge.no/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Uoffisiell statusside som følger godkjenningen av Tesla FSD Supervised (Tesla Assisted Driving) i Norge og EU. Nyheter med kilder fra Statens vegvesen, RDW, TCMV og EU.</description>
     <language>nb-NO</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:39:00 GMT</lastBuildDate>
     <image>
       <url>https://tadnorge.no/favicon-192.png</url>
       <title>TAD Norge – siste nytt om Tesla FSD i Norge og EU</title>
       <link>https://tadnorge.no/</link>
     </image>
+    <item>
+      <title>Tesla starter utrulling i Sveits</title>
+      <link>https://tadnorge.no/#tesla-utrulling-sveits-2026-12-21</link>
+      <guid isPermaLink="false">tesla-utrulling-sveits-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 10:10:03 GMT</pubDate>
+      <description>&lt;p&gt;Tesla Europe skrev mandag 21. desember kl. 11.10: «A Christmas miracle now rolling out to Swiss owners 🎄». Innlegget nevner ikke TAD eller FSD ved navn, men bildet viser Teslas kjørevisualisering med blå kjørelinje på en snødekt fjellvei. Ni sekunder senere fulgte svaret «Local laws apply». Sveits står utenfor både EU og EØS.&lt;/p&gt;&lt;p&gt;Kilde: &lt;a href="https://x.com/teslaeurope/status/2134954543490425252"&gt;https://x.com/teslaeurope/status/2134954543490425252&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>KrF ber Norge følge EU og godkjenne Tesla Assisted Driving</title>
       <link>https://tadnorge.no/#krf-ber-norge-folge-eu-tad-2026-12-19</link>
