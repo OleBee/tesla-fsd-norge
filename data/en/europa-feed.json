@@ -1,6 +1,12 @@
 {
   "_om": "Engelsk tekst for /en/. Fakta, datoer, kilder og bilder hentes fra data/europa-feed.json; her ligger bare oversatt tekst per sak (id). Se scripts/validate_engelsk.py.",
   "items": {
+    "vg-svv-dialog-tesla-2026-12-21": {
+      "title": "Roads authority to open talks with Tesla – but wants hands on the wheel",
+      "summary": "The Norwegian Public Roads Administration will enter into dialogue with Tesla after clarifying the process with the Ministry of Transport, VG reports. The EU documents are expected in mid-January. Department director Espen Andersson says the system will lead more drivers to keep to the speed limit, yet the agency still does not want to allow the car to drive up to ten per cent over it. The agency also wants drivers to keep their hands on the wheel in built-up areas. Driving instructor Oda Berger Engelstad of the Norwegian Driving School Association: “Systemene blir jo ikke trøtte” (the systems don't get tired).",
+      "why_it_matters": "",
+      "norsk_sha": "faef6e89bb8c"
+    },
     "fdm-hverdagstest-tad-2026-12-21": {
       "title": "FDM impressed after ten days with Tesla Assisted Driving",
       "summary": "The Danish motoring organisation FDM has tested Tesla Assisted Driving in a Model 3 for ten days, writing that the system “det meste af tiden kører bedre end mange bilister” (drives better than many drivers most of the time) and is “så imponerende, at man nærmest glemmer at køre bil” (so impressive you almost forget to drive). The car handled roadworks, very narrow passages and speed bumps well, though FDM also noted errors with arrow signals and speed limits. FDM’s head of policy Torben Lund Kudsk: “Langt de fleste trafikulykker skyldes menneskelige fejl, og her kan teknologien give os bilister en hjælpende hånd” (most road accidents are caused by human error, and the technology can lend drivers a helping hand).",
