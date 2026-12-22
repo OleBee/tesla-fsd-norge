@@ -91,6 +91,10 @@
     .nt-land { font-size: 17px; font-weight: 600; letter-spacing: -.02em; }
     .nt-when { font-size: 13px; font-weight: 500; color: var(--muted); margin: 6px 0 2px; }
     .nt-big { font-size: 20px; font-weight: 600; letter-spacing: -.02em; color: #fff; }
+    .nt-days { display: inline-flex; align-items: center; gap: 6px; margin: 2px 0 8px; padding: 5px 11px; border-radius: 999px; font-size: 13px; font-weight: 600; letter-spacing: -.01em; background: rgba(167, 139, 250, .14); color: #e9e4ff; border: 1px solid rgba(167, 139, 250, .35); }
+    .nt-days.is-done { background: rgba(74, 222, 128, .14); color: var(--mint); border-color: rgba(74, 222, 128, .35); }
+    .nt-days.is-norge { background: rgba(205, 98, 106, .16); color: #ffd4d8; border-color: rgba(205, 98, 106, .45); }
+    .nt-days.is-passed { background: rgba(223, 159, 112, .14); color: var(--peach); border-color: rgba(223, 159, 112, .35); }
     .nt-card .units { grid-template-columns: repeat(3, 1fr); margin: 10px 0 4px; }
     .nt-why { margin-top: 10px; font-size: 13px; line-height: 1.5; color: var(--body); }
     .nt-foot { margin-top: 10px; font-size: 12px; color: var(--meta); display: flex; flex-wrap: wrap; gap: 4px 10px; }
@@ -248,6 +252,49 @@
       return new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2]), 0, 0, 0);
     }
 
+    function todayYmdOslo() {
+      var naa = new Date();
+      try {
+        var p = {};
+        new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Oslo", year: "numeric", month: "2-digit", day: "2-digit" })
+          .formatToParts(naa).forEach(function (x) { p[x.type] = x.value; });
+        if (p.year && p.month && p.day) return [Number(p.year), Number(p.month), Number(p.day)];
+      } catch (e) {}
+      var u = new Date(naa.getTime() + 60 * 60000);
+      return [u.getUTCFullYear(), u.getUTCMonth() + 1, u.getUTCDate()];
+    }
+
+    function daysUntilOslo(ymd) {
+      if (!ymd) return null;
+      var t = todayYmdOslo();
+      var p = ymd.split("-");
+      return Math.round((Date.UTC(Number(p[0]), Number(p[1]) - 1, Number(p[2])) - Date.UTC(t[0], t[1] - 1, t[2])) / 86400000);
+    }
+
+    function daysLabel(d, spenn) {
+      if (d == null) return "";
+      if (d < 0) return "Estimate passed";
+      var unit = d === 1 ? "day" : "days";
+      return (spenn ? "From " : "") + d + " " + unit + " to rollout";
+    }
+
+    function daysPillHtml(c, isNorge) {
+      if (c.status === "lansert") {
+        return '<div class="nt-days is-done">Rolled out</div>';
+      }
+      var spenn = !!(c.estimert_tidligst && c.estimert_senest);
+      var dato = spenn ? c.estimert_tidligst : c.estimert_dato;
+      if (dato) {
+        var d = daysUntilOslo(dato);
+        var cls = "nt-days" + (d < 0 ? " is-passed" : (isNorge ? " is-norge" : ""));
+        return '<div class="' + cls + '" data-days-target="' + esc(dato) + '"' + (spenn ? ' data-days-spenn="1"' : "") + (isNorge ? ' data-days-norge="1"' : "") + ">" + esc(daysLabel(d, spenn)) + "</div>";
+      }
+      if (c.status === "godkjent, utrulling snart") {
+        return '<div class="nt-days">Rollout soon</div>';
+      }
+      return "";
+    }
+
     function host(u) {
       try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return "source"; }
     }
@@ -266,6 +313,7 @@
       var h = '<div class="nt-head"><span class="nt-iso">' + esc(c.iso) + '</span>' +
         '<span class="nt-land">' + esc(c.land) + "</span>" +
         '<span class="badge ' + st.cls + '"><i></i> ' + esc(st.label) + "</span></div>";
+      h += daysPillHtml(c, isNorge);
 
       if (c.status === "lansert") {
         if (c.lansert_dato) {
@@ -325,6 +373,14 @@
     function tick() {
       var now = new Date();
       cards.forEach(function (el) {
+        var dp = el.querySelector(".nt-days[data-days-target]");
+        if (dp) {
+          var d = daysUntilOslo(dp.getAttribute("data-days-target"));
+          var sp = dp.getAttribute("data-days-spenn") === "1";
+          var no = dp.getAttribute("data-days-norge") === "1";
+          dp.textContent = daysLabel(d, sp);
+          dp.className = "nt-days" + (d < 0 ? " is-passed" : (no ? " is-norge" : ""));
+        }
         var u = el.querySelector(".units[data-target]");
         if (!u) return;
         var ms = target(u.getAttribute("data-target")).getTime() - now.getTime();

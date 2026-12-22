@@ -290,7 +290,7 @@
     status: { "lansert": "Launched", "godkjent, utrulling snart": "Approved, rollout soon", "venter på anerkjennelse": "Awaiting recognition", "venter på EU-vedtak": "Awaiting rollout", "ukjent": "Unknown" },
     sikkerhet: { "lav": "low", "middels": "medium", "høy": "high" },
     steg: { "1 (lengste ventetid)": "1 (longest wait)" },
-    lansert: "Launched", godkjent: "Approved", ikkeBekreftet: " · rollout date not confirmed",
+    lansert: "Launched", utrullet: "Rolled out", utrullingSnart: "Rollout soon", dag: "day", tilUtrulling: " to rollout", fra: "From ", passertKort: "Estimate passed", godkjent: "Approved", ikkeBekreftet: " · rollout date not confirmed",
     modTag: "modelled estimate", estTag: "estimate", modellsteg: "· model step ", tidligst: "earliest ", senest: " · latest ",
     tilTidligste: "Countdown to the earliest date", dager: "days", timer: "hrs", min: "min",
     passert: "The estimate has passed – we are waiting for a confirmed rollout",
@@ -304,7 +304,7 @@
     status: { "lansert": "Lansert", "godkjent, utrulling snart": "Godkjent, utrulling snart", "venter på anerkjennelse": "Venter på anerkjennelse", "venter på EU-vedtak": "Venter på utrulling", "ukjent": "Ukjent" },
     sikkerhet: {},
     steg: {},
-    lansert: "Lansert", godkjent: "Godkjent", ikkeBekreftet: " · utrullingsdato ikke bekreftet",
+    lansert: "Lansert", utrullet: "Utrullet", utrullingSnart: "Utrulling snart", dag: "dag", tilUtrulling: " til utrulling", fra: "Fra ", passertKort: "Estimatet er passert", godkjent: "Godkjent", ikkeBekreftet: " · utrullingsdato ikke bekreftet",
     modTag: "modellert estimat", estTag: "estimat", modellsteg: "· modellsteg ", tidligst: "tidligst ", senest: " · senest ",
     tilTidligste: "Nedtelling til tidligste dato", dager: "dager", timer: "timer", min: "min",
     passert: "Estimatet er passert – vi venter på bekreftet utrulling",
@@ -346,6 +346,41 @@
     var p = ymd.split("-");
     return new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2]), 0, 0, 0);
   }
+  function todayYmdOslo() {
+    var naa = new Date();
+    try {
+      var p = {};
+      new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Oslo", year: "numeric", month: "2-digit", day: "2-digit" })
+        .formatToParts(naa).forEach(function (x) { p[x.type] = x.value; });
+      if (p.year && p.month && p.day) return [Number(p.year), Number(p.month), Number(p.day)];
+    } catch (e) {}
+    var u = new Date(naa.getTime() + 60 * 60000);
+    return [u.getUTCFullYear(), u.getUTCMonth() + 1, u.getUTCDate()];
+  }
+  function daysUntilOslo(ymd) {
+    if (!ymd) return null;
+    var t = todayYmdOslo();
+    var p = ymd.split("-");
+    return Math.round((Date.UTC(Number(p[0]), Number(p[1]) - 1, Number(p[2])) - Date.UTC(t[0], t[1] - 1, t[2])) / 86400000);
+  }
+  function daysLabel(d, spenn) {
+    if (d == null) return "";
+    if (d < 0) return L.passertKort;
+    var enhet = d === 1 ? L.dag : L.dager;
+    return (spenn ? L.fra : "") + d + " " + enhet + L.tilUtrulling;
+  }
+  function daysPillHtml(c, isNorge) {
+    if (c.status === "lansert") return '<div class="nt-days is-done">' + esc(L.utrullet) + "</div>";
+    var spenn = !!(c.estimert_tidligst && c.estimert_senest);
+    var dato = spenn ? c.estimert_tidligst : c.estimert_dato;
+    if (dato) {
+      var d = daysUntilOslo(dato);
+      var cls = "nt-days" + (d < 0 ? " is-passed" : (isNorge ? " is-norge" : ""));
+      return '<div class="' + cls + '" data-days-target="' + esc(dato) + '"' + (spenn ? ' data-days-spenn="1"' : "") + (isNorge ? ' data-days-norge="1"' : "") + ">" + esc(daysLabel(d, spenn)) + "</div>";
+    }
+    if (c.status === "godkjent, utrulling snart") return '<div class="nt-days">' + esc(L.utrullingSnart) + "</div>";
+    return "";
+  }
   function host(u) {
     try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return L.kilde; }
   }
@@ -364,6 +399,7 @@
     var h = '<div class="nt-head"><span class="nt-iso">' + esc(c.iso) + "</span>" +
       '<span class="nt-land">' + esc(c.land) + "</span>" +
       '<span class="badge ' + st.cls + '"><i></i> ' + esc(st.label) + "</span></div>";
+    h += daysPillHtml(c, isNorge);
 
     if (c.status === "lansert") {
       if (c.lansert_dato) {
@@ -424,6 +460,14 @@
   function tick() {
     var now = new Date();
     cards.forEach(function (el) {
+      var dp = el.querySelector(".nt-days[data-days-target]");
+      if (dp) {
+        var d = daysUntilOslo(dp.getAttribute("data-days-target"));
+        var sp = dp.getAttribute("data-days-spenn") === "1";
+        var no = dp.getAttribute("data-days-norge") === "1";
+        dp.textContent = daysLabel(d, sp);
+        dp.className = "nt-days" + (d < 0 ? " is-passed" : (no ? " is-norge" : ""));
+      }
       var u = el.querySelector(".units[data-target]");
       if (!u) return;
       var ms = target(u.getAttribute("data-target")).getTime() - now.getTime();

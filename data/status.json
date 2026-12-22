@@ -119,7 +119,7 @@
   "norge_denne_maneden": {
     "prosent": 0,
     "etikett": "Sjanse for at du som eier Tesla i Norge kan bruke TAD før utgangen av {maaned_aar}",
-    "kommentar": "Beregnet anslag – ikke fra Statens vegvesen. Ingen norsk kundegodkjenning. RDW skrev 15. desember 2026 at Tesla Assisted Driving er godkjent i hele EU. Rettsakten skal nå publiseres i EUs tidende, og ifølge Dow Jones sier EU-kommisjonen januar. Deretter må beslutningen inn i EØS-avtalen, og Statens vegvesen må følge opp.\nTre ting må skje:\n– EU-beslutningen er publisert innen utgangen av desember: 2 %\n– Beslutningen er tatt inn i EØS-avtalen i tide: 5 %\n– Statens vegvesen åpner for vanlig kundekjøring i tide: 30 %\nSamlet: 0,02 ganger 0,05 ganger 0,30 = 0 %."
+    "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. Ingen kilde gir en norsk tidsplan, og det er ingen norsk kundegodkjenning. EU-kommisjonen sier ifølge Dow Jones januar, og Statens vegvesen opplyste til VG 21. desember at dokumentene fra EU ventes i midten av januar. Deretter må beslutningen inn i EØS-avtalen, og Statens vegvesen må følge opp.\nTre ting må skje:\n– EU-beslutningen er publisert innen utgangen av desember: 2 %\n– Beslutningen er tatt inn i EØS-avtalen i tide: 5 %\n– Statens vegvesen åpner for vanlig kundekjøring i tide: 30 %\nSamlet: 0,02 ganger 0,05 ganger 0,30 = 0 %."
   },
   "sjanse_historikk": [
     {
@@ -423,6 +423,11 @@
       "serie": "norge_utrulling",
       "prosent": 14,
       "merknad": "Ny serie: sjanse for at TAD rulles ut i Norge innen 31. mars 2027; 0,68 ganger 0,50 ganger 0,40 = 14 %. Den forrige Norge-serien gjaldt før utgangen av desember 2026 (sist 0 %)."
+    },
+    {
+      "dato": "2026-12-22",
+      "prosent": 0,
+      "merknad": "Norge-kortet bekreftet på inneværende måned (innen 31. desember 2026): 0 % (0,02 ganger 0,05 ganger 0,30). Dokumentene fra EU ventes i midten av januar 2027."
     }
   ],
   "series_02": {
