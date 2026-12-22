@@ -1,6 +1,12 @@
 {
   "_om": "Engelsk tekst for /en/. Fakta, datoer, kilder og bilder hentes fra data/europa-feed.json; her ligger bare oversatt tekst per sak (id). Se scripts/validate_engelsk.py.",
   "items": {
+    "tesla-utrulling-tyskland-2026-12-22": {
+      "title": "Tesla starts TAD rollout in Germany",
+      "summary": "Tesla has started rolling out Tesla Assisted Driving in Germany. “Rollout starts now”, Tesla Europe wrote on X on Tuesday 22 December at 16.00 CET, alongside a video from Berlin showing the driver hands-free through city streets. Germany becomes the 13th EU country with TAD, covering 47.2 per cent of the EU population. In Norway, Statens vegvesen is still waiting for the EU documents in mid-January.",
+      "why_it_matters": "",
+      "norsk_sha": "d944bf7ef5c3"
+    },
     "vg-svv-dialog-tesla-2026-12-21": {
       "title": "Roads authority to open talks with Tesla – but wants hands on the wheel",
       "summary": "The Norwegian Public Roads Administration will enter into dialogue with Tesla after clarifying the process with the Ministry of Transport, VG reports. The EU documents are expected in mid-January. Department director Espen Andersson says the system will lead more drivers to keep to the speed limit, yet the agency still does not want to allow the car to drive up to ten per cent over it. The agency also wants drivers to keep their hands on the wheel in built-up areas. Driving instructor Oda Berger Engelstad of the Norwegian Driving School Association: “Systemene blir jo ikke trøtte” (the systems don't get tired).",

@@ -73,9 +73,14 @@
       "land": "Italia",
       "dato": "2026-11-19",
       "sti": "anerkjennelse"
+    },
+    {
+      "land": "Tyskland",
+      "dato": null,
+      "sti": "utrulling"
     }
   ],
-  "eu_andel_befolkning_prosent": 28.6,
+  "eu_andel_befolkning_prosent": 47.2,
   "programvaregren": "v14.3.13",
   "tcmv": {
     "siste_mote": "2026-12-15",
@@ -767,6 +772,16 @@
       "kilder": [
         "https://x.com/teslaeurope/status/2134954543490425252",
         "https://x.com/teslaeurope/status/2134954581046014335"
+      ]
+    },
+    {
+      "dato": "2026-12-22",
+      "tekst": "Tesla starter utrulling av Tesla Assisted Driving i Tyskland. Tesla Europe skriver på X kl. 16.00: «Rollout starts now», med en video fra Berlin. Tyskland blir det 13. EU-landet med TAD, og 47,2 prosent av EUs befolkning er nå dekket.",
+      "fase": "passert",
+      "etikett": "Tyskland",
+      "kilde": "https://x.com/teslaeurope/status/2135389932977836314",
+      "kilder": [
+        "https://x.com/teslaeurope/status/2135389932977836314"
       ]
     },
     {
