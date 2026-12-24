@@ -1,6 +1,6 @@
 {
-  "sist_sjekket": "2026-12-23",
-  "sist_sjekket_nb": "23. desember 2026",
+  "sist_sjekket": "2026-12-24",
+  "sist_sjekket_nb": "24. desember 2026",
   "sist_oppdatert_iso": "2026-12-15T19:00:00+01:00",
   "sist_oppdatert_nb": "15. desember 2026 kl. 19:00",
   "svv_sist_oppdatert_nb": "3. desember 2026",
@@ -87,7 +87,7 @@
     "siste_utfall": "Ja, bekreftet av en talsperson for EU-kommisjonen ifølge Reuters",
     "neste_dato": null,
     "neste_sikkerhet": "Etter avstemningen i TCMV 15. desember 2026 gjenstår utrullingen. RDW skrev samme dag at Tesla Assisted Driving er godkjent for bruk i hele EU fra 15. desember 2026. Etter signeringen skal rettsakten ifølge RDW oversettes og publiseres i EUs tidende, før RDW endrer typegodkjenningen og Tesla ruller ut oppdateringen. Ifølge Dow Jones sa en talsperson for EU-kommisjonen at Kommisjonen vil vedta beslutningen i januar. Mundal i Statens vegvesen skrev til ITavisen at EU estimerer at bestemmelsen vil tre i kraft i midten av januar 2027.",
-    "dager_til": 40,
+    "dager_til": 39,
     "oktober_godkjenning_prosent": 0,
     "sjanse_prosent": 68,
     "etikett": "Sjanse for at Tesla ruller ut TAD i EU innen 31. januar 2027",
