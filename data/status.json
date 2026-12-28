@@ -78,9 +78,14 @@
       "land": "Tyskland",
       "dato": "2026-12-22",
       "sti": "anerkjennelse"
+    },
+    {
+      "land": "Sverige",
+      "dato": "2026-12-28",
+      "sti": "anerkjennelse"
     }
   ],
-  "eu_andel_befolkning_prosent": 47.2,
+  "eu_andel_befolkning_prosent": 49.5,
   "programvaregren": "v14.3.13",
   "tcmv": {
     "siste_mote": "2026-12-15",
@@ -784,6 +789,16 @@
         "https://x.com/teslaeurope/status/2135389932977836314",
         "https://x.com/BMV/status/2135390281503785289",
         "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/118-bilger-wichtiger-schritt-fuer-die-mobilitaet-der-zukunft-in-europa.html"
+      ]
+    },
+    {
+      "dato": "2026-12-28",
+      "tekst": "Transportstyrelsen godtar Nederlands foreløpige godkjenning av Tesla Assisted Driving og åpner for at produsenten kan søke unntak fra registreringskontroll for biler som allerede er i bruk. 14 av 27 EU-land har nå åpnet for systemet. Tesla har ennå ikke meldt når utrullingen i Sverige starter.",
+      "fase": "passert",
+      "etikett": "Sverige",
+      "kilde": "https://www.transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/forskning-och-innovation/automatiserade-vagtransporter/teslas-forarassistanssystem-tad/",
+      "kilder": [
+        "https://www.transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/forskning-och-innovation/automatiserade-vagtransporter/teslas-forarassistanssystem-tad/"
       ]
     },
     {

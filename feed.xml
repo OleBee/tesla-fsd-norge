@@ -6,12 +6,19 @@
     <atom:link href="https://tadnorge.no/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Uoffisiell statusside som følger godkjenningen av Tesla FSD Supervised (Tesla Assisted Driving) i Norge og EU. Nyheter med kilder fra Statens vegvesen, RDW, TCMV og EU.</description>
     <language>nb-NO</language>
-    <lastBuildDate>Mon, 21 Dec 2026 10:39:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:59:00 GMT</lastBuildDate>
     <image>
       <url>https://tadnorge.no/favicon-192.png</url>
       <title>TAD Norge – siste nytt om Tesla FSD i Norge og EU</title>
       <link>https://tadnorge.no/</link>
     </image>
+    <item>
+      <title>Sverige sier ja til Tesla Assisted Driving</title>
+      <link>https://tadnorge.no/#sverige-godtar-tad-2026-12-28</link>
+      <guid isPermaLink="false">sverige-godtar-tad-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 13:59:00 GMT</pubDate>
+      <description>&lt;p&gt;Transportstyrelsen godtar Nederlands foreløpige godkjenning av TAD. «Då funktionen accepterats av EU efter ett antal genomförda förändringar finns ingen anledning att invänta den administrativa processen att ta fram ett EU-typgodkännande», skriver etaten. Biler som allerede er i bruk, kan også få TAD hvis produsenten søker unntak fra registreringskontroll. Dermed har 14 av 27 EU-land åpnet for systemet. Tesla har ennå ikke meldt når utrullingen i Sverige starter.&lt;/p&gt;&lt;p&gt;Kilde: &lt;a href="https://www.transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/forskning-och-innovation/automatiserade-vagtransporter/teslas-forarassistanssystem-tad/"&gt;https://www.transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/forskning-och-innovation/automatiserade-vagtransporter/teslas-forarassistanssystem-tad/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Tesla starter TAD-utrulling i Tyskland</title>
       <link>https://tadnorge.no/#tesla-utrulling-tyskland-2026-12-22</link>
