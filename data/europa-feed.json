@@ -1,5 +1,5 @@
 {
-  "updated_iso": "2026-12-21T11:39:00+01:00",
+  "updated_iso": "2026-12-28T14:59:00+01:00",
   "standings": {
     "yes_countries": 12,
     "eu_population_pct": 28.6,
@@ -9,6 +9,24 @@
     "next_tcmv_certainty": "15. desember kl. 10.00–15.00 (utkast til agenda), mulig avstemning"
   },
   "items": [
+    {
+      "id": "sverige-godtar-tad-2026-12-28",
+      "iso": "2026-12-28T14:59:00+01:00",
+      "source": "Transportstyrelsen",
+      "title": "Sverige sier ja til Tesla Assisted Driving",
+      "summary": "Transportstyrelsen godtar Nederlands foreløpige godkjenning av TAD. «Då funktionen accepterats av EU efter ett antal genomförda förändringar finns ingen anledning att invänta den administrativa processen att ta fram ett EU-typgodkännande», skriver etaten. Biler som allerede er i bruk, kan også få TAD hvis produsenten søker unntak fra registreringskontroll. Dermed har 14 av 27 EU-land åpnet for systemet. Tesla har ennå ikke meldt når utrullingen i Sverige starter.",
+      "why_it_matters": "",
+      "url": "https://www.transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/forskning-och-innovation/automatiserade-vagtransporter/teslas-forarassistanssystem-tad/",
+      "sources": [
+        "https://www.transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/forskning-och-innovation/automatiserade-vagtransporter/teslas-forarassistanssystem-tad/"
+      ],
+      "tags": [
+        "sverige",
+        "transportstyrelsen",
+        "tad",
+        "news"
+      ]
+    },
     {
       "id": "tesla-utrulling-tyskland-2026-12-22",
       "iso": "2026-12-22T16:00:08+01:00",
