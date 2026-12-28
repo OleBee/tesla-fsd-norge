@@ -793,12 +793,13 @@
     },
     {
       "dato": "2026-12-28",
-      "tekst": "Transportstyrelsen godtar Nederlands foreløpige godkjenning av Tesla Assisted Driving og åpner for at produsenten kan søke unntak fra registreringskontroll for biler som allerede er i bruk. 14 av 27 EU-land har nå åpnet for systemet. Tesla har ennå ikke meldt når utrullingen i Sverige starter.",
+      "tekst": "Transportstyrelsen godtok Nederlands foreløpige godkjenning av Tesla Assisted Driving og åpnet for at produsenten kan søke unntak fra registreringskontroll for biler som allerede er i bruk. Samme ettermiddag skrev Tesla Europe på X kl. 16.50: «Rollout starts now», og startet utrullingen i Sverige. 14 av 27 EU-land har nå åpnet for systemet.",
       "fase": "passert",
       "etikett": "Sverige",
-      "kilde": "https://www.transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/forskning-och-innovation/automatiserade-vagtransporter/teslas-forarassistanssystem-tad/",
+      "kilde": "https://x.com/teslaeurope/status/2137576896334627071",
       "kilder": [
-        "https://www.transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/forskning-och-innovation/automatiserade-vagtransporter/teslas-forarassistanssystem-tad/"
+        "https://www.transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/forskning-och-innovation/automatiserade-vagtransporter/teslas-forarassistanssystem-tad/",
+        "https://x.com/teslaeurope/status/2137576896334627071"
       ]
     },
     {

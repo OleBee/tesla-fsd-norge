@@ -1,5 +1,5 @@
 {
-  "updated_iso": "2026-12-28T14:59:00+01:00",
+  "updated_iso": "2026-12-28T16:50:00+01:00",
   "standings": {
     "yes_countries": 12,
     "eu_population_pct": 28.6,
@@ -9,6 +9,25 @@
     "next_tcmv_certainty": "15. desember kl. 10.00–15.00 (utkast til agenda), mulig avstemning"
   },
   "items": [
+    {
+      "id": "tesla-utrulling-sverige-2026-12-28",
+      "iso": "2026-12-28T16:50:00+01:00",
+      "source": "Tesla Europe",
+      "title": "Tesla ruller ut TAD i Sverige nå",
+      "summary": "Tesla starter utrullingen av Tesla Assisted Driving i Sverige. «Rollout starts now», skriver Tesla Europe på X. Meldingen kom under to timer etter at Transportstyrelsen godtok Nederlands foreløpige godkjenning av systemet. Dermed er TAD rullet ut i Danmark, Finland og Sverige, mens norske eiere fortsatt venter.",
+      "why_it_matters": "",
+      "url": "https://x.com/teslaeurope/status/2137576896334627071",
+      "sources": [
+        "https://x.com/teslaeurope/status/2137576896334627071"
+      ],
+      "tags": [
+        "sverige",
+        "tesla",
+        "tad",
+        "utrulling",
+        "news"
+      ]
+    },
     {
       "id": "sverige-godtar-tad-2026-12-28",
       "iso": "2026-12-28T14:59:00+01:00",

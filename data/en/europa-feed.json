@@ -1,6 +1,12 @@
 {
   "_om": "Engelsk tekst for /en/. Fakta, datoer, kilder og bilder hentes fra data/europa-feed.json; her ligger bare oversatt tekst per sak (id). Se scripts/validate_engelsk.py.",
   "items": {
+    "tesla-utrulling-sverige-2026-12-28": {
+      "title": "Tesla rolls out TAD in Sweden now",
+      "summary": "Tesla is beginning the rollout of Tesla Assisted Driving in Sweden. “Rollout starts now,” Tesla Europe writes on X. The post arrived less than two hours after the Swedish Transport Agency accepted the Netherlands’ provisional approval of the system. TAD has now rolled out in Denmark, Finland and Sweden, while Norwegian owners are still waiting.",
+      "why_it_matters": "",
+      "norsk_sha": "9743fb5f20c0"
+    },
     "sverige-godtar-tad-2026-12-28": {
       "title": "Sweden says yes to Tesla Assisted Driving",
       "summary": "The Swedish Transport Agency is accepting the Netherlands’ provisional approval of TAD. “As the feature has been accepted by the EU following a number of changes, there is no reason to wait for the administrative process of issuing an EU type-approval” (our translation), the agency writes. Cars already on the road can also receive TAD if the manufacturer applies for an exemption from the registration inspection. That brings the total to 14 of 27 EU countries, though Tesla has not yet said when the Swedish rollout will begin.",
