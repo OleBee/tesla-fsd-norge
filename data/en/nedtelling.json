@@ -123,9 +123,9 @@
       "begrunnelse": "On 15 November the government announced an official government-run test programme, which will show whether the system drives safely and follows Hungarian traffic rules. No start date has been given, and the system is not approved in Hungary. Model step 1: The first public signal of a national case came on 15 November 2026. In the countries that have approved, a median of 47 days passed from such a signal to a decision. Adding two days until rollout gives 3 January 2027."
     },
     "AT": {
-      "norsk_sha": "8fe1a67bb2f9",
-      "fakta": "We have found no public national case.",
-      "begrunnelse": "We have found no public national case. Model step 4: With no known national case, we use the EU scenario (17 January 2027) and add 30 days. The margin is an assumption, not an observation."
+      "norsk_sha": "6c4b5821992d",
+      "fakta": "Austria’s transport ministry (BMIMI) wrote on 29 December 2026 that Tesla Assisted Driving still cannot be used in Austria. The ministry is considering new national rules for its use and has given no date.",
+      "begrunnelse": "Austria’s transport ministry (BMIMI) wrote on 29 December 2026 that Tesla Assisted Driving still cannot be used in Austria. The ministry is considering new national rules for its use and has given no date. Model step 4: As Austria has given no date for new rules on use, we use the EU scenario (17 January 2027) and add 30 days. The margin is an assumption, not an observation."
     },
     "BG": {
       "norsk_sha": "8fe1a67bb2f9",

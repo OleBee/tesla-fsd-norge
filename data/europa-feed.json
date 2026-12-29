@@ -1,5 +1,5 @@
 {
-  "updated_iso": "2026-12-28T16:50:00+01:00",
+  "updated_iso": "2026-12-29T09:00:48+01:00",
   "standings": {
     "yes_countries": 12,
     "eu_population_pct": 28.6,
@@ -9,6 +9,24 @@
     "next_tcmv_certainty": "15. desember kl. 10.00–15.00 (utkast til agenda), mulig avstemning"
   },
   "items": [
+    {
+      "id": "osterrike-bmimi-tad-nasjonale-regler-2026-12-29",
+      "iso": "2026-12-29T09:00:48+01:00",
+      "source": "BMIMI",
+      "title": "Østerrike venter med å tillate Tesla TAD",
+      "summary": "Bruk av Tesla Assisted Driving (TAD) er fortsatt forbudt i Østerrike, skriver Østerrikes samferdselsdepartement BMIMI: «Die Verwendung von TAD auf Österreichs Straßen ist derzeit aber weiterhin nicht zulässig.» BMIMI mener Teslas endringer har avklart de opprinnelige bekymringene. Biler med TAD kan registreres når EU-godkjenningen gjelder, trolig fra midten eller slutten av januar 2027. Departementet vurderer nye bruksregler og har ikke gitt noen dato.",
+      "why_it_matters": "",
+      "url": "https://infothek.bmimi.gv.at/neue-rechtliche-entwicklungen-bei-fahrerassistenzsystemen/",
+      "sources": [
+        "https://infothek.bmimi.gv.at/neue-rechtliche-entwicklungen-bei-fahrerassistenzsystemen/"
+      ],
+      "tags": [
+        "østerrike",
+        "bmimi",
+        "tad",
+        "news"
+      ]
+    },
     {
       "id": "tesla-utrulling-sverige-2026-12-28",
       "iso": "2026-12-28T16:50:00+01:00",

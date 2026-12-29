@@ -270,11 +270,17 @@
       "norsk_sha": "fb4f0827f723"
     },
     {
+      "nokkel": "2026-12-29#1",
+      "tekst": "Austria’s transport ministry (BMIMI) says Tesla Assisted Driving still cannot be used on Austrian roads. The ministry is considering new national rules for its use and has given no date. Cars with the system can be registered once the EU approval takes effect, expected in mid to late January 2027.",
+      "etikett": "Austria",
+      "norsk_sha": "f0a96d4071c5"
+    },
+    {
       "nokkel": "2027-01-25#1",
       "norsk_sha": "767c8b37181c",
       "tekst": "The new version of the UN regulation R171 (Series 02) is expected to enter into force. It is a long-term track alongside Article 39.",
       "etikett": "Series 02"
     }
   ],
-  "sist_oppdatert_iso": "2026-12-15T19:00:00+01:00"
+  "sist_oppdatert_iso": "2026-12-29T11:49:00+01:00"
 }

@@ -158,6 +158,9 @@ def beregn(d, today):
             dato, steg = eu + timedelta(days=uk_m), "4"
             txt = (f"Modellsteg 4: Uten en kjent nasjonal sak bruker vi EU-scenariet ({nb(eu)}) og legger på "
                    f"{uk_m} dager. Påslaget er en antagelse, ikke en observasjon.")
+            if c["iso"] == "AT":
+                txt = (f"Modellsteg 4: Siden Østerrike ikke har gitt noen dato for nye bruksregler, bruker vi EU-scenariet "
+                       f"({nb(eu)}) og legger på {uk_m} dager. Påslaget er en antagelse, ikke en observasjon.")
         elif t == "ikke_eu":
             dato, steg = eu + timedelta(days=ie_m), "5"
             txt = (f"Modellsteg 5 (utenfor EU og EØS): Vi bruker EU-scenariet ({nb(eu)}) og legger på {ie_m} dager. "
@@ -241,6 +244,9 @@ def beregn_en(d, en, today):
         elif t == "ukjent":
             txt = (f"Model step 4: With no known national case, we use the EU scenario ({en_dato(eu)}) and add "
                    f"{uk_m} days. The margin is an assumption, not an observation.")
+            if iso == "AT":
+                txt = (f"Model step 4: As Austria has given no date for new rules on use, we use the EU scenario "
+                       f"({en_dato(eu)}) and add {uk_m} days. The margin is an assumption, not an observation.")
         else:
             txt = (f"Model step 5 (outside the EU and EEA): We use the EU scenario ({en_dato(eu)}) and add {ie_m} days. "
                    f"The margin is an assumption; we have no observed precedent.")

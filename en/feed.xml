@@ -6,12 +6,19 @@
     <atom:link href="https://tadnorge.no/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Unofficial status site following the approval of Tesla FSD Supervised (Tesla Assisted Driving) in Norway and the EU. News sourced from the Norwegian Public Roads Administration (Statens vegvesen), RDW, TCMV and the EU.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 15:50:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:00:48 GMT</lastBuildDate>
     <image>
       <url>https://tadnorge.no/favicon-192.png</url>
       <title>TAD Norge – latest news on Tesla FSD in Norway and the EU</title>
       <link>https://tadnorge.no/en/</link>
     </image>
+    <item>
+      <title>Austria still bars drivers from using Tesla TAD</title>
+      <link>https://tadnorge.no/en/#osterrike-bmimi-tad-nasjonale-regler-2026-12-29</link>
+      <guid isPermaLink="false">osterrike-bmimi-tad-nasjonale-regler-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:48 GMT</pubDate>
+      <description>&lt;p&gt;Using Tesla Assisted Driving (TAD) remains prohibited in Austria, the country’s transport ministry BMIMI writes: “The use of TAD on Austria’s roads is, however, still not permitted at present” (our translation). BMIMI says Tesla’s changes resolved the original concerns. Cars with TAD can be registered once the EU approval takes effect, probably from mid to late January 2027. The ministry is considering new rules for use and has given no date.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://infothek.bmimi.gv.at/neue-rechtliche-entwicklungen-bei-fahrerassistenzsystemen/"&gt;https://infothek.bmimi.gv.at/neue-rechtliche-entwicklungen-bei-fahrerassistenzsystemen/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Tesla rolls out TAD in Sweden now</title>
       <link>https://tadnorge.no/en/#tesla-utrulling-sverige-2026-12-28</link>
