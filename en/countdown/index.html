@@ -275,12 +275,12 @@
       if (d == null) return "";
       if (d < 0) return "Estimate passed";
       var unit = d === 1 ? "day" : "days";
-      if (med) return d + " " + unit + " to median estimate";
+      if (med) return d + " " + unit + " to the date half the chance lies before";
       return (spenn ? "From " : "") + d + " " + unit + " to rollout";
     }
 
     function daysPillHtml(c, isNorge) {
-      if (c.status === "lansert") {
+      if (c.status === "lansert" || c.utrulling_registrert) {
         return '<div class="nt-days is-done">Rolled out</div>';
       }
       var isNoMod = c.modell_type === "norge_modell";
@@ -314,11 +314,12 @@
       var st = STATUS[c.status] || STATUS.ukjent;
       var h = '<div class="nt-head"><span class="nt-iso">' + esc(c.iso) + '</span>' +
         '<span class="nt-land">' + esc(c.land) + "</span>" +
-        '<span class="badge ' + st.cls + '"><i></i> ' + esc(st.label) + "</span></div>";
+        '<span class="badge ' + (c.utrulling_registrert ? "s-lansert" : st.cls) + '"><i></i> ' + esc(c.utrulling_registrert ? "Rolled out" : st.label) + "</span></div>";
       h += daysPillHtml(c, isNorge);
 
-      if (c.status === "lansert") {
-        if (c.lansert_dato) {
+      if (c.status === "lansert" || c.utrulling_registrert) {
+        if (c.lansert_dato || c.estimert_dato) {
+          c = Object.assign({}, c, { lansert_dato: c.lansert_dato || c.estimert_dato });
           h += '<div class="nt-big">Launched ' + esc(fmtDate(c.lansert_dato)) + "</div>";
           if (c.godkjent_dato) h += '<div class="nt-when">Approved ' + esc(fmtDate(c.godkjent_dato)) + "</div>";
         } else {
@@ -335,14 +336,14 @@
         var spenn = !!(c.estimert_tidligst && c.estimert_senest);
         if (isNoMod && spenn) {
           h += '<div class="nt-big nt-spenn">' + esc(cap(fmtMonth(c.estimert_tidligst))) + " – " + esc(fmtMonth(c.estimert_senest)) + "</div>" +
-            '<div class="nt-when">' + tag + "50% interval: " + esc(fmtDate(c.estimert_tidligst)) + " – " + esc(fmtDate(c.estimert_senest)) + " · median " + esc(fmtDate(c.estimert_dato)) + " " + steg + "</div>";
+            '<div class="nt-when">' + tag + "50% chance: " + esc(fmtDate(c.estimert_tidligst)) + " – " + esc(fmtDate(c.estimert_senest)) + " · half the chance lies before " + esc(fmtDate(c.estimert_dato)) + " " + steg + "</div>";
         } else if (spenn) {
           h += '<div class="nt-big nt-spenn">' + esc(cap(fmtMonth(c.estimert_tidligst))) + " – " + esc(fmtMonth(c.estimert_senest)) + "</div>" +
             '<div class="nt-when">' + tag + "earliest " + esc(fmtDate(c.estimert_tidligst)) + " · latest " + esc(fmtDate(c.estimert_senest)) + steg + "</div>";
         } else {
           h += '<div class="nt-when">' + tag + esc(fmtDate(c.estimert_dato)) + steg + "</div>";
         }
-        h += (isNoMod ? '<div class="nt-when nt-cd-lbl">Countdown to median estimate</div>' : (spenn ? '<div class="nt-when nt-cd-lbl">Countdown to the earliest date</div>' : "")) +
+        h += (isNoMod ? '<div class="nt-when nt-cd-lbl">Countdown to the date half the chance lies before</div>' : (spenn ? '<div class="nt-when nt-cd-lbl">Countdown to the earliest date</div>' : "")) +
           '<div class="units" data-target="' + esc(c.estimert_dato) + '" aria-live="polite">' +
           '<div class="unit"><span class="n" data-part="days">––</span><span class="u">days</span></div>' +
           '<div class="unit"><span class="n" data-part="hours">––</span><span class="u">hrs</span></div>' +
@@ -359,9 +360,9 @@
 
       if (isNorge) {
         h += '<p class="nt-norge-lede">Danish owners have been driving with FSD Supervised since June. Norwegian owners are waiting for the rollout. ' +
-          (c.modell_type === "norge_modell" && c.estimert_tidligst && c.estimert_senest
-            ? "The daily Norway model gives a median estimate of " + esc(fmtDate(c.estimert_dato)) + " and a shortest 50 per cent interval of " + esc(fmtDate(c.estimert_tidligst)) + " – " + esc(fmtDate(c.estimert_senest)) + "."
-            : "The estimate is updated daily.") + "</p>";
+          (c.utrulling_registrert
+            ? "The rollout to Norwegian cars has been registered."
+            : "") + "</p>";
       }
       h += '<p class="nt-why"' + (c._en === false ? ' lang="nb"' : "") + ">" + esc(c.begrunnelse) + "</p>";
       h += '<div class="nt-foot"><span>Certainty: ' + esc(SIKKERHET[c.sikkerhet] || c.sikkerhet) + "</span><span>Checked " + esc(fmtDate(c.sist_oppdatert)) + "</span></div>";

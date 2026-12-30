@@ -617,21 +617,22 @@
       "status": "venter på EU-vedtak",
       "estimert_dato": "2027-04-03",
       "sikkerhet": "lav",
-      "begrunnelse": "Statens vegvesen har ikke godkjent TAD for vanlige eiere. Etaten venter på de endelige dokumentene fra EU og vil deretter avklare prosessen med Samferdselsdepartementet og Tesla. Den daglige Norge-modellen (samme som på forsiden) gir et mediananslag på 3. april 2027 – halvparten av utfallene i modellen faller før denne datoen, og halvparten etter. Det korteste 50 %-intervallet er 25. januar 2027 – 9. april 2027. For Fords BlueCruise gikk det 470 dager fra Fords EU-kunngjøring 30. juli 2024 til norsk pressemelding 12. november 2025, men vi vet ikke hvor mye som skyldtes norsk saksbehandling og hvor mye som gjaldt Fords egen utrulling; SVV og departementet konkluderte til slutt at EUs godkjenning gjaldt i Norge.",
+      "begrunnelse": "Statens vegvesen har ikke godkjent TAD for vanlige eiere. Etaten venter på de endelige dokumentene fra EU og vil deretter avklare prosessen med Samferdselsdepartementet og Tesla. Halvparten av sjansen ligger før 3. april 2027. Det er 50 % sjanse for at utrullingen skjer mellom 23. februar 2027 og 11. juli 2027. For Fords BlueCruise gikk det 469 dager fra Fords EU-kunngjøring 31. juli 2024 til den norske pressemeldingen 12. november 2025. Vi vet ikke hvor mye av tiden som gikk til norsk saksbehandling, og hvor mye som gjaldt Fords egen utrulling. Statens vegvesen og departementet konkluderte til slutt med at EUs godkjenning gjaldt i Norge.",
       "kilder": [
         "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/",
-        "https://lovdata.no/LTI/forskrift/2022-06-28-1233",
+        "https://lovdata.no/dokument/SF/forskrift/2022-06-28-1233",
         "https://ford-no.mynewsdesk.com/pressreleases/ford-bluecruise-godkjent-for-bruk-paa-norske-motorveier-3415374",
-        "https://www.vg.no/nyheter/i/GPQxjV/tesla-kan-faa-groent-lys-i-norge-bekymret"
+        "https://media.ford.com/content/fordmedia/feu/en/news/2024/07/31/ford-bluecruise-hands-free-driving-technology-approved-for-custo.html"
       ],
       "sist_oppdatert": "2026-12-30",
       "metode": "modell",
       "modell_type": "norge_modell",
       "fakta": "Statens vegvesen har ikke godkjent TAD for vanlige eiere. Etaten venter på de endelige dokumentene fra EU og vil deretter avklare prosessen med Samferdselsdepartementet og Tesla.",
       "modell_steg": "Norge-modell",
-      "estimert_tidligst": "2027-01-25",
-      "estimert_senest": "2027-04-09",
-      "modell_generert_dato": "2026-12-30"
+      "estimert_tidligst": "2027-02-23",
+      "estimert_senest": "2027-07-11",
+      "modell_generert_dato": "2026-12-30",
+      "utrulling_registrert": false
     },
     {
       "land": "Island",

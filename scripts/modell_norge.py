@@ -389,60 +389,126 @@ def korteste_intervall(pmf: list[float], masse: float = 0.50) -> tuple[date, dat
 
 
 def median_dato(pmf: list[float]) -> date:
+    return persentil_dato(pmf, 0.50)
+
+
+def persentil_dato(pmf: list[float], q: float) -> date:
     cum = 0.0
     for i, p in enumerate(pmf):
         cum += p
-        if cum >= 0.50:
+        if cum >= q:
             return _from_idx(i)
     return _from_idx(len(pmf) - 1)
 
 
+def _norge_kundegodkjent() -> bool:
+    try:
+        svv = json.loads((ROOT / "data" / "svv-siste.json").read_text(encoding="utf-8"))
+        return bool(svv.get("norge_kundegodkjent"))
+    except Exception:
+        return False
+
+
 def beregn_nedtelling_no(modell: dict, today: date) -> dict:
-    """Beregner median, korteste 50 %-intervall og lesertekst (NO + EN) for Norges nedtelling."""
+    """Beregner median, midtre 50 %-intervall og lesertekst (NO + EN) for Norges nedtelling."""
     dists, done, _ = beregn_fordeling(modell, today, MAX_DAYS)
     T4 = dists["tesla_utrulling"]
     med = median_dato(T4)
-    tidl, sen, masse = korteste_intervall(T4, 0.50)
-    # Sørg for at median ligger innenfor [tidl, sen] også i randtilfeller
-    if med < tidl:
-        tidl = med
-    if med > sen:
-        sen = med
+    p25 = persentil_dato(T4, 0.25)
+    p75 = persentil_dato(T4, 0.75)
+    kort_tidl, kort_sen, kort_masse = korteste_intervall(T4, 0.50)
+    if med < kort_tidl:
+        kort_tidl = med
+    if med > kort_sen:
+        kort_sen = med
 
-    fakta_nb = (
-        "Statens vegvesen har ikke godkjent TAD for vanlige eiere. "
-        "Etaten venter på de endelige dokumentene fra EU og vil deretter avklare prosessen "
-        "med Samferdselsdepartementet og Tesla."
-    )
-    fakta_en = (
-        "Statens vegvesen, the Norwegian Public Roads Administration, has not approved TAD for ordinary owners. "
-        "The agency is awaiting the final EU documents and will then clarify the process "
-        "with the Ministry of Transport and Tesla."
-    )
+    utrulling = done["tesla_utrulling"]
+    if utrulling is not None:
+        fakta_nb = f"Tesla har rullet ut TAD til norske biler. Utrullingen er registrert {nb_dato(utrulling)}."
+        fakta_en = f"Tesla has rolled out TAD to Norwegian cars. The rollout was registered on {en_dato(utrulling)}."
+        return {
+            "generert_dato": today.isoformat(),
+            "estimert_dato": utrulling.isoformat(),
+            "estimert_tidligst": utrulling.isoformat(),
+            "estimert_senest": utrulling.isoformat(),
+            "korteste_tidligst": utrulling.isoformat(),
+            "korteste_senest": utrulling.isoformat(),
+            "masse_50": 1.0,
+            "utrulling_registrert": True,
+            "utrulling_dato": utrulling.isoformat(),
+            "fakta_nb": fakta_nb,
+            "fakta_en": fakta_en,
+            "begrunnelse_nb": fakta_nb,
+            "begrunnelse_en": fakta_en,
+        }
+
+    if done["svv_gront_lys"] is not None:
+        fakta_nb = (
+            "Statens vegvesen har gitt grønt lys for TAD i norske biler. "
+            "Tesla har ikke rullet ut oppdateringen til vanlige eiere ennå."
+        )
+        fakta_en = (
+            "Statens vegvesen has given the green light for TAD in Norwegian cars. "
+            "Tesla has not yet rolled out the update to ordinary owners."
+        )
+    elif done["rettslig_grunnlag"] is not None:
+        fakta_nb = (
+            "Norge har avklart at EU-godkjenningen gjelder, eller gitt et nasjonalt unntak. "
+            "Statens vegvesen har ikke gitt grønt lys for vanlige eiere ennå."
+        )
+        fakta_en = (
+            "Norway has confirmed that the EU approval applies, or has granted a national exemption. "
+            "Statens vegvesen has not yet given the green light for ordinary owners."
+        )
+    elif done["eu_publisert"] is not None:
+        fakta_nb = (
+            "EU-beslutningen er publisert. Statens vegvesen har ikke godkjent TAD for vanlige eiere. "
+            "Etaten vil avklare prosessen med Samferdselsdepartementet og Tesla."
+        )
+        fakta_en = (
+            "The EU decision has been published. Statens vegvesen has not approved TAD for ordinary owners. "
+            "The agency will clarify the process with the Ministry of Transport and Tesla."
+        )
+    else:
+        fakta_nb = (
+            "Statens vegvesen har ikke godkjent TAD for vanlige eiere. "
+            "Etaten venter på de endelige dokumentene fra EU og vil deretter avklare prosessen "
+            "med Samferdselsdepartementet og Tesla."
+        )
+        fakta_en = (
+            "Statens vegvesen, the Norwegian Public Roads Administration, has not approved TAD for ordinary owners. "
+            "The agency is awaiting the final EU documents and will then clarify the process "
+            "with the Ministry of Transport and Tesla."
+        )
+
     begr_nb = (
         f"{fakta_nb} "
-        f"Den daglige Norge-modellen (samme som på forsiden) gir et mediananslag på {nb_dato(med)} "
-        f"– halvparten av utfallene i modellen faller før denne datoen, og halvparten etter. "
-        f"Det korteste 50 %-intervallet er {nb_dato(tidl)} – {nb_dato(sen)}. "
-        "For Fords BlueCruise gikk det 470 dager fra Fords EU-kunngjøring 30. juli 2024 til norsk pressemelding "
-        "12. november 2025, men vi vet ikke hvor mye som skyldtes norsk saksbehandling og hvor mye som gjaldt "
-        "Fords egen utrulling; SVV og departementet konkluderte til slutt at EUs godkjenning gjaldt i Norge."
+        f"Halvparten av sjansen ligger før {nb_dato(med)}. "
+        f"Det er 50 % sjanse for at utrullingen skjer mellom {nb_dato(p25)} og {nb_dato(p75)}. "
+        "For Fords BlueCruise gikk det 469 dager fra Fords EU-kunngjøring 31. juli 2024 "
+        "til den norske pressemeldingen 12. november 2025. "
+        "Vi vet ikke hvor mye av tiden som gikk til norsk saksbehandling, og hvor mye som gjaldt Fords egen utrulling. "
+        "Statens vegvesen og departementet konkluderte til slutt med at EUs godkjenning gjaldt i Norge."
     )
     begr_en = (
         f"{fakta_en} "
-        f"The daily Norway model (the same model as on the front page) gives a median estimate of {en_dato(med)} "
-        f"– half of the modelled outcomes fall before this date, and half after. "
-        f"The shortest 50 per cent interval is {en_dato(tidl)} – {en_dato(sen)}. "
-        "For Ford’s BlueCruise, 470 days elapsed between Ford’s EU announcement on 30 July 2024 and its Norwegian "
-        "press release on 12 November 2025, but it is not publicly documented how much was Norwegian processing "
-        "versus Ford’s own rollout; Statens vegvesen and the ministry ultimately concluded that the EU approval applied in Norway."
+        f"Half the chance lies before {en_dato(med)}. "
+        f"There is a 50 per cent chance that the rollout happens between {en_dato(p25)} and {en_dato(p75)}. "
+        "For Ford’s BlueCruise, 469 days passed from Ford’s EU announcement on 31 July 2024 "
+        "to the Norwegian press release on 12 November 2025. "
+        "We do not know how much of that time was Norwegian processing, and how much was Ford’s own rollout. "
+        "Statens vegvesen and the ministry ultimately concluded that the EU approval applied in Norway."
     )
     return {
         "generert_dato": today.isoformat(),
         "estimert_dato": med.isoformat(),
-        "estimert_tidligst": tidl.isoformat(),
-        "estimert_senest": sen.isoformat(),
-        "masse_50": round(masse, 4),
+        "estimert_tidligst": p25.isoformat(),
+        "estimert_senest": p75.isoformat(),
+        "korteste_tidligst": kort_tidl.isoformat(),
+        "korteste_senest": kort_sen.isoformat(),
+        "masse_50": round(kort_masse, 4),
+        "utrulling_registrert": False,
+        "utrulling_dato": None,
         "fakta_nb": fakta_nb,
         "fakta_en": fakta_en,
         "begrunnelse_nb": begr_nb,
@@ -477,38 +543,44 @@ def beregn_dag(modell: dict, today: date) -> dict:
     days_en = "1 day remains" if dager_igjen == 1 else f"{dager_igjen} days remain"
 
     intro_nb = [
-        "Vår egen vurdering – ikke fra Statens vegvesen.",
+        "Vår egen vurdering, ikke fra Statens vegvesen.",
         f"Det er {dager_nb} igjen av {nb_mnd_aar(today)}.",
     ]
     intro_en = [
-        "Our own assessment – not from Statens vegvesen.",
+        "Our own assessment, not from Statens vegvesen.",
         f"{days_en} in {en_mnd_aar(today)}.",
     ]
 
-    if done["eu_publisert"] is None:
+    if done["tesla_utrulling"] is not None:
+        intro_nb.append("Tesla har rullet ut oppdateringen til norske biler.")
+        intro_en.append("Tesla has rolled out the update to Norwegian cars.")
+    elif done["svv_gront_lys"] is not None:
+        intro_nb.append("Statens vegvesen har gitt grønt lys. Nå gjenstår Teslas utrulling til norske biler.")
+        intro_en.append("Statens vegvesen has given the green light. Tesla’s rollout to Norwegian cars is what remains.")
+    elif done["rettslig_grunnlag"] is not None:
+        intro_nb.append("Norge har avklart det rettslige grunnlaget. Statens vegvesen har ikke gitt grønt lys ennå.")
+        intro_en.append("Norway has settled the legal basis. Statens vegvesen has not given the green light yet.")
+    elif done["eu_publisert"] is not None:
+        intro_nb.append("EU-beslutningen er publisert. Statens vegvesen vil avklare prosessen med Samferdselsdepartementet og Tesla.")
+        intro_en.append("The EU decision has been published. Statens vegvesen will clarify the process with the Ministry of Transport and Tesla.")
+    else:
         if today <= date(2027, 1, 15):
-            intro_nb.append("EU-dokumentene ventes i midten av januar 2027, og Statens vegvesen vil først deretter avklare prosessen med Samferdselsdepartementet og Tesla.")
-            intro_en.append("The EU documents are expected in mid-January 2027, and Statens vegvesen will only then clarify the process with the Ministry of Transport and Tesla.")
+            intro_nb.append("EU-dokumentene ventes i midten av januar 2027. Statens vegvesen vil deretter avklare prosessen med Samferdselsdepartementet og Tesla.")
+            intro_en.append("The EU documents are expected in mid-January 2027. Statens vegvesen will then clarify the process with the Ministry of Transport and Tesla.")
         else:
-            intro_nb.append("EU-beslutningen er ennå ikke publisert, og Statens vegvesen vil først etter publisering avklare prosessen med Samferdselsdepartementet og Tesla.")
-            intro_en.append("The EU decision has not yet been published, and Statens vegvesen will clarify the process with the Ministry of Transport and Tesla once it is published.")
-    if done["rettslig_grunnlag"] is None and done["eu_publisert"] is None:
-        intro_nb.append("Samtidig kan Norge i prinsippet godta Nederlands foreløpige godkjenning før EU-publisering, slik Sverige gjorde 28. desember 2026.")
-        intro_en.append("At the same time, Norway could in principle accept the Netherlands’ provisional approval ahead of EU publication, as Sweden did on 28 December 2026.")
-    if done["svv_gront_lys"] is None:
-        intro_nb.append("Stegene kan overlappe eller skje i ulik rekkefølge, så sjansen for hvert steg kan ikke ganges rett sammen.")
-        intro_en.append("The steps can overlap or happen in a different order, so the individual step chances cannot simply be multiplied together.")
+            intro_nb.append("EU-beslutningen er ikke publisert ennå. Statens vegvesen vil avklare prosessen med Samferdselsdepartementet og Tesla når den er publisert.")
+            intro_en.append("The EU decision has not been published yet. Statens vegvesen will clarify the process with the Ministry of Transport and Tesla once it is published.")
 
     gjenstaar = sum(1 for sid in STEG_IDS if done[sid] is None)
     overskrift_nb = (
         "Alle fire steg er fullført:"
         if gjenstaar == 0
-        else f"Sjanse innen {nb_dato(eom)} per steg:"
+        else f"Hvert tall er sjansen for at det steget er nådd innen {nb_dato(eom)}:"
     )
     overskrift_en = (
         "All four steps are completed:"
         if gjenstaar == 0
-        else f"Chance by {en_dato(eom)} per step:"
+        else f"Each figure is the chance that that step is reached by {en_dato(eom)}:"
     )
 
     linjer_nb = [" ".join(intro_nb), overskrift_nb]
@@ -521,10 +593,8 @@ def beregn_dag(modell: dict, today: date) -> dict:
         else:
             pct = steg_pct[sid]
             assert pct is not None
-            suffix_nb = " (samlet)" if sid == "tesla_utrulling" else ""
-            suffix_en = " (overall)" if sid == "tesla_utrulling" else ""
-            linjer_nb.append(f"– {s['navn_nb']}{suffix_nb}: {pct} %")
-            linjer_en.append(f"– {s['navn_en']}{suffix_en}: {pct} per cent")
+            linjer_nb.append(f"– {s['navn_nb']}: {pct} %")
+            linjer_en.append(f"– {s['navn_en']}: {pct} per cent")
 
     return {
         "dato": today.isoformat(),
@@ -656,11 +726,18 @@ def main() -> int:
         else:
             nt_gen = date.fromisoformat(no_rad.get("modell_generert_dato") or gen_dato.isoformat())
             forv_nt = beregn_nedtelling_no(modell, nt_gen)
-            if no_rad.get("modell_type") != "norge_modell":
-                avvik.append("data/nedtelling.json NO har ikke modell_type=norge_modell")
-            for k in ("estimert_dato", "estimert_tidligst", "estimert_senest"):
-                if no_rad.get(k) != forv_nt[k]:
-                    avvik.append(f"data/nedtelling.json NO.{k} avviker ({no_rad.get(k)} != {forv_nt[k]})")
+            lansert_ok = (
+                forv_nt["utrulling_registrert"]
+                and _norge_kundegodkjent()
+                and no_rad.get("status") == "lansert"
+                and no_rad.get("lansert_dato") == forv_nt["utrulling_dato"]
+            )
+            if not lansert_ok:
+                if no_rad.get("modell_type") != "norge_modell":
+                    avvik.append("data/nedtelling.json NO har ikke modell_type=norge_modell")
+                for k in ("estimert_dato", "estimert_tidligst", "estimert_senest"):
+                    if no_rad.get(k) != forv_nt[k]:
+                        avvik.append(f"data/nedtelling.json NO.{k} avviker ({no_rad.get(k)} != {forv_nt[k]})")
             if no_rad.get("begrunnelse") != forv_nt["begrunnelse_nb"]:
                 avvik.append("data/nedtelling.json NO.begrunnelse avviker fra modellen")
             en_no = (en_nedt.get("land") or {}).get("NO") or {}
@@ -706,21 +783,36 @@ def main() -> int:
     nt_no = beregn_nedtelling_no(modell, today)
     for c in nedt.get("land") or []:
         if c.get("iso") == "NO":
-            c["modell_type"] = "norge_modell"
-            c["modell_steg"] = "Norge-modell"
             c["modell_generert_dato"] = nt_no["generert_dato"]
-            c["estimert_dato"] = nt_no["estimert_dato"]
-            c["estimert_tidligst"] = nt_no["estimert_tidligst"]
-            c["estimert_senest"] = nt_no["estimert_senest"]
             c["fakta"] = nt_no["fakta_nb"]
             c["begrunnelse"] = nt_no["begrunnelse_nb"]
             c["sist_oppdatert"] = today.isoformat()
             c["kilder"] = [
                 "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/",
-                "https://lovdata.no/LTI/forskrift/2022-06-28-1233",
+                "https://lovdata.no/dokument/SF/forskrift/2022-06-28-1233",
                 "https://ford-no.mynewsdesk.com/pressreleases/ford-bluecruise-godkjent-for-bruk-paa-norske-motorveier-3415374",
-                "https://www.vg.no/nyheter/i/GPQxjV/tesla-kan-faa-groent-lys-i-norge-bekymret",
+                "https://media.ford.com/content/fordmedia/feu/en/news/2024/07/31/ford-bluecruise-hands-free-driving-technology-approved-for-custo.html",
             ]
+            if nt_no["utrulling_registrert"] and _norge_kundegodkjent():
+                c["status"] = "lansert"
+                c["metode"] = "observert"
+                c["lansert_dato"] = nt_no["utrulling_dato"]
+                c["estimert_dato"] = None
+                c.pop("estimert_tidligst", None)
+                c.pop("estimert_senest", None)
+                c.pop("modell_type", None)
+                c.pop("modell_steg", None)
+                c["utrulling_registrert"] = True
+            else:
+                c["modell_type"] = "norge_modell"
+                c["modell_steg"] = "Norge-modell"
+                c["status"] = c.get("status") if c.get("status") not in ("lansert",) else "venter på EU-vedtak"
+                if c.get("metode") != "modell":
+                    c["metode"] = "modell"
+                c["estimert_dato"] = nt_no["estimert_dato"]
+                c["estimert_tidligst"] = nt_no["estimert_tidligst"]
+                c["estimert_senest"] = nt_no["estimert_senest"]
+                c["utrulling_registrert"] = bool(nt_no["utrulling_registrert"])
             en_nedt.setdefault("land", {})["NO"] = {
                 "norsk_sha": ve.sha(ve.kilde_land(c)),
                 "fakta": nt_no["fakta_en"],

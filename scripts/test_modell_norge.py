@@ -18,6 +18,10 @@ import modell_nedtelling as mnt
 class TestModellNorge(unittest.TestCase):
     def setUp(self) -> None:
         self.modell = json.loads((ROOT / "data" / "norge-modell.json").read_text(encoding="utf-8"))
+        # Enhetstestene skal gjelde selv om redaksjonen har registrert fullførte steg i datafilen.
+        for s in self.modell["steg"]:
+            s["fullfort_dato"] = None
+            s["fullfort_kilde"] = None
 
     def test_valid_config(self) -> None:
         self.assertEqual(mn.valider_modell(self.modell), [])
@@ -141,8 +145,8 @@ class TestModellNorge(unittest.TestCase):
     def test_no_fake_multiplication_and_overall_matches_last_step(self) -> None:
         r = mn.beregn_dag(self.modell, date(2027, 1, 1))
         self.assertNotIn("×", r["kommentar_nb"])
-        self.assertIn(f"(samlet): {r['prosent']} %", r["kommentar_nb"])
-        self.assertIn(f"(overall): {r['prosent']} per cent", r["kommentar_en"])
+        self.assertIn(f"til norske biler: {r['prosent']} %", r["kommentar_nb"])
+        self.assertIn(f"to Norwegian cars: {r['prosent']} per cent", r["kommentar_en"])
 
     def test_nedtelling_median_and_interval_and_modell_nedtelling_leaves_no(self) -> None:
         nt = mn.beregn_nedtelling_no(self.modell, date(2026, 12, 30))
@@ -161,6 +165,49 @@ class TestModellNorge(unittest.TestCase):
             mn.beregn_serie(self.modell, date(2026, 12, 30), 60),
             mn.beregn_serie(self.modell, date(2026, 12, 30), 60),
         )
+
+
+    def test_language_and_completed_steps_follow(self) -> None:
+        r = mn.beregn_dag(self.modell, date(2026, 12, 30))
+        for bad in ("Norge-modellen", "mediananslag", "utfallene i modellen", "SVV", ";", "før EU-publisering", "per steg", "(samlet)", "i prinsippet"):
+            self.assertNotIn(bad, r["kommentar_nb"])
+        self.assertIn("Hvert tall er sjansen for at det steget er nådd innen", r["kommentar_nb"])
+        nt = mn.beregn_nedtelling_no(self.modell, date(2026, 12, 30))
+        for bad in ("Norge-modellen (samme som på forsiden)", "mediananslag", "utfallene i modellen", "SVV", ";", "korteste"):
+            self.assertNotIn(bad, nt["begrunnelse_nb"])
+        self.assertIn("Halvparten av sjansen ligger før", nt["begrunnelse_nb"])
+        self.assertIn("Det er 50 % sjanse for at utrullingen skjer mellom", nt["begrunnelse_nb"])
+
+        m = copy.deepcopy(self.modell)
+        m["steg"][0]["fullfort_dato"] = "2027-01-16"
+        m["steg"][0]["fullfort_kilde"] = "https://eur-lex.europa.eu/example"
+        eu = mn.beregn_dag(m, date(2027, 1, 16))
+        self.assertIn("EU-beslutningen er publisert", eu["kommentar_nb"])
+        self.assertIn("fullført 16. januar 2027", eu["kommentar_nb"])
+        self.assertNotIn("ventes i midten av januar", eu["kommentar_nb"])
+
+        m["steg"][1]["fullfort_dato"] = "2027-01-20"
+        m["steg"][1]["fullfort_kilde"] = "https://www.vegvesen.no/example"
+        rett = mn.beregn_dag(m, date(2027, 1, 20))
+        self.assertIn("Norge har avklart det rettslige grunnlaget", rett["kommentar_nb"])
+
+        m["steg"][2]["fullfort_dato"] = "2027-01-22"
+        m["steg"][2]["fullfort_kilde"] = "https://www.vegvesen.no/example"
+        svv = mn.beregn_dag(m, date(2027, 1, 22))
+        self.assertIn("Statens vegvesen har gitt grønt lys", svv["kommentar_nb"])
+        nt2 = mn.beregn_nedtelling_no(m, date(2027, 1, 22))
+        self.assertIn("Statens vegvesen har gitt grønt lys", nt2["begrunnelse_nb"])
+
+        m["steg"][3]["fullfort_dato"] = "2027-01-24"
+        m["steg"][3]["fullfort_kilde"] = "https://x.com/teslaeurope/status/1"
+        done = mn.beregn_dag(m, date(2027, 1, 24))
+        self.assertEqual(done["prosent"], 100)
+        self.assertIn("Tesla har rullet ut oppdateringen til norske biler", done["kommentar_nb"])
+        nt3 = mn.beregn_nedtelling_no(m, date(2027, 1, 24))
+        self.assertTrue(nt3["utrulling_registrert"])
+        self.assertEqual(nt3["estimert_dato"], "2027-01-24")
+        self.assertIn("rullet ut", nt3["begrunnelse_nb"])
+
 
 
 if __name__ == "__main__":

@@ -367,11 +367,11 @@
     if (d == null) return "";
     if (d < 0) return L.passertKort;
     var enhet = d === 1 ? L.dag : L.dager;
-    if (med) return d + " " + enhet + (EN ? " to median estimate" : " til mediananslag");
+    if (med) return d + " " + enhet + (EN ? " to the date half the chance lies before" : " til datoen der halvparten av sjansen ligger før");
     return (spenn ? L.fra : "") + d + " " + enhet + L.tilUtrulling;
   }
   function daysPillHtml(c, isNorge) {
-    if (c.status === "lansert") return '<div class="nt-days is-done">' + esc(L.utrullet) + "</div>";
+    if (c.status === "lansert" || c.utrulling_registrert) return '<div class="nt-days is-done">' + esc(L.utrullet) + "</div>";
     var isNoMod = c.modell_type === "norge_modell";
     var spenn = !isNoMod && !!(c.estimert_tidligst && c.estimert_senest);
     var dato = spenn ? c.estimert_tidligst : c.estimert_dato;
@@ -400,11 +400,12 @@
     var st = STATUS[c.status] || STATUS.ukjent;
     var h = '<div class="nt-head"><span class="nt-iso">' + esc(c.iso) + "</span>" +
       '<span class="nt-land">' + esc(c.land) + "</span>" +
-      '<span class="badge ' + st.cls + '"><i></i> ' + esc(st.label) + "</span></div>";
+      '<span class="badge ' + (c.utrulling_registrert ? "s-lansert" : st.cls) + '"><i></i> ' + esc(c.utrulling_registrert ? L.utrullet : st.label) + "</span></div>";
     h += daysPillHtml(c, isNorge);
 
-    if (c.status === "lansert") {
-      if (c.lansert_dato) {
+    if (c.status === "lansert" || c.utrulling_registrert) {
+      if (c.lansert_dato || c.estimert_dato) {
+        c = Object.assign({}, c, { lansert_dato: c.lansert_dato || c.estimert_dato });
         h += '<div class="nt-big">' + L.lansert + " " + esc(fmtDate(c.lansert_dato)) + "</div>";
         if (c.godkjent_dato) h += '<div class="nt-when">' + L.godkjent + " " + esc(fmtDate(c.godkjent_dato)) + "</div>";
       } else {
@@ -421,14 +422,14 @@
       var spenn = !!(c.estimert_tidligst && c.estimert_senest);
       if (isNoMod && spenn) {
         h += '<div class="nt-big nt-spenn">' + esc(cap(fmtMonth(c.estimert_tidligst))) + " – " + esc(fmtMonth(c.estimert_senest)) + "</div>" +
-          '<div class="nt-when">' + tag + (EN ? "50% interval: " : "50 %-intervall: ") + esc(fmtDate(c.estimert_tidligst)) + " – " + esc(fmtDate(c.estimert_senest)) + (EN ? " · median " : " · median ") + esc(fmtDate(c.estimert_dato)) + " " + steg + "</div>";
+          '<div class="nt-when">' + tag + (EN ? "50% chance: " : "50 % sjanse: ") + esc(fmtDate(c.estimert_tidligst)) + " – " + esc(fmtDate(c.estimert_senest)) + (EN ? " · half the chance lies before " : " · halvparten av sjansen ligger før ") + esc(fmtDate(c.estimert_dato)) + " " + steg + "</div>";
       } else if (spenn) {
         h += '<div class="nt-big nt-spenn">' + esc(cap(fmtMonth(c.estimert_tidligst))) + " – " + esc(fmtMonth(c.estimert_senest)) + "</div>" +
           '<div class="nt-when">' + tag + L.tidligst + esc(fmtDate(c.estimert_tidligst)) + L.senest + esc(fmtDate(c.estimert_senest)) + steg + "</div>";
       } else {
         h += '<div class="nt-when">' + tag + esc(fmtDate(c.estimert_dato)) + steg + "</div>";
       }
-      h += (isNoMod ? '<div class="nt-when nt-cd-lbl">' + (EN ? "Countdown to median estimate" : "Nedtelling til mediananslag") + "</div>" : (spenn ? '<div class="nt-when nt-cd-lbl">' + L.tilTidligste + "</div>" : "")) +
+      h += (isNoMod ? '<div class="nt-when nt-cd-lbl">' + (EN ? "Countdown to the date half the chance lies before" : "Nedtelling til datoen der halvparten av sjansen ligger før") + "</div>" : (spenn ? '<div class="nt-when nt-cd-lbl">' + L.tilTidligste + "</div>" : "")) +
         '<div class="units" data-target="' + esc(c.estimert_dato) + '" aria-live="polite">' +
         '<div class="unit"><span class="n" data-part="days">––</span><span class="u">' + L.dager + '</span></div>' +
         '<div class="unit"><span class="n" data-part="hours">––</span><span class="u">' + L.timer + '</span></div>' +
@@ -445,11 +446,7 @@
 
     if (isNorge) {
       h += '<p class="nt-norge-lede">' + L.lede +
-        (c.modell_type === "norge_modell" && c.estimert_tidligst && c.estimert_senest
-          ? (EN
-              ? "The daily Norway model gives a median estimate of " + esc(fmtDate(c.estimert_dato)) + " and a shortest 50 per cent interval of " + esc(fmtDate(c.estimert_tidligst)) + " – " + esc(fmtDate(c.estimert_senest)) + "."
-              : "Den daglige Norge-modellen gir mediananslag " + esc(fmtDate(c.estimert_dato)) + " og korteste 50 %-intervall " + esc(fmtDate(c.estimert_tidligst)) + " – " + esc(fmtDate(c.estimert_senest)) + ".")
-          : L.ledeEn(esc(EOS))) + "</p>";
+        (c.begrunnelse ? esc(c.begrunnelse) : "") + "</p>";
     }
     if (!isNorge) h += '<p class="nt-why">' + esc(c.begrunnelse) + "</p>";
     h += '<div class="nt-foot"><span>' + L.sikkerhetLbl + esc(L.sikkerhet[c.sikkerhet] || c.sikkerhet) + "</span><span>" + L.sjekket + esc(fmtDate(c.sist_oppdatert)) + "</span></div>";
