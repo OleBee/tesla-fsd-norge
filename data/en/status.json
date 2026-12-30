@@ -285,7 +285,7 @@
   "sist_oppdatert_iso": "2026-12-29T11:49:00+01:00",
   "norge_fra_januar": {
     "etikett": "Chance that you as a Tesla owner in Norway can use TAD before the end of {month_year}",
-    "kommentar": "Our own assessment – not from Statens vegvesen. Statens vegvesen is waiting for the final documents from the EU, which are expected in mid-January 2027. The agency will then clarify the next steps with the Ministry of Transport and Tesla.\nThree things must happen by 31 January 2027:\n– The EU decision is formally adopted and published in the Official Journal of the European Union: 80 per cent\n– Norway establishes a legal basis, through the EEA Agreement or a national exemption: 25 per cent\n– Statens vegvesen gives the green light, and Tesla rolls out to Norwegian cars: 50 per cent\nCombined: 0.80 times 0.25 times 0.50 = 10 per cent.",
-    "norsk_sha": "fe8f43858219"
+    "kommentar": "Our own assessment – not from Statens vegvesen. The EU documents are expected in mid-January 2027, leaving only about two weeks of the month. Statens vegvesen must first clarify the process with the Ministry of Transport and Tesla. The agency still wants drivers to keep their hands on the wheel in built-up areas and opposes allowing the system to exceed the speed limit. For Ford’s BlueCruise, the Norwegian decision took 470 days. Pushing the odds up are increased pressure following Sweden’s approval on 28 December and Statens vegvesen’s statement that it could grant collective approval for around 80,000 cars.\nThree things must happen by 31 January 2027:\n– The EU decision is formally adopted and published in the Official Journal of the European Union: 80 per cent\n– Norway establishes a legal basis, through the EEA Agreement or a national exemption: 25 per cent\n– Statens vegvesen gives the green light, and Tesla rolls out to Norwegian cars: 50 per cent\nCombined: 0.80 times 0.25 times 0.50 = 10 per cent.",
+    "norsk_sha": "3efa5f4eb9ad"
   }
 }
