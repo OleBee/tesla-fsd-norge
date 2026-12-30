@@ -50,7 +50,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          FILES="data/status.json data/en/status.json index.html en/index.html test/index.html feed.xml en/feed.xml sitemap.xml"
+          FILES="data/status.json data/en/status.json data/nedtelling.json data/en/nedtelling.json index.html en/index.html test/index.html feed.xml en/feed.xml sitemap.xml"
           if git diff --quiet -- $FILES; then
             echo "Ingen endring."
             exit 0

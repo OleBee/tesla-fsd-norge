@@ -157,9 +157,9 @@
       "begrunnelse": "The Slovak transport ministry recognised the Dutch approval on 16 October. The website startstop.sk reported on 20 October that the update had been sent over the air to Slovak owners, with a subscription costing €99 a month. The same day pravda.sk showed video of an owner driving with the system. The exact rollout date is not known, so we use the article date."
     },
     "NO": {
-      "norsk_sha": "e3218160d52b",
-      "fakta": "Statens vegvesen, the Norwegian Public Roads Administration, has not approved FSD Supervised for ordinary owners. The agency will follow up under the EEA Agreement once the EU has decided.",
-      "begrunnelse": "Statens vegvesen, the Norwegian Public Roads Administration, has not approved FSD Supervised for ordinary owners. The agency will follow up under the EEA Agreement once the EU has decided. Model step 3 gives a range: 19 January 2027 to 1 May 2028. The earliest date applies if Norway follows the EU shortly after the decision. No source says how soon, so we add two days to the EU scenario (17 January 2027). That is the median wait until rollout. The latest date applies if it goes as slowly as with Ford’s BlueCruise, when Norwegian clearance took 470 days."
+      "norsk_sha": "69f794768760",
+      "fakta": "Statens vegvesen, the Norwegian Public Roads Administration, has not approved TAD for ordinary owners. The agency is awaiting the final EU documents and will then clarify the process with the Ministry of Transport and Tesla.",
+      "begrunnelse": "Statens vegvesen, the Norwegian Public Roads Administration, has not approved TAD for ordinary owners. The agency is awaiting the final EU documents and will then clarify the process with the Ministry of Transport and Tesla. The daily Norway model (the same model as on the front page) gives a median estimate of 3 April 2027 – half of the modelled outcomes fall before this date, and half after. The shortest 50 per cent interval is 25 January 2027 – 9 April 2027. For Ford’s BlueCruise, 470 days elapsed between Ford’s EU announcement on 30 July 2024 and its Norwegian press release on 12 November 2025, but it is not publicly documented how much was Norwegian processing versus Ford’s own rollout; Statens vegvesen and the ministry ultimately concluded that the EU approval applied in Norway."
     },
     "IS": {
       "norsk_sha": "71a788d20fd7",
