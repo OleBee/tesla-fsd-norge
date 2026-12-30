@@ -369,11 +369,42 @@
     return tekst.split("{maaned_aar}").join(v).split("{month_year}").join(v);
   }
 
+
+  /* Planlagt Norge-kort (Ole 30.12.2026): fra norge_fra_januar.gjelder_fra
+     (2027-01-01T00:00:00+01:00) vises januarverdiene. Sammenligningen er på
+     tidspunkt, så den er uavhengig av nettleserens tidssone. Når
+     scripts/build_seo.py har flyttet verdiene inn i norge_denne_maneden og
+     fjernet blokken, brukes hovedfeltene som før. */
+  function norgeKort(data) {
+    var nm = (data && data.norge_denne_maneden) || {};
+    var p = data && data.norge_fra_januar;
+    if (p && p.gjelder_fra) {
+      var fra = Date.parse(p.gjelder_fra);
+      if (isFinite(fra) && Date.now() >= fra) {
+        var ut = {};
+        Object.keys(nm).forEach(function (k) { ut[k] = nm[k]; });
+        ["prosent", "etikett", "kommentar"].forEach(function (k) {
+          if (p[k] !== undefined && p[k] !== null) ut[k] = p[k];
+        });
+        return ut;
+      }
+    }
+    return nm;
+  }
+  function planleggNorgeBytte(data, igjen) {
+    var p = data && data.norge_fra_januar;
+    if (!p || !p.gjelder_fra) return;
+    var fra = Date.parse(p.gjelder_fra);
+    var vent = fra - Date.now();
+    if (!isFinite(fra) || vent <= 0 || vent > 2147483647) return;
+    setTimeout(igjen, vent + 500);
+  }
+
   /* —— Status cards —— */
   function applyStatus(data) {
     if (!data) return;
 
-    var nm = data.norge_denne_maneden || {};
+    var nm = norgeKort(data);
     if (Object.prototype.hasOwnProperty.call(nm, "prosent")) {
       setChance("kort-norge", "norge-tall", "norge-fyll", nm.prosent);
     }
@@ -463,6 +494,7 @@
   }
   Promise.all([hent("status.json"), hent("europa-feed.json"), hent("svv-siste.json"), hent("nedtelling.json")]).then(function (triple) {
     applyStatus(triple[0]);
+    planleggNorgeBytte(triple[0], function () { applyStatus(triple[0]); });
     if (triple[1]) renderFeed(triple[1]);
     else {
       document.getElementById("feed-empty").hidden = false;

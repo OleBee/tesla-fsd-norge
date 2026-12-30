@@ -819,5 +819,11 @@
       "fase": "langsiktig",
       "etikett": "Series 02"
     }
-  ]
+  ],
+  "norge_fra_januar": {
+    "gjelder_fra": "2027-01-01T00:00:00+01:00",
+    "prosent": 10,
+    "etikett": "Sjanse for at du som eier Tesla i Norge kan bruke TAD før utgangen av {maaned_aar}",
+    "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. Statens vegvesen venter på de endelige dokumentene fra EU, som ventes i midten av januar 2027. Deretter skal etaten avklare videre prosess med Samferdselsdepartementet og Tesla.\nTre ting må skje innen 31. januar 2027:\n– EU-beslutningen er formelt vedtatt og publisert i EUs tidende: 80 %\n– Norge får på plass rettslig grunnlag, via EØS-avtalen eller et nasjonalt unntak: 25 %\n– Statens vegvesen gir grønt lys, og Tesla ruller ut til norske biler: 50 %\nSamlet: 0,80 ganger 0,25 ganger 0,50 = 10 %."
+  }
 }

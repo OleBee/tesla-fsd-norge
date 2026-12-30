@@ -16,6 +16,7 @@
     norge_status: null,
     tcmv: ["siste_utfall", "neste_sikkerhet", "etikett", "sannsynlig_utfall", "kommentar", "neste_dato_nb", "anslag_begrunnelse"],
     norge_denne_maneden: ["etikett", "kommentar"],
+    norge_fra_januar: ["etikett", "kommentar"],
     series_02: ["merknad", "dato_nb"]
   };
   var TL_FELT = ["tekst", "etikett", "dato_visning"];
