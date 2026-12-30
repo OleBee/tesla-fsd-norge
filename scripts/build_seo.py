@@ -352,8 +352,71 @@ def build_sitemap(feed: dict, status: dict, nedt: dict) -> str:
     return "\n".join(lines)
 
 
+
+def frem_norgekort(naa: datetime | None = None) -> bool:
+    """Flytter planlagt Norge-kort (norge_fra_januar) inn i hovedfeltene
+    når gjelder_fra er passert i Europe/Oslo. Fjerner den planlagte blokken
+    på begge språk og stempler engelsk. Kalles bare når filer skrives,
+    ikke ved --check, slik at datoen alene ikke gjør --check rød.
+    Returnerer True hvis noe ble flyttet.
+    """
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import validate_engelsk as ve
+
+    sp = ROOT / "data" / "status.json"
+    ep = ROOT / "data" / "en" / "status.json"
+    status = json.loads(sp.read_text(encoding="utf-8"))
+    plan = status.get("norge_fra_januar")
+    if not isinstance(plan, dict) or not plan.get("gjelder_fra"):
+        return False
+    fra = datetime.fromisoformat(plan["gjelder_fra"])
+    naa = naa or datetime.now(timezone.utc)
+    if naa.astimezone(OSLO) < fra.astimezone(OSLO):
+        return False
+
+    hoved = dict(status.get("norge_denne_maneden") or {})
+    for k in ("prosent", "etikett", "kommentar"):
+        if k in plan:
+            hoved[k] = plan[k]
+    status["norge_denne_maneden"] = hoved
+    status.pop("norge_fra_januar", None)
+    sp.write_text(json.dumps(status, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    en = json.loads(ep.read_text(encoding="utf-8"))
+    eplan = en.get("norge_fra_januar") or {}
+    eh = dict(en.get("norge_denne_maneden") or {})
+    for k in ("etikett", "kommentar"):
+        if eplan.get(k):
+            eh[k] = eplan[k]
+    en["norge_denne_maneden"] = eh
+    en.pop("norge_fra_januar", None)
+    en.setdefault("norsk_sha", {})["norge_denne_maneden"] = ve.sha(ve.kilde_status(status, "norge_denne_maneden"))
+    ep.write_text(json.dumps(en, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    def sett_kort(path: Path, prosent, kommentar: str) -> None:
+        if not path.exists():
+            return
+        text = path.read_text(encoding="utf-8")
+        text = re.sub(r'(<div class="stat-card" id="kort-norge" data-prosent=")[^"]*(")',
+                      lambda m: m.group(1) + str(prosent) + m.group(2), text, count=1)
+        text = re.sub(r'(<span id="norge-tall">)[^<]*(</span>)',
+                      lambda m: m.group(1) + str(prosent) + m.group(2), text, count=1)
+        text = re.sub(r'(<p class="cd-note" id="norge-note">).*?(</p>)',
+                      lambda m: m.group(1) + html.escape(kommentar, quote=False) + m.group(2),
+                      text, count=1, flags=re.S)
+        path.write_text(text, encoding="utf-8")
+
+    sett_kort(ROOT / "index.html", hoved.get("prosent"), hoved.get("kommentar") or "")
+    sett_kort(ROOT / "test" / "index.html", hoved.get("prosent"), hoved.get("kommentar") or "")
+    sett_kort(ROOT / "en" / "index.html", hoved.get("prosent"), eh.get("kommentar") or "")
+    print("Norge-kortet er flyttet fra norge_fra_januar til norge_denne_maneden.")
+    return True
+
+
 def main() -> int:
     check = "--check" in sys.argv
+    if not check:
+        frem_norgekort()
     feed, status, nedt = load("europa-feed.json"), load("status.json"), load("nedtelling.json")
     sys.path.insert(0, str(ROOT / "scripts"))
     import validate_engelsk as ve
