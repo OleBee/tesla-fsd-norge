@@ -1,6 +1,6 @@
 {
-  "_om": "Daglig, deterministisk modell (v2) for Norge-kortet på tadnorge.no og Norges rad i data/nedtelling.json. Redaksjonen oppdaterer fullfort_dato/fullfort_kilde på steg og aktiv/dato/kilde på signaler, og kjører deretter python3 scripts/modell_norge.py && python3 scripts/build_seo.py. Se docs/norge-modell.md.",
-  "versjon": 2,
+  "_om": "Daglig, deterministisk modell (v3) for Norge-kortet på tadnorge.no og Norges rad i data/nedtelling.json. Redaksjonen oppdaterer fullfort_dato/fullfort_kilde på steg og aktiv/dato/kilde på signaler, og kjører deretter python3 scripts/modell_norge.py && python3 scripts/build_seo.py. Se docs/norge-modell.md.",
+  "versjon": 3,
   "horisont_dager": 60,
   "etikett_nb": "Sjanse for at du som eier Tesla i Norge kan bruke TAD før utgangen av {maaned_aar}",
   "etikett_en": "Chance that you as a Tesla owner in Norway can use TAD before the end of {month_year}",
@@ -9,8 +9,8 @@
     "rask_avklaring_basis_andel": 0.58,
     "skjonn_merknad": "Andelene for nasjonalt spor før EU-publisering (basis 8 %) og rask norsk avklaring etter EU-publisering via bilforskriften § 3-1 uten egen EØS-komitébehandling (basis 58 %) er redaksjonelt skjønn, justert av dokumenterte signaler.",
     "kilder": [
-      "https://lovdata.no/LTI/forskrift/2022-06-28-1233",
-      "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02018R0858-20240701",
+      "https://lovdata.no/dokument/SF/forskrift/2022-06-28-1233",
+      "https://www.efta.int/eea-lex/32018r0858",
       "https://ford-no.mynewsdesk.com/pressreleases/ford-bluecruise-godkjent-for-bruk-paa-norske-motorveier-3415374",
       "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/"
     ]
@@ -58,12 +58,13 @@
         "sigma": 0.85,
         "min_dager": 20
       },
-      "forutsetning_nb": "Forordning (EU) 2018/858 gjelder allerede som norsk forskrift via bilforskriften § 3-1. For Ford BlueCruise konkluderte SVV og Samferdselsdepartementet (pressemelding 12.11.2025) med at EUs godkjenning også gjaldt i Norge; vi har ikke funnet noe eget EØS-komitévedtak. Avstanden fra Fords EU-kunngjøring (30.07.2024) til norsk pressemelding (12.11.2025) var 470 dager, men primærkildene opplyser ikke hvor mye som skyldtes norsk saksbehandling kontra Fords egen utrulling. Steget kan også skje før EU-publisering hvis Norge aksepterer Nederlands foreløpige godkjenning slik Sverige gjorde 28.12.2026. Varighetene (median 24 dager raskt spor, 165 dager tregt spor, 22 dager nasjonalt spor) er skjønn.",
+      "forutsetning_nb": "Gjeldende bilforskrift § 1-4 og § 3-1 sier at forordning (EU) 2018/858 gjelder som norsk rett og som norsk forskrift. § 1-3 handler om tidligere forskrifter. Verken bilforskriften, EØS-komiteens beslutning nr. 49/2022 eller EØS-notatet avgjør om en gjennomføringsbeslutning etter artikkel 39 nr. 3 må innlemmes særskilt i EØS-avtalen. For Ford BlueCruise skrev Ford Motor Norge 12. november 2025 at Statens vegvesen og Samferdselsdepartementet hadde konkludert med at EUs godkjenning også gjaldt i Norge. Vi har ikke funnet noe eget EØS-komitévedtak for den beslutningen. Fra Fords europeiske kunngjøring 31. juli 2024 til pressemeldingen 12. november 2025 gikk det 469 dager. Kildene sier ikke hvor mye som var norsk saksbehandling. Statens vegvesen opplyste til Finansavisen 18. desember 2026, gjengitt av NTB, at etaten gjør EØS-rettslige vurderinger av TAD. Det er ikke funnet en norsk eller EØS-rettslig kilde som sier at Norge kan godta Nederlands foreløpige godkjenning slik Sverige gjorde. Varighetene er skjønn.",
       "kilder": [
-        "https://lovdata.no/LTI/forskrift/2022-06-28-1233",
-        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02018R0858-20240701",
+        "https://lovdata.no/dokument/SF/forskrift/2022-06-28-1233",
+        "https://www.efta.int/eea-lex/32018r0858",
         "https://ford-no.mynewsdesk.com/pressreleases/ford-bluecruise-godkjent-for-bruk-paa-norske-motorveier-3415374",
-        "https://www.transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/forskning-och-innovation/automatiserade-vagtransporter/teslas-forarassistanssystem-tad/"
+        "https://media.ford.com/content/fordmedia/feu/en/news/2024/07/31/ford-bluecruise-hands-free-driving-technology-approved-for-custo.html",
+        "https://idag.no/nyhetsstudio/vis/krf-politiker-ber-norge-folge-eu-og-godkjenne-teslas-selvkjoring/3f.3847"
       ]
     },
     {
@@ -81,7 +82,7 @@
       "forutsetning_nb": "SVV har sagt at etaten vil i dialog med departementet og deretter Tesla når EU-dokumentene foreligger, og at etaten kan gi samlet godkjenning for rundt 80 000 eksisterende biler. Kan skje samme dag som rettslig avklaring (min_dager = 0). Basismedian 14 dager er skjønn.",
       "kilder": [
         "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/",
-        "https://www.vg.no/nyheter/i/GPQxjV/tesla-kan-faa-groent-lys-i-norge-bekymret",
+        "https://itavisen.no/2026/12/16/tesla-tad-norge-godkjenning/",
         "https://elbil.no/tesla-fsd-godkjent-i-eu-hva-med-norge/"
       ]
     },
@@ -127,8 +128,8 @@
       "gruppe": null,
       "erstattes_av_steg": "svv_gront_lys",
       "aktiv": true,
-      "dato": "2026-12-21",
-      "kilde": "https://www.vg.no/nyheter/i/GPQxjV/tesla-kan-faa-groent-lys-i-norge-bekymret",
+      "dato": "2026-12-16",
+      "kilde": "https://itavisen.no/2026/12/16/tesla-tad-norge-godkjenning/",
       "effekt": {
         "svv_median_faktor": 0.85
       }
@@ -141,8 +142,8 @@
       "gruppe": null,
       "erstattes_av_steg": "svv_gront_lys",
       "aktiv": true,
-      "dato": "2026-12-16",
-      "kilde": "https://www.finansavisen.no/motor/2026/12/16/8404075/statsrad-kamzy-gunaratnam-om-teslas-selvkjoring-vi-er-bekymret",
+      "dato": "2026-12-21",
+      "kilde": "https://www.vg.no/nyheter/i/GPQxjV/tesla-kan-faa-groent-lys-i-norge-bekymret",
       "effekt": {
         "rask_andel_delta": -0.08,
         "svv_median_faktor": 1.15
