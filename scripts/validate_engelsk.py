@@ -162,6 +162,11 @@ def flett_status(no: dict, en: dict) -> dict:
             for f in felt:
                 if (en[blokk] or {}).get(f):
                     ut[blokk][f] = en[blokk][f]
+    if isinstance(ut.get("norge_daglig"), dict) and isinstance((en.get("norge_daglig") or {}).get("dager"), dict):
+        edager = en["norge_daglig"]["dager"]
+        for ymd, rad in (ut["norge_daglig"].get("dager") or {}).items():
+            if isinstance(rad, dict) and isinstance(edager.get(ymd), dict) and edager[ymd].get("kommentar"):
+                rad["kommentar"] = edager[ymd]["kommentar"]
     tl = {e.get("nokkel"): e for e in en.get("timeline") or []}
     for it, k in zip(ut.get("timeline") or [], tidslinje_nokler(ut.get("timeline") or [])):
         e = tl.get(k)
@@ -316,27 +321,32 @@ def sjekk(feil: list, adv: list, mangler: list) -> None:
             feil.append(f"{n}: utdatert – den norske teksten er endret (oppdater engelsk, så --stamp {n})")
             mangler.append((n, "utdatert", k, e))
 
-    # Planlagt Norge-kort (norge_fra_januar), hvis blokken finnes
-    if "norge_fra_januar" in status or "norge_fra_januar" in estatus:
-        n = "status:norge_fra_januar"
-        pk = status.get("norge_fra_januar") or {}
-        pe = estatus.get("norge_fra_januar")
-        k = {f: pk.get(f) or "" for f in ("etikett", "kommentar")}
-        if "norge_fra_januar" not in status:
+    # Daglig Norge-modell (norge_daglig)
+    if "norge_daglig" in status or "norge_daglig" in estatus:
+        n = "status:norge_daglig"
+        nd = status.get("norge_daglig")
+        ned = estatus.get("norge_daglig")
+        if not isinstance(nd, dict):
             feil.append(f"{n}: engelsk blokk uten norsk motpart i data/status.json")
-        elif not pe:
-            feil.append(f"{n}: mangler engelsk versjon i data/en/status.json")
-            mangler.append((n, "mangler", k, {"etikett": "", "kommentar": ""}))
+        elif not isinstance(ned, dict):
+            feil.append(f"{n}: mangler engelsk versjon i data/en/status.json (kjør python3 scripts/modell_norge.py)")
         else:
-            for f in ("etikett", "kommentar"):
-                if k.get(f) and not (pe.get(f) or "").strip():
-                    feil.append(f"{n}: mangler engelsk «{f}»")
-                tekstsjekk(f"{n}.{f}", pe.get(f), feil, adv)
-            if pe.get("norsk_sha") != sha(k):
-                feil.append(f"{n}: utdatert – den norske teksten er endret (oppdater engelsk, så --stamp {n})")
-                mangler.append((n, "utdatert", k, pe))
-        if pk and not isinstance(pk.get("prosent"), int):
-            feil.append(f"{n}: prosent må være et heltall")
+            nd_dager = nd.get("dager") or {}
+            ned_dager = ned.get("dager") or {}
+            if set(nd_dager.keys()) != set(ned_dager.keys()):
+                feil.append(f"{n}: dato-nøkler i data/en/status.json matcher ikke data/status.json")
+            for ymd, rad in nd_dager.items():
+                p = rad.get("prosent") if isinstance(rad, dict) else None
+                if isinstance(p, bool) or not isinstance(p, int) or not (0 <= p <= 100):
+                    feil.append(f"{n}.{ymd}: prosent må være heltall 0–100")
+                erad = ned_dager.get(ymd) or {}
+                ek = (erad.get("kommentar") or "").strip() if isinstance(erad, dict) else ""
+                if not ek:
+                    feil.append(f"{n}.{ymd}: mangler engelsk kommentar")
+                else:
+                    tekstsjekk(f"{n}.{ymd}.kommentar", ek, feil, adv)
+            if ned.get("norsk_sha") != sha(nd):
+                feil.append(f"{n}: utdatert – kjør python3 scripts/modell_norge.py (eller --stamp {n})")
 
     # Tidslinje
     etl = {x.get("nokkel"): x for x in estatus.get("timeline") or []}
@@ -404,11 +414,10 @@ def stamp(nokler: list[str], alle: bool = False) -> list[str]:
         n = f"status:{blokk}"
         if blokk in estatus and (alle or n in ukjent):
             estatus.setdefault("norsk_sha", {})[blokk] = sha(kilde_status(status, blokk)); gjort.append(n); ukjent.discard(n)
-    if "norge_fra_januar" in status and isinstance(estatus.get("norge_fra_januar"), dict):
-        n = "status:norge_fra_januar"
+    if "norge_daglig" in status and isinstance(estatus.get("norge_daglig"), dict):
+        n = "status:norge_daglig"
         if alle or n in ukjent:
-            pk = status.get("norge_fra_januar") or {}
-            estatus["norge_fra_januar"]["norsk_sha"] = sha({f: pk.get(f) or "" for f in ("etikett", "kommentar")})
+            estatus["norge_daglig"]["norsk_sha"] = sha(status["norge_daglig"])
             gjort.append(n); ukjent.discard(n)
     etl = {x.get("nokkel"): x for x in estatus.get("timeline") or []}
     for it, key in zip(status.get("timeline") or [], tidslinje_nokler(status.get("timeline") or [])):

@@ -1,0 +1,93 @@
+{
+  "versjon": 1,
+  "beskrivelse": "Daglig, deterministisk modell for sjansen for at norske Tesla-eiere kan bruke TAD før utgangen av inneværende måned (Europe/Oslo). Beregnes ved eksakt diskret konvolusjon av tidsfordelingen for hvert gjenstående steg, betinget av at steget ennå ikke er fullført.",
+  "kalibrert_dato": "2026-12-30",
+  "horisont_dager": 60,
+  "etikett_nb": "Sjanse for at du som eier Tesla i Norge kan bruke TAD før utgangen av {maaned_aar}",
+  "etikett_en": "Chance that you as a Tesla owner in Norway can use TAD before the end of {month_year}",
+  "steg": [
+    {
+      "id": "eu_publisert",
+      "navn_nb": "EU-beslutningen er formelt vedtatt og publisert i EUs tidende",
+      "navn_en": "The EU decision is formally adopted and published in the Official Journal of the European Union",
+      "fullfort_dato": null,
+      "fullfort_kilde": null,
+      "fordeling": {
+        "type": "lognormal_dato",
+        "anker_dato": "2027-01-01",
+        "median_dager": 18,
+        "sigma": 0.65
+      },
+      "forutsetning_nb": "EU-kommisjonen sier beslutningen vedtas i januar (Dow Jones), og Statens vegvesen oppgir at dokumentene ventes i midten av januar 2027.",
+      "kilder": [
+        "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/",
+        "https://itavisen.no/2026/12/15/statens-vegvesen-sendt-ut-eu-avstemning-tesla-fsd-tad-januar-2027/",
+        "https://www.vg.no/nyheter/i/GPQxjV/tesla-kan-faa-groent-lys-i-norge-bekymret"
+      ]
+    },
+    {
+      "id": "rettslig_grunnlag",
+      "navn_nb": "Norge får på plass rettslig grunnlag, via EØS-avtalen eller et nasjonalt unntak",
+      "navn_en": "Norway establishes a legal basis, through the EEA Agreement or a national exemption",
+      "fullfort_dato": null,
+      "fullfort_kilde": null,
+      "fordeling": {
+        "type": "blanding_lognormal_varighet",
+        "rask_andel": 0.3,
+        "rask": {
+          "median_dager": 4,
+          "sigma": 0.85,
+          "min_dager": 0
+        },
+        "treg": {
+          "median_dager": 110,
+          "sigma": 0.85,
+          "min_dager": 15
+        }
+      },
+      "forutsetning_nb": "To spor: raskt nasjonalt unntak eller rask EØS-avklaring (30 % vekt, styrket etter Sveriges ja 28. desember), eller ordinær EØS-innlemmelse med lang hale (for Fords BlueCruise tok avklaringen 470 dager).",
+      "kilder": [
+        "https://www.transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/forskning-och-innovation/automatiserade-vagtransporter/teslas-forarassistanssystem-tad/",
+        "https://ford-no.mynewsdesk.com/pressreleases/ford-bluecruise-godkjent-for-bruk-paa-norske-motorveier-3415374",
+        "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/"
+      ]
+    },
+    {
+      "id": "svv_gront_lys",
+      "navn_nb": "Statens vegvesen gir grønt lys for norske biler",
+      "navn_en": "Statens vegvesen gives the green light for Norwegian cars",
+      "fullfort_dato": null,
+      "fullfort_kilde": null,
+      "fordeling": {
+        "type": "lognormal_varighet",
+        "median_dager": 10,
+        "sigma": 0.9,
+        "min_dager": 0
+      },
+      "forutsetning_nb": "Vegvesenet har sagt at etaten kan gi samlet godkjenning for rundt 80 000 allerede registrerte Teslaer uten visning på trafikkstasjonen, men venter på dokumentasjon og har fortsatt forbehold om hender på rattet i tettbygd strøk og fart over fartsgrensen.",
+      "kilder": [
+        "https://itavisen.no/2026/12/16/tesla-tad-norge-godkjenning/",
+        "https://www.vg.no/nyheter/i/GPQxjV/tesla-kan-faa-groent-lys-i-norge-bekymret",
+        "https://itavisen.no/2026/11/17/tesla-fsd-norge-vegvesenet-finland-godkjenning/"
+      ]
+    },
+    {
+      "id": "tesla_utrulling",
+      "navn_nb": "Tesla ruller ut oppdateringen til norske biler",
+      "navn_en": "Tesla rolls out the update to Norwegian cars",
+      "fullfort_dato": null,
+      "fullfort_kilde": null,
+      "fordeling": {
+        "type": "lognormal_varighet",
+        "median_dager": 1.8,
+        "sigma": 0.65,
+        "min_dager": 0
+      },
+      "forutsetning_nb": "I EU-landene som har sagt ja, har median ventetid fra godkjenning til utrulling vært to dager (0–4 dager i data/nedtelling.json; Tyskland og Sverige startet samme dag).",
+      "kilder": [
+        "https://x.com/teslaeurope/status/2135389932977836314",
+        "https://x.com/teslaeurope/status/2137576896334627071"
+      ]
+    }
+  ]
+}
