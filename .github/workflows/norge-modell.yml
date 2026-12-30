@@ -1,0 +1,85 @@
+name: Daglig Norge-modell
+
+# Beregner daglig sjanse for Norge-kortet (scripts/modell_norge.py),
+# oppdaterer data/status.json, data/en/status.json, index.html, en/index.html,
+# test/index.html og SEO-filer, kjører alle validatorer og pusher ved endring.
+on:
+  schedule:
+    # 23:10 UTC = 00:10 CET (norsk vintertid) / 01:10 CEST (sommertid)
+    - cron: "10 23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: norge-modell
+  cancel-in-progress: false
+
+jobs:
+  oppdater:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Kjør Norge-modell og SEO-bygg
+        run: |
+          python3 scripts/modell_norge.py
+          python3 scripts/build_seo.py
+
+      - name: Kjør tester og alle validatorer
+        run: |
+          python3 -m unittest scripts/test_modell_norge.py -v
+          python3 scripts/modell_norge.py --check
+          python3 scripts/validate_engelsk.py
+          python3 scripts/validate_nedtelling.py
+          python3 scripts/modell_nedtelling.py --check
+          python3 scripts/bump_versions.py --check
+          python3 scripts/build_seo.py --check
+          python3 scripts/validate_delingsbilde.py
+          python3 -c "import xml.etree.ElementTree as E; [E.parse(f) for f in ('feed.xml','sitemap.xml','en/feed.xml')]; print('XML ok')"
+
+      - name: Commit, rebase og push ved endring
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          FILES="data/status.json data/en/status.json index.html en/index.html test/index.html feed.xml en/feed.xml sitemap.xml"
+          if git diff --quiet -- $FILES; then
+            echo "Ingen endring."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add $FILES
+          DATO=$(TZ=Europe/Oslo date +%Y-%m-%d)
+          git commit -m "Norge-modell: daglig oppdatering ($DATO)"
+          pushed=0
+          for i in 1 2 3 4; do
+            if git pull --rebase -q origin main && git push origin HEAD:main; then
+              pushed=1
+              break
+            fi
+            # Ved konflikt på genererte filer: avbryt rebase, hent main og kjør modellen på nytt
+            git rebase --abort 2>/dev/null || true
+            git fetch -q origin main
+            git reset --hard origin/main
+            python3 scripts/modell_norge.py
+            python3 scripts/build_seo.py
+            if git diff --quiet -- $FILES; then
+              pushed=1
+              break
+            fi
+            git add $FILES
+            git commit -m "Norge-modell: daglig oppdatering ($DATO)"
+            sleep 5
+          done
+          test "$pushed" -eq 1
+          # Push med GITHUB_TOKEN trigger ikke andre workflows eller alltid Pages-bygging
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" >/dev/null || true

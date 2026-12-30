@@ -153,12 +153,13 @@
             <div class="stat-pct"><span id="norge-tall">0</span><span class="pct">%</span></div>
             <p class="stat-label" id="norge-etikett">Sjanse for at du som eier Tesla i Norge kan bruke TAD før utgangen av desember 2026</p>
             <div class="stat-bar" aria-hidden="true"><div class="stat-bar-fill" id="norge-fyll"></div></div>
-            <p class="cd-note" id="norge-note">Vår egen vurdering – ikke fra Statens vegvesen. Ingen kilde gir en norsk tidsplan, og det er ingen norsk kundegodkjenning. EU-kommisjonen sier ifølge Dow Jones januar, og Statens vegvesen opplyste til VG 21. desember at dokumentene fra EU ventes i midten av januar. Deretter må beslutningen inn i EØS-avtalen, og Statens vegvesen må følge opp.
-Tre ting må skje:
-– EU-beslutningen er publisert innen utgangen av desember: 2 %
-– Beslutningen er tatt inn i EØS-avtalen i tide: 5 %
-– Statens vegvesen åpner for vanlig kundekjøring i tide: 30 %
-Samlet: 0,02 ganger 0,05 ganger 0,30 = 0 %.</p>
+            <p class="cd-note" id="norge-note">Vår egen vurdering – ikke fra Statens vegvesen. Det er 2 dager igjen av desember 2026. EU-dokumentene ventes i midten av januar 2027. Med Fords BlueCruise tok den norske avklaringen 470 dager, men Sveriges ja 28. desember 2026 øker presset. Vegvesenet vil fortsatt ha hendene på rattet i tettbygd strøk og er imot fart over fartsgrensen, men har sagt at etaten kan gi samlet godkjenning for rundt 80 000 biler.
+Fire steg må på plass innen 31. desember 2026:
+– EU-beslutningen er formelt vedtatt og publisert i EUs tidende: 0 %
+– Norge får på plass rettslig grunnlag, via EØS-avtalen eller et nasjonalt unntak: 0 %
+– Statens vegvesen gir grønt lys for norske biler: 0 %
+– Tesla ruller ut oppdateringen til norske biler: 0 %
+Samlet: 0,00 × 0,00 × 0,00 × 0,00 = 0 %.</p>
           </div>
 
           <div class="tm-grid" id="tm-nt-norge"></div>
@@ -533,34 +534,63 @@ Samlet: 0,80 ganger 0,95 ganger 0,90 = 68 %.</p>
 
     /* —— Status cards —— */
 
-  /* Planlagt Norge-kort (Ole 30.12.2026): fra norge_fra_januar.gjelder_fra
-     (2027-01-01T00:00:00+01:00) vises januarverdiene. Sammenligningen er på
-     tidspunkt, så den er uavhengig av nettleserens tidssone. Når
-     scripts/build_seo.py har flyttet verdiene inn i norge_denne_maneden og
-     fjernet blokken, brukes hovedfeltene som før. */
+  /* Daglig Norge-kort (scripts/modell_norge.py): velger dagens rad fra
+     data.norge_daglig.dager etter Europe/Oslo-dato (YYYY-MM-DD). */
+  function osloYmd(dato) {
+    try {
+      var p = {};
+      new Intl.DateTimeFormat("en-GB", {
+        timeZone: "Europe/Oslo", year: "numeric", month: "2-digit", day: "2-digit"
+      }).formatToParts(dato || new Date()).forEach(function (x) { p[x.type] = x.value; });
+      if (p.year && p.month && p.day) return p.year + "-" + p.month + "-" + p.day;
+    } catch (e) {}
+    var d = dato || new Date();
+    return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+  }
   function norgeKort(data) {
     var nm = (data && data.norge_denne_maneden) || {};
-    var p = data && data.norge_fra_januar;
-    if (p && p.gjelder_fra) {
-      var fra = Date.parse(p.gjelder_fra);
-      if (isFinite(fra) && Date.now() >= fra) {
-        var ut = {};
-        Object.keys(nm).forEach(function (k) { ut[k] = nm[k]; });
-        ["prosent", "etikett", "kommentar"].forEach(function (k) {
-          if (p[k] !== undefined && p[k] !== null) ut[k] = p[k];
-        });
-        return ut;
-      }
+    var daglig = data && data.norge_daglig && data.norge_daglig.dager;
+    if (!daglig) return nm;
+    var ymd = osloYmd();
+    var rad = daglig[ymd];
+    if (rad) {
+      return { prosent: rad.prosent, etikett: nm.etikett, kommentar: rad.kommentar };
     }
-    return nm;
+    var ks = Object.keys(daglig).sort();
+    var siste = null;
+    for (var i = ks.length - 1; i >= 0; i--) {
+      if (ks[i] <= ymd) { siste = ks[i]; break; }
+    }
+    if (siste && siste.slice(0, 7) === ymd.slice(0, 7)) {
+      return { prosent: daglig[siste].prosent, etikett: nm.etikett, kommentar: daglig[siste].kommentar };
+    }
+    return {
+      prosent: nm.prosent,
+      etikett: nm.etikett,
+      kommentar: "Vår egen vurdering – ikke fra Statens vegvesen. Daglige tall for {maaned_aar} oppdateres."
+    };
   }
   function planleggNorgeBytte(data, igjen) {
-    var p = data && data.norge_fra_januar;
-    if (!p || !p.gjelder_fra) return;
-    var fra = Date.parse(p.gjelder_fra);
-    var vent = fra - Date.now();
-    if (!isFinite(fra) || vent <= 0 || vent > 2147483647) return;
-    setTimeout(igjen, vent + 500);
+    if (!data || !data.norge_daglig || !data.norge_daglig.dager) return;
+    var sist = osloYmd();
+    function sjekk() {
+      var naa = osloYmd();
+      if (naa !== sist) { sist = naa; igjen(); }
+      plan();
+    }
+    function plan() {
+      var vent = 3600000;
+      try {
+        var p = {};
+        new Intl.DateTimeFormat("en-GB", {
+          timeZone: "Europe/Oslo", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23"
+        }).formatToParts(new Date()).forEach(function (x) { p[x.type] = Number(x.value); });
+        var sek = (24 * 3600) - ((p.hour || 0) * 3600 + (p.minute || 0) * 60 + (p.second || 0));
+        if (isFinite(sek) && sek >= 0) vent = Math.min(3600000, Math.max(1500, (sek + 2) * 1000));
+      } catch (e) {}
+      setTimeout(sjekk, vent);
+    }
+    plan();
   }
 
     function applyStatus(data) {

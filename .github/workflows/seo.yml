@@ -46,6 +46,10 @@ jobs:
           python-version: "3.12"
       - name: Engelsk versjon (data/en/*.json)
         run: python3 scripts/validate_engelsk.py
+      - name: Norge-modell
+        run: |
+          python3 -m unittest scripts/test_modell_norge.py -v
+          python3 scripts/modell_norge.py --check
       - name: Nedtelling
         run: |
           python3 scripts/validate_nedtelling.py

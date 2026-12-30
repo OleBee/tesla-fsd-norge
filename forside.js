@@ -370,34 +370,76 @@
   }
 
 
-  /* Planlagt Norge-kort (Ole 30.12.2026): fra norge_fra_januar.gjelder_fra
-     (2027-01-01T00:00:00+01:00) vises januarverdiene. Sammenligningen er på
-     tidspunkt, så den er uavhengig av nettleserens tidssone. Når
-     scripts/build_seo.py har flyttet verdiene inn i norge_denne_maneden og
-     fjernet blokken, brukes hovedfeltene som før. */
+  /* Daglig Norge-kort (scripts/modell_norge.py): velger dagens rad fra
+     data.norge_daglig.dager etter Europe/Oslo-dato (YYYY-MM-DD), uavhengig av
+     nettleserens tidssone. Slik vises alltid riktig måned og dato ved midnatt,
+     selv om GitHub-workflowen er forsinket. */
+  function osloYmd(dato) {
+    try {
+      var p = {};
+      new Intl.DateTimeFormat("en-GB", {
+        timeZone: "Europe/Oslo", year: "numeric", month: "2-digit", day: "2-digit"
+      }).formatToParts(dato || new Date()).forEach(function (x) { p[x.type] = x.value; });
+      if (p.year && p.month && p.day) return p.year + "-" + p.month + "-" + p.day;
+    } catch (e) {}
+    var d = dato || new Date();
+    return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+  }
   function norgeKort(data) {
     var nm = (data && data.norge_denne_maneden) || {};
-    var p = data && data.norge_fra_januar;
-    if (p && p.gjelder_fra) {
-      var fra = Date.parse(p.gjelder_fra);
-      if (isFinite(fra) && Date.now() >= fra) {
-        var ut = {};
-        Object.keys(nm).forEach(function (k) { ut[k] = nm[k]; });
-        ["prosent", "etikett", "kommentar"].forEach(function (k) {
-          if (p[k] !== undefined && p[k] !== null) ut[k] = p[k];
-        });
-        return ut;
-      }
+    var daglig = data && data.norge_daglig && data.norge_daglig.dager;
+    if (!daglig) return nm;
+    var ymd = osloYmd();
+    var rad = daglig[ymd];
+    if (rad) {
+      return {
+        prosent: rad.prosent,
+        etikett: nm.etikett,
+        kommentar: rad.kommentar
+      };
     }
-    return nm;
+    /* Utenfor forhåndsberegnet horisont: bruk siste rad i samme måned, ellers nøytral tekst
+       slik at gammel månedstekst aldri vises etter månedsskiftet. */
+    var ks = Object.keys(daglig).sort();
+    var siste = null;
+    for (var i = ks.length - 1; i >= 0; i--) {
+      if (ks[i] <= ymd) { siste = ks[i]; break; }
+    }
+    if (siste && siste.slice(0, 7) === ymd.slice(0, 7)) {
+      return { prosent: daglig[siste].prosent, etikett: nm.etikett, kommentar: daglig[siste].kommentar };
+    }
+    return {
+      prosent: nm.prosent,
+      etikett: nm.etikett,
+      kommentar: EN
+        ? "Our own assessment – not from Statens vegvesen. Daily figures for {month_year} are updating."
+        : "Vår egen vurdering – ikke fra Statens vegvesen. Daglige tall for {maaned_aar} oppdateres."
+    };
   }
   function planleggNorgeBytte(data, igjen) {
-    var p = data && data.norge_fra_januar;
-    if (!p || !p.gjelder_fra) return;
-    var fra = Date.parse(p.gjelder_fra);
-    var vent = fra - Date.now();
-    if (!isFinite(fra) || vent <= 0 || vent > 2147483647) return;
-    setTimeout(igjen, vent + 500);
+    if (!data || !data.norge_daglig || !data.norge_daglig.dager) return;
+    var sist = osloYmd();
+    function sjekk() {
+      var naa = osloYmd();
+      if (naa !== sist) {
+        sist = naa;
+        igjen();
+      }
+      plan();
+    }
+    function plan() {
+      var vent = 3600000;
+      try {
+        var p = {};
+        new Intl.DateTimeFormat("en-GB", {
+          timeZone: "Europe/Oslo", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23"
+        }).formatToParts(new Date()).forEach(function (x) { p[x.type] = Number(x.value); });
+        var sek = (24 * 3600) - ((p.hour || 0) * 3600 + (p.minute || 0) * 60 + (p.second || 0));
+        if (isFinite(sek) && sek >= 0) vent = Math.min(3600000, Math.max(1500, (sek + 2) * 1000));
+      } catch (e) {}
+      setTimeout(sjekk, vent);
+    }
+    plan();
   }
 
   /* —— Status cards —— */

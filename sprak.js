@@ -16,7 +16,6 @@
     norge_status: null,
     tcmv: ["siste_utfall", "neste_sikkerhet", "etikett", "sannsynlig_utfall", "kommentar", "neste_dato_nb", "anslag_begrunnelse"],
     norge_denne_maneden: ["etikett", "kommentar"],
-    norge_fra_januar: ["etikett", "kommentar"],
     series_02: ["merknad", "dato_nb"]
   };
   var TL_FELT = ["tekst", "etikett", "dato_visning"];
@@ -59,6 +58,12 @@
       ut[b] = ut[b] || {};
       felt.forEach(function (f) { if (en[b] && en[b][f]) ut[b][f] = en[b][f]; });
     });
+    if (ut.norge_daglig && ut.norge_daglig.dager && en.norge_daglig && en.norge_daglig.dager) {
+      Object.keys(ut.norge_daglig.dager).forEach(function (ymd) {
+        var ed = en.norge_daglig.dager[ymd];
+        if (ed && ed.kommentar) ut.norge_daglig.dager[ymd].kommentar = ed.kommentar;
+      });
+    }
     var tl = {};
     (en.timeline || []).forEach(function (e) { tl[e.nokkel] = e; });
     var nok = tidslinjeNokler(ut.timeline);
