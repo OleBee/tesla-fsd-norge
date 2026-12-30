@@ -116,7 +116,7 @@ def beregn(d, today):
 
     ut = {}
     for c in d["land"]:
-        if c.get("metode") != "modell":
+        if c.get("metode") != "modell" or c.get("modell_type") == "norge_modell":
             continue
         spenn = {}
         t = c["modell_type"]

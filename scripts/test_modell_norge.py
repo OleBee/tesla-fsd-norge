@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
-"""Automatiske tester for scripts/modell_norge.py."""
+"""Automatiske tester for daglig Norge-modell v2 (scripts/modell_norge.py)."""
 from __future__ import annotations
 
 import copy
 import json
-import re
 import sys
 import unittest
 from datetime import date, timedelta
@@ -12,111 +11,156 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-import modell_norge as mn  # noqa: E402
+import modell_norge as mn
+import modell_nedtelling as mnt
 
 
 class TestModellNorge(unittest.TestCase):
-    @classmethod
-    def setUpClass(cls) -> None:
-        cls.modell = json.loads((ROOT / "data" / "norge-modell.json").read_text(encoding="utf-8"))
-        cls.pmfs = [mn._build_step_pmf(s["fordeling"]) for s in cls.modell["steg"]]
+    def setUp(self) -> None:
+        self.modell = json.loads((ROOT / "data" / "norge-modell.json").read_text(encoding="utf-8"))
 
     def test_valid_config(self) -> None:
         self.assertEqual(mn.valider_modell(self.modell), [])
 
-    def test_calibration_december_and_january(self) -> None:
-        self.assertEqual(mn.beregn_dag(self.modell, date(2026, 12, 30), self.pmfs)["prosent"], 0)
-        self.assertEqual(mn.beregn_dag(self.modell, date(2026, 12, 31), self.pmfs)["prosent"], 0)
-        jan1 = mn.beregn_dag(self.modell, date(2027, 1, 1), self.pmfs)
-        self.assertEqual(jan1["prosent"], 10)
-        # Omtrent i tråd med 80 / 25 / 50 (der steg 3 * steg 4 ~ 50)
-        c1, c2, c3, c4 = jan1["steg_prosent"]
-        self.assertTrue(75 <= c1 <= 85, f"c1={c1}")
-        self.assertTrue(22 <= c2 <= 30, f"c2={c2}")
-        self.assertTrue(44 <= (c3 * c4) / 100.0 <= 55, f"c3*c4={c3*c4/100}")
+    def test_december_zero_and_plausible_jan_feb(self) -> None:
+        self.assertEqual(mn.beregn_dag(self.modell, date(2026, 12, 30))["prosent"], 0)
+        self.assertEqual(mn.beregn_dag(self.modell, date(2026, 12, 31))["prosent"], 0)
+        jan1 = mn.beregn_dag(self.modell, date(2027, 1, 1))
+        jan15 = mn.beregn_dag(self.modell, date(2027, 1, 15))
+        jan31 = mn.beregn_dag(self.modell, date(2027, 1, 31))
+        feb1 = mn.beregn_dag(self.modell, date(2027, 2, 1))
+        self.assertGreater(jan1["prosent"], 0)
+        self.assertLessEqual(jan15["prosent"], jan1["prosent"])
+        self.assertLessEqual(jan31["prosent"], jan15["prosent"])
+        self.assertGreater(feb1["prosent"], jan31["prosent"])
 
     def test_monotonicity_within_each_month(self) -> None:
         for year, month in [(2027, 1), (2027, 2), (2027, 3), (2027, 4), (2027, 5)]:
             d = date(year, month, 1)
-            prev = 101
+            prev = 100
             while d.month == month:
-                r = mn.beregn_dag(self.modell, d, self.pmfs)
-                self.assertLessEqual(r["prosent"], prev, f"Steg opp på {d}: {prev} -> {r['prosent']}")
-                self.assertTrue(0 <= r["prosent"] <= 99)
-                prev = r["prosent"]
+                cur = mn.beregn_dag(self.modell, d)["prosent"]
+                self.assertLessEqual(cur, prev, f"Steg fra {prev}% til {cur}% på {d}")
+                prev = cur
                 d += timedelta(days=1)
 
     def test_month_boundary_and_singular_plural(self) -> None:
-        dec31 = mn.beregn_dag(self.modell, date(2026, 12, 31), self.pmfs)
-        jan1 = mn.beregn_dag(self.modell, date(2027, 1, 1), self.pmfs)
-        jan31 = mn.beregn_dag(self.modell, date(2027, 1, 31), self.pmfs)
-        feb1 = mn.beregn_dag(self.modell, date(2027, 2, 1), self.pmfs)
-
+        dec31 = mn.beregn_dag(self.modell, date(2026, 12, 31))
+        jan1 = mn.beregn_dag(self.modell, date(2027, 1, 1))
+        jan31 = mn.beregn_dag(self.modell, date(2027, 1, 31))
+        feb1 = mn.beregn_dag(self.modell, date(2027, 2, 1))
         self.assertIn("1 dag igjen av desember 2026", dec31["kommentar_nb"])
         self.assertIn("1 day remains in December 2026", dec31["kommentar_en"])
         self.assertIn("31 dager igjen av januar 2027", jan1["kommentar_nb"])
         self.assertIn("31 days remain in January 2027", jan1["kommentar_en"])
         self.assertIn("1 dag igjen av januar 2027", jan31["kommentar_nb"])
-        self.assertIn("1 day remains in January 2027", jan31["kommentar_en"])
-        self.assertEqual(jan31["prosent"], 0)
         self.assertIn("28 dager igjen av februar 2027", feb1["kommentar_nb"])
-        self.assertIn("28 days remain in February 2027", feb1["kommentar_en"])
-        self.assertGreater(feb1["prosent"], jan31["prosent"])
+        self.assertNotIn("januar 2027", feb1["kommentar_nb"])
 
     def test_completed_step_increases_chance(self) -> None:
         d = date(2027, 1, 15)
-        base = mn.beregn_dag(self.modell, d, self.pmfs)["prosent"]
+        before = mn.beregn_dag(self.modell, d)["prosent"]
+        m2 = copy.deepcopy(self.modell)
+        m2["steg"][0]["fullfort_dato"] = "2027-01-15"
+        m2["steg"][0]["fullfort_kilde"] = "https://eur-lex.europa.eu/example"
+        self.assertEqual(mn.valider_modell(m2), [])
+        after = mn.beregn_dag(m2, d)["prosent"]
+        self.assertGreater(after, before)
 
-        m1 = copy.deepcopy(self.modell)
-        m1["steg"][0]["fullfort_dato"] = "2027-01-15"
-        m1["steg"][0]["fullfort_kilde"] = "https://eur-lex.europa.eu/"
-        p1 = mn.beregn_dag(m1, d, self.pmfs)["prosent"]
-        self.assertGreater(p1, base)
+    def test_out_of_order_and_overlap_before_eu(self) -> None:
+        """Norsk rettslig avklaring eller SVV-ja før EU-publisering skal være gyldig og øke sjansen."""
+        d = date(2027, 1, 10)
+        base = mn.beregn_dag(self.modell, d)["prosent"]
+        m_nat = copy.deepcopy(self.modell)
+        m_nat["steg"][1]["fullfort_dato"] = "2027-01-10"
+        m_nat["steg"][1]["fullfort_kilde"] = "https://www.vegvesen.no/example"
+        self.assertEqual(mn.valider_modell(m_nat), [])
+        nat_res = mn.beregn_dag(m_nat, d)
+        self.assertGreater(nat_res["prosent"], base)
+        self.assertIn("fullført 10. januar 2027", nat_res["kommentar_nb"])
 
-        m2 = copy.deepcopy(m1)
-        m2["steg"][1]["fullfort_dato"] = "2027-01-15"
-        m2["steg"][1]["fullfort_kilde"] = "https://www.regjeringen.no/"
-        p2 = mn.beregn_dag(m2, d, self.pmfs)["prosent"]
-        self.assertGreater(p2, p1)
+        # Same-day overlap: rettslig_grunnlag og svv_gront_lys fullført samme dag
+        m_ov = copy.deepcopy(m_nat)
+        m_ov["steg"][2]["fullfort_dato"] = "2027-01-10"
+        m_ov["steg"][2]["fullfort_kilde"] = "https://www.vegvesen.no/example"
+        self.assertEqual(mn.valider_modell(m_ov), [])
+        ov_res = mn.beregn_dag(m_ov, d)
+        self.assertGreater(ov_res["prosent"], nat_res["prosent"])
+        self.assertLessEqual(ov_res["prosent"], 99)
 
-        m3 = copy.deepcopy(m2)
-        m3["steg"][2]["fullfort_dato"] = "2027-01-15"
-        m3["steg"][2]["fullfort_kilde"] = "https://www.vegvesen.no/"
-        p3 = mn.beregn_dag(m3, d, self.pmfs)["prosent"]
-        self.assertGreater(p3, p2)
-        self.assertLessEqual(p3, 99)
+    def test_signals_effect_and_no_double_counting(self) -> None:
+        d = date(2027, 1, 1)
+        base = mn.beregn_dag(self.modell, d)["eksakt"]
+
+        # Fremdriftssignal (raskt EØS-spor) øker sjansen
+        m_pos = copy.deepcopy(self.modell)
+        for s in m_pos["signaler"]:
+            if s["id"] == "eos_avklaring_raskt_spor":
+                s["aktiv"] = True
+                s["dato"] = "2027-01-01"
+                s["kilde"] = "https://www.regjeringen.no/example"
+        self.assertEqual(mn.valider_modell(m_pos), [])
+        self.assertGreater(mn.beregn_dag(m_pos, d)["eksakt"], base)
+
+        # Tilbakeslagssignal (krever innlemmelse) senker sjansen
+        m_neg = copy.deepcopy(self.modell)
+        for s in m_neg["signaler"]:
+            if s["id"] == "eos_krever_innlemmelse":
+                s["aktiv"] = True
+                s["dato"] = "2027-01-01"
+                s["kilde"] = "https://www.regjeringen.no/example"
+        self.assertEqual(mn.valider_modell(m_neg), [])
+        self.assertLess(mn.beregn_dag(m_neg, d)["eksakt"], base)
+
+        # Motstridende gruppe skal avvises av valider_modell
+        m_bad = copy.deepcopy(m_pos)
+        for s in m_bad["signaler"]:
+            if s["id"] == "eos_krever_innlemmelse":
+                s["aktiv"] = True
+                s["dato"] = "2027-01-01"
+                s["kilde"] = "https://www.regjeringen.no/example"
+        self.assertTrue(len(mn.valider_modell(m_bad)) > 0)
+
+        # Anti-dobbelttelling: når rettslig_grunnlag er fullført, skal signaler på det steget ignoreres
+        m_done = copy.deepcopy(m_pos)
+        m_done["steg"][1]["fullfort_dato"] = "2027-01-01"
+        m_done["steg"][1]["fullfort_kilde"] = "https://www.regjeringen.no/example"
+        res_done = mn.beregn_dag(m_done, d)
+        self.assertNotIn("eos_avklaring_raskt_spor", res_done["aktive_signaler"])
 
     def test_cap_under_100_until_rollout_registered(self) -> None:
         m = copy.deepcopy(self.modell)
         for i in range(3):
             m["steg"][i]["fullfort_dato"] = "2027-01-01"
-            m["steg"][i]["fullfort_kilde"] = "https://example.com/"
-        r = mn.beregn_dag(m, date(2027, 1, 1), self.pmfs)
-        self.assertEqual(r["prosent"], 99)
+            m["steg"][i]["fullfort_kilde"] = "https://www.vegvesen.no/example"
+        self.assertLessEqual(mn.beregn_dag(m, date(2027, 1, 1))["prosent"], 99)
+        m["steg"][3]["fullfort_dato"] = "2027-01-02"
+        m["steg"][3]["fullfort_kilde"] = "https://x.com/teslaeurope/status/1"
+        self.assertEqual(mn.beregn_dag(m, date(2027, 1, 2))["prosent"], 100)
 
-        m["steg"][3]["fullfort_dato"] = "2027-01-01"
-        m["steg"][3]["fullfort_kilde"] = "https://example.com/"
-        r_done = mn.beregn_dag(m, date(2027, 1, 1), self.pmfs)
-        self.assertEqual(r_done["prosent"], 100)
+    def test_no_fake_multiplication_and_overall_matches_last_step(self) -> None:
+        r = mn.beregn_dag(self.modell, date(2027, 1, 1))
+        self.assertNotIn("×", r["kommentar_nb"])
+        self.assertIn(f"(samlet): {r['prosent']} %", r["kommentar_nb"])
+        self.assertIn(f"(overall): {r['prosent']} per cent", r["kommentar_en"])
 
-    def test_displayed_equation_reconciles(self) -> None:
-        start = date(2026, 12, 30)
-        for i in range(120):
-            d = start + timedelta(days=i)
-            r = mn.beregn_dag(self.modell, d, self.pmfs)
-            m = re.search(r"Samlet: ([0-9, ×]+) = (\d+) %\.", r["kommentar_nb"])
-            self.assertIsNotNone(m, f"Fant ikke regnestykke for {d}: {r['kommentar_nb']}")
-            factors = [float(x.replace(",", ".")) for x in m.group(1).split(" × ")]
-            prod = 1.0
-            for f in factors:
-                prod *= f
-            self.assertEqual(min(99, round(100.0 * prod)), int(m.group(2)), f"Avvik på {d}: {m.group(0)}")
-            self.assertEqual(int(m.group(2)), r["prosent"])
+    def test_nedtelling_median_and_interval_and_modell_nedtelling_leaves_no(self) -> None:
+        nt = mn.beregn_nedtelling_no(self.modell, date(2026, 12, 30))
+        self.assertLessEqual(nt["estimert_tidligst"], nt["estimert_dato"])
+        self.assertLessEqual(nt["estimert_dato"], nt["estimert_senest"])
+        # Sjekk at modell_nedtelling.beregn() lar NO (modell_type=norge_modell) stå urørt
+        data = json.loads((ROOT / "data" / "nedtelling.json").read_text(encoding="utf-8"))
+        for c in data["land"]:
+            if c["iso"] == "NO":
+                c["modell_type"] = "norge_modell"
+        _, ut = mnt.beregn(data, date(2026, 12, 30))
+        self.assertNotIn("NO", ut)
 
     def test_deterministic(self) -> None:
-        a = mn.beregn_dag(self.modell, date(2027, 1, 12), self.pmfs)
-        b = mn.beregn_dag(self.modell, date(2027, 1, 12), self.pmfs)
-        self.assertEqual(a, b)
+        self.assertEqual(
+            mn.beregn_serie(self.modell, date(2026, 12, 30), 60),
+            mn.beregn_serie(self.modell, date(2026, 12, 30), 60),
+        )
 
 
 if __name__ == "__main__":

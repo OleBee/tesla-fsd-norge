@@ -20,7 +20,7 @@ EU27 = set("AT BE BG CY CZ DE DK EE ES FI FR GR HR HU IE IT LT LU LV MT NL PL PT
 PAAKREVD_ANDRE = {"NO", "IS", "LI", "CH", "GB"}
 FELT = ["land", "iso", "status", "estimert_dato", "sikkerhet", "begrunnelse", "kilder", "sist_oppdatert", "metode"]
 METODER = {"observert", "modell"}
-MODELLTYPER = {"signal", "eu", "eos", "ukjent", "ikke_eu"}
+MODELLTYPER = {"signal", "eu", "eos", "norge_modell", "ukjent", "ikke_eu"}
 MODELL_FELT = ["signal_grunnlag", "tcmv_dato", "tcmv_dato_antatt", "eu_ikrafttredelse_dager", "eu_presedens",
                "eos_etterslep_dager", "eos_presedens", "eos_tidlig", "ukjent_margin_dager", "ikke_eu_margin_dager"]
 SPENN_FELT = ("estimert_tidligst", "estimert_senest")
@@ -119,19 +119,27 @@ def main():
             if c.get("modell_type") not in MODELLTYPER: F(f"{n}: ugyldig modell_type {c.get('modell_type')!r}")
             if c.get("modell_type") == "signal": ymd(c.get("signal_dato"), f"{n} signal_dato")
             if not c.get("modell_steg"): F(f"{n}: mangler modell_steg")
-            if "Modellsteg" not in b: F(f"{n}: begrunnelse må navngi modellsteget («Modellsteg …»)")
+            if c.get("modell_type") != "norge_modell" and "Modellsteg" not in b: F(f"{n}: begrunnelse må navngi modellsteget («Modellsteg …»)")
             if not isinstance(c.get("fakta"), str) or len(c.get("fakta", "")) < 20: F(f"{n}: mangler fakta (kildebelagt tekst)")
-            if c.get("iso") == "NO" and c.get("modell_type") != "eos": F("NO: skal bruke modellsteg 3 (eos)")
-        # EØS-land vises som spenn: tidligst (sortering) og senest (BlueCruise-tempo)
+            if c.get("iso") == "NO" and c.get("modell_type") not in ("eos", "norge_modell"): F("NO: skal bruke norge_modell eller eos")
+        # EØS-land (IS/LI) vises som spenn; Norge (norge_modell) bruker median + korteste 50 %-intervall
         if me == "modell" and c.get("modell_type") == "eos":
             t1 = ymd(c.get("estimert_tidligst"), f"{n} estimert_tidligst")
             t2 = ymd(c.get("estimert_senest"), f"{n} estimert_senest")
             if t1 and t2 and t1 > t2: F(f"{n}: estimert_tidligst er senere enn estimert_senest")
             if t1 and e != c.get("estimert_tidligst"): F(f"{n}: estimert_dato skal være lik estimert_tidligst")
             if "Modellsteg 3 gir et spenn" not in b: F(f"{n}: begrunnelse må forklare spennet («Modellsteg 3 gir et spenn …»)")
+        elif me == "modell" and c.get("modell_type") == "norge_modell":
+            t1 = ymd(c.get("estimert_tidligst"), f"{n} estimert_tidligst")
+            t2 = ymd(c.get("estimert_senest"), f"{n} estimert_senest")
+            if t1 and t2 and t1 > t2: F(f"{n}: estimert_tidligst er senere enn estimert_senest")
+            if t1 and ed and ed < t1: F(f"{n}: estimert_dato (median) er før estimert_tidligst")
+            if t2 and ed and ed > t2: F(f"{n}: estimert_dato (median) er etter estimert_senest")
+            if "median" not in b.lower() or "50 %" not in b:
+                F(f"{n}: begrunnelse for norge_modell må forklare median og 50 %-intervall")
         else:
             for k in SPENN_FELT:
-                if k in c: F(f"{n}: «{k}» brukes bare for EØS-land i modellsteg 3")
+                if k in c: F(f"{n}: «{k}» brukes bare for EØS-land og norge_modell")
         if ed and ed < today and st != "lansert":
             A(f"{n}: estimatet {e} er passert – sjekk om utrullingen er bekreftet, og oppdater status/estimat")
         if c.get("iso") == "NO" and st in ("lansert", "godkjent, utrulling snart"):

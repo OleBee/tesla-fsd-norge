@@ -1,55 +1,69 @@
 {
-  "versjon": 1,
-  "beskrivelse": "Daglig, deterministisk modell for sjansen for at norske Tesla-eiere kan bruke TAD før utgangen av inneværende måned (Europe/Oslo). Beregnes ved eksakt diskret konvolusjon av tidsfordelingen for hvert gjenstående steg, betinget av at steget ennå ikke er fullført.",
-  "kalibrert_dato": "2026-12-30",
+  "_om": "Daglig, deterministisk modell (v2) for Norge-kortet på tadnorge.no og Norges rad i data/nedtelling.json. Redaksjonen oppdaterer fullfort_dato/fullfort_kilde på steg og aktiv/dato/kilde på signaler, og kjører deretter python3 scripts/modell_norge.py && python3 scripts/build_seo.py. Se docs/norge-modell.md.",
+  "versjon": 2,
   "horisont_dager": 60,
   "etikett_nb": "Sjanse for at du som eier Tesla i Norge kan bruke TAD før utgangen av {maaned_aar}",
   "etikett_en": "Chance that you as a Tesla owner in Norway can use TAD before the end of {month_year}",
+  "spor": {
+    "nasjonalt_for_eu_basis_andel": 0.08,
+    "rask_avklaring_basis_andel": 0.58,
+    "skjonn_merknad": "Andelene for nasjonalt spor før EU-publisering (basis 8 %) og rask norsk avklaring etter EU-publisering via bilforskriften § 3-1 uten egen EØS-komitébehandling (basis 58 %) er redaksjonelt skjønn, justert av dokumenterte signaler.",
+    "kilder": [
+      "https://lovdata.no/LTI/forskrift/2022-06-28-1233",
+      "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02018R0858-20240701",
+      "https://ford-no.mynewsdesk.com/pressreleases/ford-bluecruise-godkjent-for-bruk-paa-norske-motorveier-3415374",
+      "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/"
+    ]
+  },
   "steg": [
     {
       "id": "eu_publisert",
-      "navn_nb": "EU-beslutningen er formelt vedtatt og publisert i EUs tidende",
-      "navn_en": "The EU decision is formally adopted and published in the Official Journal of the European Union",
+      "navn_nb": "EU-beslutningen er formelt vedtatt og publisert",
+      "navn_en": "The EU decision is formally adopted and published",
       "fullfort_dato": null,
       "fullfort_kilde": null,
       "fordeling": {
         "type": "lognormal_dato",
         "anker_dato": "2027-01-01",
-        "median_dager": 18,
-        "sigma": 0.65
+        "median_dager": 16,
+        "sigma": 0.55
       },
-      "forutsetning_nb": "EU-kommisjonen sier beslutningen vedtas i januar (Dow Jones), og Statens vegvesen oppgir at dokumentene ventes i midten av januar 2027.",
+      "forutsetning_nb": "Kvalifisert flertall av EU-landene stemte ja i TCMV 15. desember 2026. Statens vegvesen har opplyst at EU-dokumentene ventes i midten av januar 2027 (median 16 dager fra 1. januar 2027; spredning er skjønn).",
       "kilder": [
         "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/",
-        "https://itavisen.no/2026/12/15/statens-vegvesen-sendt-ut-eu-avstemning-tesla-fsd-tad-januar-2027/",
         "https://www.vg.no/nyheter/i/GPQxjV/tesla-kan-faa-groent-lys-i-norge-bekymret"
       ]
     },
     {
       "id": "rettslig_grunnlag",
-      "navn_nb": "Norge får på plass rettslig grunnlag, via EØS-avtalen eller et nasjonalt unntak",
-      "navn_en": "Norway establishes a legal basis, through the EEA Agreement or a national exemption",
+      "navn_nb": "Norge avklarer at EU-godkjenningen gjelder, eller gir nasjonalt unntak",
+      "navn_en": "Norway confirms that the EU approval applies, or grants a national exemption",
       "fullfort_dato": null,
       "fullfort_kilde": null,
-      "fordeling": {
-        "type": "blanding_lognormal_varighet",
-        "rask_andel": 0.3,
-        "rask": {
-          "median_dager": 4,
-          "sigma": 0.85,
-          "min_dager": 0
-        },
-        "treg": {
-          "median_dager": 110,
-          "sigma": 0.85,
-          "min_dager": 15
-        }
+      "fordeling_nasjonalt": {
+        "type": "lognormal_dato",
+        "anker_dato": "2027-01-01",
+        "median_dager": 22,
+        "sigma": 0.85
       },
-      "forutsetning_nb": "To spor: raskt nasjonalt unntak eller rask EØS-avklaring (30 % vekt, styrket etter Sveriges ja 28. desember), eller ordinær EØS-innlemmelse med lang hale (for Fords BlueCruise tok avklaringen 470 dager).",
+      "fordeling_rask": {
+        "type": "lognormal_varighet",
+        "median_dager": 24,
+        "sigma": 0.85,
+        "min_dager": 0
+      },
+      "fordeling_treg": {
+        "type": "lognormal_varighet",
+        "median_dager": 165,
+        "sigma": 0.85,
+        "min_dager": 20
+      },
+      "forutsetning_nb": "Forordning (EU) 2018/858 gjelder allerede som norsk forskrift via bilforskriften § 3-1. For Ford BlueCruise konkluderte SVV og Samferdselsdepartementet (pressemelding 12.11.2025) med at EUs godkjenning også gjaldt i Norge; vi har ikke funnet noe eget EØS-komitévedtak. Avstanden fra Fords EU-kunngjøring (30.07.2024) til norsk pressemelding (12.11.2025) var 470 dager, men primærkildene opplyser ikke hvor mye som skyldtes norsk saksbehandling kontra Fords egen utrulling. Steget kan også skje før EU-publisering hvis Norge aksepterer Nederlands foreløpige godkjenning slik Sverige gjorde 28.12.2026. Varighetene (median 24 dager raskt spor, 165 dager tregt spor, 22 dager nasjonalt spor) er skjønn.",
       "kilder": [
-        "https://www.transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/forskning-och-innovation/automatiserade-vagtransporter/teslas-forarassistanssystem-tad/",
+        "https://lovdata.no/LTI/forskrift/2022-06-28-1233",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02018R0858-20240701",
         "https://ford-no.mynewsdesk.com/pressreleases/ford-bluecruise-godkjent-for-bruk-paa-norske-motorveier-3415374",
-        "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/"
+        "https://www.transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/forskning-och-innovation/automatiserade-vagtransporter/teslas-forarassistanssystem-tad/"
       ]
     },
     {
@@ -60,15 +74,15 @@
       "fullfort_kilde": null,
       "fordeling": {
         "type": "lognormal_varighet",
-        "median_dager": 10,
-        "sigma": 0.9,
+        "median_dager": 14,
+        "sigma": 0.85,
         "min_dager": 0
       },
-      "forutsetning_nb": "Vegvesenet har sagt at etaten kan gi samlet godkjenning for rundt 80 000 allerede registrerte Teslaer uten visning på trafikkstasjonen, men venter på dokumentasjon og har fortsatt forbehold om hender på rattet i tettbygd strøk og fart over fartsgrensen.",
+      "forutsetning_nb": "SVV har sagt at etaten vil i dialog med departementet og deretter Tesla når EU-dokumentene foreligger, og at etaten kan gi samlet godkjenning for rundt 80 000 eksisterende biler. Kan skje samme dag som rettslig avklaring (min_dager = 0). Basismedian 14 dager er skjønn.",
       "kilder": [
-        "https://itavisen.no/2026/12/16/tesla-tad-norge-godkjenning/",
+        "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/",
         "https://www.vg.no/nyheter/i/GPQxjV/tesla-kan-faa-groent-lys-i-norge-bekymret",
-        "https://itavisen.no/2026/11/17/tesla-fsd-norge-vegvesenet-finland-godkjenning/"
+        "https://elbil.no/tesla-fsd-godkjent-i-eu-hva-med-norge/"
       ]
     },
     {
@@ -79,15 +93,134 @@
       "fullfort_kilde": null,
       "fordeling": {
         "type": "lognormal_varighet",
-        "median_dager": 1.8,
+        "median_dager": 2,
         "sigma": 0.65,
         "min_dager": 0
       },
-      "forutsetning_nb": "I EU-landene som har sagt ja, har median ventetid fra godkjenning til utrulling vært to dager (0–4 dager i data/nedtelling.json; Tyskland og Sverige startet samme dag).",
+      "forutsetning_nb": "Kalibrert mot observert median på 2 dager mellom godkjenning og utrulling i europeiske land i data/nedtelling.json.",
       "kilder": [
-        "https://x.com/teslaeurope/status/2135389932977836314",
-        "https://x.com/teslaeurope/status/2137576896334627071"
+        "https://x.com/teslaeurope/status/2135389932977836314"
       ]
+    }
+  ],
+  "signaler": [
+    {
+      "id": "sverige_godkjent_forelopig",
+      "navn_nb": "Sverige godtok Nederlands foreløpige godkjenning før EU-publisering",
+      "navn_en": "Sweden accepted the Netherlands’ provisional approval ahead of EU publication",
+      "retning": "fremdrift",
+      "gruppe": null,
+      "erstattes_av_steg": "rettslig_grunnlag",
+      "aktiv": true,
+      "dato": "2026-12-28",
+      "kilde": "https://www.transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/forskning-och-innovation/automatiserade-vagtransporter/teslas-forarassistanssystem-tad/",
+      "effekt": {
+        "nasjonalt_andel_delta": 0.04,
+        "rask_andel_delta": 0.05
+      }
+    },
+    {
+      "id": "svv_samlet_godkjenning_mulig",
+      "navn_nb": "SVV opplyser at samlet godkjenning for rundt 80 000 eksisterende biler er mulig",
+      "navn_en": "Statens vegvesen says collective approval for around 80,000 existing cars is possible",
+      "retning": "fremdrift",
+      "gruppe": null,
+      "erstattes_av_steg": "svv_gront_lys",
+      "aktiv": true,
+      "dato": "2026-12-21",
+      "kilde": "https://www.vg.no/nyheter/i/GPQxjV/tesla-kan-faa-groent-lys-i-norge-bekymret",
+      "effekt": {
+        "svv_median_faktor": 0.85
+      }
+    },
+    {
+      "id": "svv_forbehold_by_og_fart",
+      "navn_nb": "SVV og departementet fastholder forbehold mot hender av rattet i tettbygd strøk og fart over fartsgrensen",
+      "navn_en": "Statens vegvesen and the ministry maintain reservations over hands-off driving in built-up areas and exceeding the speed limit",
+      "retning": "tilbakeslag",
+      "gruppe": null,
+      "erstattes_av_steg": "svv_gront_lys",
+      "aktiv": true,
+      "dato": "2026-12-16",
+      "kilde": "https://www.finansavisen.no/motor/2026/12/16/8404075/statsrad-kamzy-gunaratnam-om-teslas-selvkjoring-vi-er-bekymret",
+      "effekt": {
+        "rask_andel_delta": -0.08,
+        "svv_median_faktor": 1.15
+      }
+    },
+    {
+      "id": "tesla_dokumentasjon_levert",
+      "navn_nb": "Tesla har levert etterspurt dokumentasjon og hendelsesrapporter til SVV",
+      "navn_en": "Tesla has submitted requested documentation and incident reports to Statens vegvesen",
+      "retning": "fremdrift",
+      "gruppe": null,
+      "erstattes_av_steg": "svv_gront_lys",
+      "aktiv": false,
+      "dato": null,
+      "kilde": null,
+      "effekt": {
+        "svv_median_faktor": 0.65
+      }
+    },
+    {
+      "id": "eos_avklaring_raskt_spor",
+      "navn_nb": "Departementet/SVV avklarer at EU-beslutningen gjelder i Norge uten egen EØS-komitébehandling",
+      "navn_en": "The ministry and Statens vegvesen confirm that the EU decision applies in Norway without separate EEA Joint Committee incorporation",
+      "retning": "fremdrift",
+      "gruppe": "eos_spor",
+      "erstattes_av_steg": "rettslig_grunnlag",
+      "aktiv": false,
+      "dato": null,
+      "kilde": null,
+      "effekt": {
+        "rask_andel_delta": 0.32,
+        "rask_median_faktor": 0.5
+      }
+    },
+    {
+      "id": "eos_krever_innlemmelse",
+      "navn_nb": "Departementet/SVV slår fast at saken krever formell innlemmelse i EØS-avtalen eller forskriftsendring",
+      "navn_en": "The ministry and Statens vegvesen conclude that the case requires formal EEA incorporation or a regulatory amendment",
+      "retning": "tilbakeslag",
+      "gruppe": "eos_spor",
+      "erstattes_av_steg": "rettslig_grunnlag",
+      "aktiv": false,
+      "dato": null,
+      "kilde": null,
+      "effekt": {
+        "nasjonalt_andel_delta": -0.08,
+        "rask_andel_delta": -0.4,
+        "treg_median_faktor": 1.3
+      }
+    },
+    {
+      "id": "norge_nasjonal_dialog_for_eu",
+      "navn_nb": "SVV eller departementet starter formell behandling av nasjonal godkjenning før EU-publisering",
+      "navn_en": "Statens vegvesen or the ministry opens formal processing of national approval ahead of EU publication",
+      "retning": "fremdrift",
+      "gruppe": null,
+      "erstattes_av_steg": "rettslig_grunnlag",
+      "aktiv": false,
+      "dato": null,
+      "kilde": null,
+      "effekt": {
+        "nasjonalt_andel_delta": 0.35,
+        "nasjonalt_median_faktor": 0.7
+      }
+    },
+    {
+      "id": "eu_utsettelse",
+      "navn_nb": "EU-publiseringen utsettes utover midten av januar 2027",
+      "navn_en": "EU publication is delayed beyond mid-January 2027",
+      "retning": "tilbakeslag",
+      "gruppe": null,
+      "erstattes_av_steg": "eu_publisert",
+      "aktiv": false,
+      "dato": null,
+      "kilde": null,
+      "effekt": {
+        "eu_median_faktor": 1.6
+      }
     }
   ]
 }
