@@ -3,7 +3,7 @@
   "norsk_sha": {
     "norge_status": "5e8234911adf",
     "tcmv": "8702235b8757",
-    "norge_denne_maneden": "51fb5033dd80",
+    "norge_denne_maneden": "81cc4af660c5",
     "series_02": "264f390d6a7f"
   },
   "norge_status": "Statens vegvesen, the Norwegian Public Roads Administration, still does not allow ordinary customer use. The agency is in dialogue with Tesla and wrote on 3 December that it has so far not received the incident reports it needs about driving in Norway. Tesla Norway is allowed to test with three cars – limited testing, not your car. After Finland said yes, the agency told ITavisen on 17 November that it still has three reservations: hands off the wheel in built-up areas, the 10 per cent speed margin, and how speed is adapted when surrounding traffic is travelling faster than the speed limit. Germany accepts the same 10 per cent cap. Tesla Europe reported on 15 December 2026 at 11.27 that EU countries have voted yes to Assisted Driving. A European Commission spokesperson told Reuters that a qualified majority of EU members voted to approve the system. Stein-Helge Mundal of Statens vegvesen wrote to ITavisen on 15 December that the EU estimates the adopted exemption provision will enter into force in mid-January 2027. RDW, the Dutch vehicle authority, wrote on 15 December 2026 that Tesla Assisted Driving is approved for use throughout the EU from 15 December 2026: “From 15 December 2026, the Tesla Assisted Driving (TAD) driver assistance system, formerly known as FSD Supervised, is approved for use throughout the European Union. This follows a decision by the European Commission.” After signing, RDW says the legislative act must be translated and published in the Official Journal of the European Union, before RDW amends the type approval and Tesla rolls out the software update.",
@@ -18,7 +18,7 @@
   },
   "norge_denne_maneden": {
     "etikett": "Chance that you as a Tesla owner in Norway can use TAD before the end of {month_year}",
-    "kommentar": "Our own assessment, not from Statens vegvesen. 2 days remain in December 2026. The EU documents are expected in mid-January 2027. Statens vegvesen will then clarify the process with the Ministry of Transport and Tesla.\nEach figure is the chance that that step is reached by 31 December 2026:\n– The EU decision is formally adopted and published: 0 per cent\n– Norway confirms that the EU approval applies, or grants a national exemption: 0 per cent\n– Statens vegvesen gives the green light for Norwegian cars: 0 per cent\n– Tesla rolls out the update to Norwegian cars: 0 per cent"
+    "kommentar": "Our own assessment, not from Statens vegvesen. 1 day remains in December 2026. The EU documents are expected in mid-January 2027. Statens vegvesen will then clarify the process with the Ministry of Transport and Tesla.\nEach figure is the chance that that step is reached by 31 December 2026:\n– The EU decision is formally adopted and published: 0 per cent\n– Norway confirms that the EU approval applies, or grants a national exemption: 0 per cent\n– Statens vegvesen gives the green light for Norwegian cars: 0 per cent\n– Tesla rolls out the update to Norwegian cars: 0 per cent"
   },
   "series_02": {
     "merknad": "The new version of the UN regulation R171 (Series 02) is expected to enter into force in late January 2027. It is a long-term track alongside Article 39 and does not mean customer activation in Norway.",
@@ -284,11 +284,8 @@
   ],
   "sist_oppdatert_iso": "2026-12-29T11:49:00+01:00",
   "norge_daglig": {
-    "norsk_sha": "e671072168d7",
+    "norsk_sha": "e010162e9a9a",
     "dager": {
-      "2026-12-30": {
-        "kommentar": "Our own assessment, not from Statens vegvesen. 2 days remain in December 2026. The EU documents are expected in mid-January 2027. Statens vegvesen will then clarify the process with the Ministry of Transport and Tesla.\nEach figure is the chance that that step is reached by 31 December 2026:\n– The EU decision is formally adopted and published: 0 per cent\n– Norway confirms that the EU approval applies, or grants a national exemption: 0 per cent\n– Statens vegvesen gives the green light for Norwegian cars: 0 per cent\n– Tesla rolls out the update to Norwegian cars: 0 per cent"
-      },
       "2026-12-31": {
         "kommentar": "Our own assessment, not from Statens vegvesen. 1 day remains in December 2026. The EU documents are expected in mid-January 2027. Statens vegvesen will then clarify the process with the Ministry of Transport and Tesla.\nEach figure is the chance that that step is reached by 31 December 2026:\n– The EU decision is formally adopted and published: 0 per cent\n– Norway confirms that the EU approval applies, or grants a national exemption: 0 per cent\n– Statens vegvesen gives the green light for Norwegian cars: 0 per cent\n– Tesla rolls out the update to Norwegian cars: 0 per cent"
       },
@@ -465,6 +462,9 @@
       },
       "2027-02-27": {
         "kommentar": "Our own assessment, not from Statens vegvesen. 2 days remain in February 2027. The EU decision has not been published yet. Statens vegvesen will clarify the process with the Ministry of Transport and Tesla once it is published.\nEach figure is the chance that that step is reached by 28 February 2027:\n– The EU decision is formally adopted and published: 15 per cent\n– Norway confirms that the EU approval applies, or grants a national exemption: 1 per cent\n– Statens vegvesen gives the green light for Norwegian cars: 0 per cent\n– Tesla rolls out the update to Norwegian cars: 0 per cent"
+      },
+      "2027-02-28": {
+        "kommentar": "Our own assessment, not from Statens vegvesen. 1 day remains in February 2027. The EU decision has not been published yet. Statens vegvesen will clarify the process with the Ministry of Transport and Tesla once it is published.\nEach figure is the chance that that step is reached by 28 February 2027:\n– The EU decision is formally adopted and published: 8 per cent\n– Norway confirms that the EU approval applies, or grants a national exemption: 0 per cent\n– Statens vegvesen gives the green light for Norwegian cars: 0 per cent\n– Tesla rolls out the update to Norwegian cars: 0 per cent"
       }
     }
   }

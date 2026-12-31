@@ -129,7 +129,7 @@
   "norge_denne_maneden": {
     "prosent": 0,
     "etikett": "Sjanse for at du som eier Tesla i Norge kan bruke TAD før utgangen av {maaned_aar}",
-    "kommentar": "Vår egen vurdering, ikke fra Statens vegvesen. Det er 2 dager igjen av desember 2026. EU-dokumentene ventes i midten av januar 2027. Statens vegvesen vil deretter avklare prosessen med Samferdselsdepartementet og Tesla.\nHvert tall er sjansen for at det steget er nådd innen 31. desember 2026:\n– EU-beslutningen er formelt vedtatt og publisert: 0 %\n– Norge avklarer at EU-godkjenningen gjelder, eller gir nasjonalt unntak: 0 %\n– Statens vegvesen gir grønt lys for norske biler: 0 %\n– Tesla ruller ut oppdateringen til norske biler: 0 %"
+    "kommentar": "Vår egen vurdering, ikke fra Statens vegvesen. Det er 1 dag igjen av desember 2026. EU-dokumentene ventes i midten av januar 2027. Statens vegvesen vil deretter avklare prosessen med Samferdselsdepartementet og Tesla.\nHvert tall er sjansen for at det steget er nådd innen 31. desember 2026:\n– EU-beslutningen er formelt vedtatt og publisert: 0 %\n– Norge avklarer at EU-godkjenningen gjelder, eller gir nasjonalt unntak: 0 %\n– Statens vegvesen gir grønt lys for norske biler: 0 %\n– Tesla ruller ut oppdateringen til norske biler: 0 %"
   },
   "sjanse_historikk": [
     {
@@ -822,12 +822,8 @@
   ],
   "norge_daglig": {
     "modell_versjon": 3,
-    "generert_dato": "2026-12-30",
+    "generert_dato": "2026-12-31",
     "dager": {
-      "2026-12-30": {
-        "prosent": 0,
-        "kommentar": "Vår egen vurdering, ikke fra Statens vegvesen. Det er 2 dager igjen av desember 2026. EU-dokumentene ventes i midten av januar 2027. Statens vegvesen vil deretter avklare prosessen med Samferdselsdepartementet og Tesla.\nHvert tall er sjansen for at det steget er nådd innen 31. desember 2026:\n– EU-beslutningen er formelt vedtatt og publisert: 0 %\n– Norge avklarer at EU-godkjenningen gjelder, eller gir nasjonalt unntak: 0 %\n– Statens vegvesen gir grønt lys for norske biler: 0 %\n– Tesla ruller ut oppdateringen til norske biler: 0 %"
-      },
       "2026-12-31": {
         "prosent": 0,
         "kommentar": "Vår egen vurdering, ikke fra Statens vegvesen. Det er 1 dag igjen av desember 2026. EU-dokumentene ventes i midten av januar 2027. Statens vegvesen vil deretter avklare prosessen med Samferdselsdepartementet og Tesla.\nHvert tall er sjansen for at det steget er nådd innen 31. desember 2026:\n– EU-beslutningen er formelt vedtatt og publisert: 0 %\n– Norge avklarer at EU-godkjenningen gjelder, eller gir nasjonalt unntak: 0 %\n– Statens vegvesen gir grønt lys for norske biler: 0 %\n– Tesla ruller ut oppdateringen til norske biler: 0 %"
@@ -1063,6 +1059,10 @@
       "2027-02-27": {
         "prosent": 0,
         "kommentar": "Vår egen vurdering, ikke fra Statens vegvesen. Det er 2 dager igjen av februar 2027. EU-beslutningen er ikke publisert ennå. Statens vegvesen vil avklare prosessen med Samferdselsdepartementet og Tesla når den er publisert.\nHvert tall er sjansen for at det steget er nådd innen 28. februar 2027:\n– EU-beslutningen er formelt vedtatt og publisert: 15 %\n– Norge avklarer at EU-godkjenningen gjelder, eller gir nasjonalt unntak: 1 %\n– Statens vegvesen gir grønt lys for norske biler: 0 %\n– Tesla ruller ut oppdateringen til norske biler: 0 %"
+      },
+      "2027-02-28": {
+        "prosent": 0,
+        "kommentar": "Vår egen vurdering, ikke fra Statens vegvesen. Det er 1 dag igjen av februar 2027. EU-beslutningen er ikke publisert ennå. Statens vegvesen vil avklare prosessen med Samferdselsdepartementet og Tesla når den er publisert.\nHvert tall er sjansen for at det steget er nådd innen 28. februar 2027:\n– EU-beslutningen er formelt vedtatt og publisert: 8 %\n– Norge avklarer at EU-godkjenningen gjelder, eller gir nasjonalt unntak: 0 %\n– Statens vegvesen gir grønt lys for norske biler: 0 %\n– Tesla ruller ut oppdateringen til norske biler: 0 %"
       }
     }
   }
