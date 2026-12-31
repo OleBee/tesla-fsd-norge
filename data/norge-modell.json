@@ -18,8 +18,8 @@
   "steg": [
     {
       "id": "eu_publisert",
-      "navn_nb": "EU-beslutningen er formelt vedtatt og publisert",
-      "navn_en": "The EU decision is formally adopted and published",
+      "navn_nb": "EU publiserer den endelige beslutningen",
+      "navn_en": "The EU publishes its final decision",
       "fullfort_dato": null,
       "fullfort_kilde": null,
       "fordeling": {
@@ -36,8 +36,8 @@
     },
     {
       "id": "rettslig_grunnlag",
-      "navn_nb": "Norge avklarer at EU-godkjenningen gjelder, eller gir nasjonalt unntak",
-      "navn_en": "Norway confirms that the EU approval applies, or grants a national exemption",
+      "navn_nb": "Norge avklarer at godkjenningen gjelder her, eller gir unntak",
+      "navn_en": "Norway confirms that the approval applies here, or grants an exemption",
       "fullfort_dato": null,
       "fullfort_kilde": null,
       "fordeling_nasjonalt": {
@@ -69,8 +69,8 @@
     },
     {
       "id": "svv_gront_lys",
-      "navn_nb": "Statens vegvesen gir grønt lys for norske biler",
-      "navn_en": "Statens vegvesen gives the green light for Norwegian cars",
+      "navn_nb": "Statens vegvesen gir grønt lys",
+      "navn_en": "Statens vegvesen gives the green light",
       "fullfort_dato": null,
       "fullfort_kilde": null,
       "fordeling": {
@@ -88,8 +88,8 @@
     },
     {
       "id": "tesla_utrulling",
-      "navn_nb": "Tesla ruller ut oppdateringen til norske biler",
-      "navn_en": "Tesla rolls out the update to Norwegian cars",
+      "navn_nb": "Tesla ruller ut TAD til norske biler",
+      "navn_en": "Tesla rolls out TAD to Norwegian cars",
       "fullfort_dato": null,
       "fullfort_kilde": null,
       "fordeling": {

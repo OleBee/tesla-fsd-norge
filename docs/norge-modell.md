@@ -28,6 +28,16 @@ Modellen er helt deterministisk (eksakt diskret dag-for-dag-konvolusjon, ingen t
 
 Taket er **99 %** til redaksjonen registrerer `fullfort_dato` på `tesla_utrulling`. Fordi stegene kan overlappe eller skje i ulik rekkefølge, viser Norge-kortet marginalsjansen per steg uten en falsk multiplikasjonslinje.
 
+## Teksten for Norge
+
+Norge-boksen viser «Vårt anslag: rundt …» (medianen), «Mest sannsynlig mellom … og …» (midtre 50 %-intervall, 25.–75. persentil) og nedtellingen én gang. Nedtellingen bruker hele kalenderdager i norsk tid (Europe/Oslo) på alle sidene. Den viser én dag i entall og har egne tekster for selve dagen og for en dato som er passert.
+
+Brødteksten endres automatisk etter 15. januar 2027, når EU har publisert beslutningen, når et norsk steg er fullført og når Tesla har rullet ut TAD. Setningen om Sverige, Danmark og Finland tar bare med land som står som lansert i data/nedtelling.json. Hvis den daglige kjøringen er forsinket, bytter nettleseren selv ut setningen om midten av januar.
+
+Tallene og datoene for Norge er vår egen vurdering, ikke tall eller vedtak fra Statens vegvesen eller Tesla. Datoene er usikre, og sikkerheten står fortsatt som «lav». Utrullingen kan komme både før og etter perioden som vises.
+
+For Fords BlueCruise gikk det 469 dager fra Fords EU-kunngjøring 31. juli 2024 ([Ford Europa](https://media.ford.com/content/fordmedia/feu/en/news/2024/07/31/ford-bluecruise-hands-free-driving-technology-approved-for-custo.html)) til den norske pressemeldingen 12. november 2025 ([Ford Norge](https://ford-no.mynewsdesk.com/pressreleases/ford-bluecruise-godkjent-for-bruk-paa-norske-motorveier-3415374)). Vi vet ikke hvor mye av tiden som gikk til norsk saksbehandling, og hvor mye som gjaldt Fords egen utrulling. Statens vegvesen og Samferdselsdepartementet konkluderte til slutt med at EUs godkjenning gjaldt i Norge. Den eldre beregningen for Island og Liechtenstein bruker 470 dager fra 30. juli 2024.
+
 ## Faste signaler og anti-dobbelttelling
 
 `data/norge-modell.json` har en fast katalog under `signaler` for dokumenterte delfremskritt eller tilbakeslag:

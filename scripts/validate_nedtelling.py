@@ -138,8 +138,8 @@ def main():
             if c.get("utrulling_registrert"):
                 if "rullet ut" not in b.lower() and "rolled out" not in b.lower():
                     F(f"{n}: fullført utrulling må stå i begrunnelsen")
-            elif "50 %" not in b:
-                F(f"{n}: begrunnelse for norge_modell må forklare 50 %-sjansen")
+            elif "Datoen er vår egen vurdering." not in b:
+                F(f"{n}: begrunnelse for norge_modell må si at datoen er vår egen vurdering")
         else:
             for k in SPENN_FELT:
                 if k in c: F(f"{n}: «{k}» brukes bare for EØS-land og norge_modell")
