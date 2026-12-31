@@ -127,9 +127,9 @@
     "utrulling_innen": "2027-01-31"
   },
   "norge_denne_maneden": {
-    "prosent": 0,
+    "prosent": 8,
     "etikett": "Sjanse for at du som eier Tesla i Norge kan bruke TAD før utgangen av {maaned_aar}",
-    "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer i løpet av i dag, 31. desember:\n– EU publiserer den endelige beslutningen: 0 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 0 %\n– Statens vegvesen gir grønt lys: 0 %\n– Tesla ruller ut TAD til norske biler: 0 %"
+    "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 89 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 26 %\n– Statens vegvesen gir grønt lys: 10 %\n– Tesla ruller ut TAD til norske biler: 8 %"
   },
   "sjanse_historikk": [
     {
@@ -822,127 +822,123 @@
   ],
   "norge_daglig": {
     "modell_versjon": 3,
-    "generert_dato": "2026-12-31",
+    "generert_dato": "2027-01-01",
     "dager": {
-      "2026-12-31": {
-        "prosent": 0,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer i løpet av i dag, 31. desember:\n– EU publiserer den endelige beslutningen: 0 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 0 %\n– Statens vegvesen gir grønt lys: 0 %\n– Tesla ruller ut TAD til norske biler: 0 %"
-      },
       "2027-01-01": {
-        "prosent": 6,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 89 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 21 %\n– Statens vegvesen gir grønt lys: 8 %\n– Tesla ruller ut TAD til norske biler: 6 %"
+        "prosent": 8,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 89 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 26 %\n– Statens vegvesen gir grønt lys: 10 %\n– Tesla ruller ut TAD til norske biler: 8 %"
       },
       "2027-01-02": {
-        "prosent": 6,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 89 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 21 %\n– Statens vegvesen gir grønt lys: 8 %\n– Tesla ruller ut TAD til norske biler: 6 %"
+        "prosent": 8,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 89 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 26 %\n– Statens vegvesen gir grønt lys: 10 %\n– Tesla ruller ut TAD til norske biler: 8 %"
       },
       "2027-01-03": {
-        "prosent": 6,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 89 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 21 %\n– Statens vegvesen gir grønt lys: 8 %\n– Tesla ruller ut TAD til norske biler: 6 %"
+        "prosent": 8,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 89 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 26 %\n– Statens vegvesen gir grønt lys: 10 %\n– Tesla ruller ut TAD til norske biler: 8 %"
       },
       "2027-01-04": {
-        "prosent": 6,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 89 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 21 %\n– Statens vegvesen gir grønt lys: 7 %\n– Tesla ruller ut TAD til norske biler: 6 %"
+        "prosent": 8,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 89 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 26 %\n– Statens vegvesen gir grønt lys: 10 %\n– Tesla ruller ut TAD til norske biler: 8 %"
       },
       "2027-01-05": {
-        "prosent": 6,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 88 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 21 %\n– Statens vegvesen gir grønt lys: 7 %\n– Tesla ruller ut TAD til norske biler: 6 %"
+        "prosent": 8,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 88 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 26 %\n– Statens vegvesen gir grønt lys: 9 %\n– Tesla ruller ut TAD til norske biler: 8 %"
       },
       "2027-01-06": {
-        "prosent": 6,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 88 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 21 %\n– Statens vegvesen gir grønt lys: 7 %\n– Tesla ruller ut TAD til norske biler: 6 %"
+        "prosent": 8,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 88 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 26 %\n– Statens vegvesen gir grønt lys: 9 %\n– Tesla ruller ut TAD til norske biler: 8 %"
       },
       "2027-01-07": {
-        "prosent": 6,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 88 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 20 %\n– Statens vegvesen gir grønt lys: 7 %\n– Tesla ruller ut TAD til norske biler: 6 %"
+        "prosent": 7,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 88 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 25 %\n– Statens vegvesen gir grønt lys: 9 %\n– Tesla ruller ut TAD til norske biler: 7 %"
       },
       "2027-01-08": {
-        "prosent": 5,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 88 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 20 %\n– Statens vegvesen gir grønt lys: 7 %\n– Tesla ruller ut TAD til norske biler: 5 %"
+        "prosent": 7,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 88 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 25 %\n– Statens vegvesen gir grønt lys: 8 %\n– Tesla ruller ut TAD til norske biler: 7 %"
       },
       "2027-01-09": {
-        "prosent": 5,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 87 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 19 %\n– Statens vegvesen gir grønt lys: 6 %\n– Tesla ruller ut TAD til norske biler: 5 %"
+        "prosent": 6,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 87 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 24 %\n– Statens vegvesen gir grønt lys: 8 %\n– Tesla ruller ut TAD til norske biler: 6 %"
       },
       "2027-01-10": {
-        "prosent": 5,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 87 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 18 %\n– Statens vegvesen gir grønt lys: 6 %\n– Tesla ruller ut TAD til norske biler: 5 %"
+        "prosent": 6,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 87 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 23 %\n– Statens vegvesen gir grønt lys: 7 %\n– Tesla ruller ut TAD til norske biler: 6 %"
       },
       "2027-01-11": {
-        "prosent": 4,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 86 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 18 %\n– Statens vegvesen gir grønt lys: 5 %\n– Tesla ruller ut TAD til norske biler: 4 %"
+        "prosent": 5,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 86 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 22 %\n– Statens vegvesen gir grønt lys: 7 %\n– Tesla ruller ut TAD til norske biler: 5 %"
       },
       "2027-01-12": {
-        "prosent": 4,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 85 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 17 %\n– Statens vegvesen gir grønt lys: 5 %\n– Tesla ruller ut TAD til norske biler: 4 %"
+        "prosent": 5,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 85 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 21 %\n– Statens vegvesen gir grønt lys: 6 %\n– Tesla ruller ut TAD til norske biler: 5 %"
       },
       "2027-01-13": {
-        "prosent": 3,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 84 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 16 %\n– Statens vegvesen gir grønt lys: 4 %\n– Tesla ruller ut TAD til norske biler: 3 %"
+        "prosent": 4,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 84 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 20 %\n– Statens vegvesen gir grønt lys: 5 %\n– Tesla ruller ut TAD til norske biler: 4 %"
       },
       "2027-01-14": {
-        "prosent": 3,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 82 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 15 %\n– Statens vegvesen gir grønt lys: 4 %\n– Tesla ruller ut TAD til norske biler: 3 %"
+        "prosent": 4,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 82 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 18 %\n– Statens vegvesen gir grønt lys: 5 %\n– Tesla ruller ut TAD til norske biler: 4 %"
       },
       "2027-01-15": {
-        "prosent": 2,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 81 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 14 %\n– Statens vegvesen gir grønt lys: 3 %\n– Tesla ruller ut TAD til norske biler: 2 %"
+        "prosent": 3,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 81 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 17 %\n– Statens vegvesen gir grønt lys: 4 %\n– Tesla ruller ut TAD til norske biler: 3 %"
       },
       "2027-01-16": {
-        "prosent": 2,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 79 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 12 %\n– Statens vegvesen gir grønt lys: 3 %\n– Tesla ruller ut TAD til norske biler: 2 %"
+        "prosent": 3,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 79 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 16 %\n– Statens vegvesen gir grønt lys: 4 %\n– Tesla ruller ut TAD til norske biler: 3 %"
       },
       "2027-01-17": {
         "prosent": 2,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 77 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 11 %\n– Statens vegvesen gir grønt lys: 2 %\n– Tesla ruller ut TAD til norske biler: 2 %"
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 77 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 14 %\n– Statens vegvesen gir grønt lys: 3 %\n– Tesla ruller ut TAD til norske biler: 2 %"
       },
       "2027-01-18": {
-        "prosent": 1,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 75 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 10 %\n– Statens vegvesen gir grønt lys: 2 %\n– Tesla ruller ut TAD til norske biler: 1 %"
+        "prosent": 2,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 75 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 13 %\n– Statens vegvesen gir grønt lys: 3 %\n– Tesla ruller ut TAD til norske biler: 2 %"
       },
       "2027-01-19": {
         "prosent": 1,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 72 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 9 %\n– Statens vegvesen gir grønt lys: 2 %\n– Tesla ruller ut TAD til norske biler: 1 %"
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 72 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 12 %\n– Statens vegvesen gir grønt lys: 2 %\n– Tesla ruller ut TAD til norske biler: 1 %"
       },
       "2027-01-20": {
         "prosent": 1,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 70 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 8 %\n– Statens vegvesen gir grønt lys: 1 %\n– Tesla ruller ut TAD til norske biler: 1 %"
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 70 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 10 %\n– Statens vegvesen gir grønt lys: 2 %\n– Tesla ruller ut TAD til norske biler: 1 %"
       },
       "2027-01-21": {
         "prosent": 1,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 67 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 7 %\n– Statens vegvesen gir grønt lys: 1 %\n– Tesla ruller ut TAD til norske biler: 1 %"
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 67 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 9 %\n– Statens vegvesen gir grønt lys: 1 %\n– Tesla ruller ut TAD til norske biler: 1 %"
       },
       "2027-01-22": {
         "prosent": 1,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 63 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 6 %\n– Statens vegvesen gir grønt lys: 1 %\n– Tesla ruller ut TAD til norske biler: 1 %"
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 63 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 8 %\n– Statens vegvesen gir grønt lys: 1 %\n– Tesla ruller ut TAD til norske biler: 1 %"
       },
       "2027-01-23": {
         "prosent": 0,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 59 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 5 %\n– Statens vegvesen gir grønt lys: 1 %\n– Tesla ruller ut TAD til norske biler: 0 %"
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 59 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 7 %\n– Statens vegvesen gir grønt lys: 1 %\n– Tesla ruller ut TAD til norske biler: 0 %"
       },
       "2027-01-24": {
         "prosent": 0,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 55 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 5 %\n– Statens vegvesen gir grønt lys: 0 %\n– Tesla ruller ut TAD til norske biler: 0 %"
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 55 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 6 %\n– Statens vegvesen gir grønt lys: 1 %\n– Tesla ruller ut TAD til norske biler: 0 %"
       },
       "2027-01-25": {
         "prosent": 0,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 50 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 4 %\n– Statens vegvesen gir grønt lys: 0 %\n– Tesla ruller ut TAD til norske biler: 0 %"
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 50 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 5 %\n– Statens vegvesen gir grønt lys: 0 %\n– Tesla ruller ut TAD til norske biler: 0 %"
       },
       "2027-01-26": {
         "prosent": 0,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 45 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 3 %\n– Statens vegvesen gir grønt lys: 0 %\n– Tesla ruller ut TAD til norske biler: 0 %"
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 45 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 4 %\n– Statens vegvesen gir grønt lys: 0 %\n– Tesla ruller ut TAD til norske biler: 0 %"
       },
       "2027-01-27": {
         "prosent": 0,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 39 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 2 %\n– Statens vegvesen gir grønt lys: 0 %\n– Tesla ruller ut TAD til norske biler: 0 %"
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 39 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 3 %\n– Statens vegvesen gir grønt lys: 0 %\n– Tesla ruller ut TAD til norske biler: 0 %"
       },
       "2027-01-28": {
         "prosent": 0,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 33 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 2 %\n– Statens vegvesen gir grønt lys: 0 %\n– Tesla ruller ut TAD til norske biler: 0 %"
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 33 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 3 %\n– Statens vegvesen gir grønt lys: 0 %\n– Tesla ruller ut TAD til norske biler: 0 %"
       },
       "2027-01-29": {
         "prosent": 0,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 26 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 1 %\n– Statens vegvesen gir grønt lys: 0 %\n– Tesla ruller ut TAD til norske biler: 0 %"
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. januar:\n– EU publiserer den endelige beslutningen: 26 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 2 %\n– Statens vegvesen gir grønt lys: 0 %\n– Tesla ruller ut TAD til norske biler: 0 %"
       },
       "2027-01-30": {
         "prosent": 0,
@@ -950,95 +946,95 @@
       },
       "2027-01-31": {
         "prosent": 0,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer i løpet av i dag, 31. januar:\n– EU publiserer den endelige beslutningen: 9 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 0 %\n– Statens vegvesen gir grønt lys: 0 %\n– Tesla ruller ut TAD til norske biler: 0 %"
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer i løpet av i dag, 31. januar:\n– EU publiserer den endelige beslutningen: 9 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 1 %\n– Statens vegvesen gir grønt lys: 0 %\n– Tesla ruller ut TAD til norske biler: 0 %"
       },
       "2027-02-01": {
-        "prosent": 9,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 92 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 26 %\n– Statens vegvesen gir grønt lys: 11 %\n– Tesla ruller ut TAD til norske biler: 9 %"
+        "prosent": 11,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 92 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 32 %\n– Statens vegvesen gir grønt lys: 13 %\n– Tesla ruller ut TAD til norske biler: 11 %"
       },
       "2027-02-02": {
-        "prosent": 8,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 91 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 25 %\n– Statens vegvesen gir grønt lys: 10 %\n– Tesla ruller ut TAD til norske biler: 8 %"
+        "prosent": 10,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 91 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 31 %\n– Statens vegvesen gir grønt lys: 12 %\n– Tesla ruller ut TAD til norske biler: 10 %"
       },
       "2027-02-03": {
-        "prosent": 7,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 91 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 24 %\n– Statens vegvesen gir grønt lys: 9 %\n– Tesla ruller ut TAD til norske biler: 7 %"
+        "prosent": 9,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 91 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 29 %\n– Statens vegvesen gir grønt lys: 11 %\n– Tesla ruller ut TAD til norske biler: 9 %"
       },
       "2027-02-04": {
-        "prosent": 7,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 90 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 22 %\n– Statens vegvesen gir grønt lys: 8 %\n– Tesla ruller ut TAD til norske biler: 7 %"
+        "prosent": 8,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 90 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 28 %\n– Statens vegvesen gir grønt lys: 10 %\n– Tesla ruller ut TAD til norske biler: 8 %"
       },
       "2027-02-05": {
-        "prosent": 6,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 89 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 21 %\n– Statens vegvesen gir grønt lys: 7 %\n– Tesla ruller ut TAD til norske biler: 6 %"
+        "prosent": 8,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 89 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 26 %\n– Statens vegvesen gir grønt lys: 9 %\n– Tesla ruller ut TAD til norske biler: 8 %"
       },
       "2027-02-06": {
-        "prosent": 5,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 87 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 20 %\n– Statens vegvesen gir grønt lys: 7 %\n– Tesla ruller ut TAD til norske biler: 5 %"
+        "prosent": 7,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 87 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 25 %\n– Statens vegvesen gir grønt lys: 8 %\n– Tesla ruller ut TAD til norske biler: 7 %"
       },
       "2027-02-07": {
-        "prosent": 5,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 86 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 19 %\n– Statens vegvesen gir grønt lys: 6 %\n– Tesla ruller ut TAD til norske biler: 5 %"
+        "prosent": 6,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 86 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 23 %\n– Statens vegvesen gir grønt lys: 7 %\n– Tesla ruller ut TAD til norske biler: 6 %"
       },
       "2027-02-08": {
-        "prosent": 4,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 85 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 17 %\n– Statens vegvesen gir grønt lys: 5 %\n– Tesla ruller ut TAD til norske biler: 4 %"
+        "prosent": 5,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 85 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 22 %\n– Statens vegvesen gir grønt lys: 7 %\n– Tesla ruller ut TAD til norske biler: 5 %"
       },
       "2027-02-09": {
-        "prosent": 4,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 83 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 16 %\n– Statens vegvesen gir grønt lys: 5 %\n– Tesla ruller ut TAD til norske biler: 4 %"
+        "prosent": 5,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 83 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 20 %\n– Statens vegvesen gir grønt lys: 6 %\n– Tesla ruller ut TAD til norske biler: 5 %"
       },
       "2027-02-10": {
-        "prosent": 3,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 82 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 15 %\n– Statens vegvesen gir grønt lys: 4 %\n– Tesla ruller ut TAD til norske biler: 3 %"
+        "prosent": 4,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 82 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 19 %\n– Statens vegvesen gir grønt lys: 5 %\n– Tesla ruller ut TAD til norske biler: 4 %"
       },
       "2027-02-11": {
         "prosent": 3,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 80 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 14 %\n– Statens vegvesen gir grønt lys: 3 %\n– Tesla ruller ut TAD til norske biler: 3 %"
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 80 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 17 %\n– Statens vegvesen gir grønt lys: 4 %\n– Tesla ruller ut TAD til norske biler: 3 %"
       },
       "2027-02-12": {
-        "prosent": 2,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 78 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 13 %\n– Statens vegvesen gir grønt lys: 3 %\n– Tesla ruller ut TAD til norske biler: 2 %"
+        "prosent": 3,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 78 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 16 %\n– Statens vegvesen gir grønt lys: 4 %\n– Tesla ruller ut TAD til norske biler: 3 %"
       },
       "2027-02-13": {
         "prosent": 2,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 76 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 11 %\n– Statens vegvesen gir grønt lys: 3 %\n– Tesla ruller ut TAD til norske biler: 2 %"
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 76 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 14 %\n– Statens vegvesen gir grønt lys: 3 %\n– Tesla ruller ut TAD til norske biler: 2 %"
       },
       "2027-02-14": {
         "prosent": 2,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 73 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 10 %\n– Statens vegvesen gir grønt lys: 2 %\n– Tesla ruller ut TAD til norske biler: 2 %"
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 73 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 13 %\n– Statens vegvesen gir grønt lys: 3 %\n– Tesla ruller ut TAD til norske biler: 2 %"
       },
       "2027-02-15": {
-        "prosent": 1,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 71 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 9 %\n– Statens vegvesen gir grønt lys: 2 %\n– Tesla ruller ut TAD til norske biler: 1 %"
+        "prosent": 2,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 71 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 12 %\n– Statens vegvesen gir grønt lys: 2 %\n– Tesla ruller ut TAD til norske biler: 2 %"
       },
       "2027-02-16": {
         "prosent": 1,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 68 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 8 %\n– Statens vegvesen gir grønt lys: 1 %\n– Tesla ruller ut TAD til norske biler: 1 %"
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 68 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 10 %\n– Statens vegvesen gir grønt lys: 2 %\n– Tesla ruller ut TAD til norske biler: 1 %"
       },
       "2027-02-17": {
         "prosent": 1,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 65 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 7 %\n– Statens vegvesen gir grønt lys: 1 %\n– Tesla ruller ut TAD til norske biler: 1 %"
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 65 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 9 %\n– Statens vegvesen gir grønt lys: 1 %\n– Tesla ruller ut TAD til norske biler: 1 %"
       },
       "2027-02-18": {
         "prosent": 1,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 61 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 6 %\n– Statens vegvesen gir grønt lys: 1 %\n– Tesla ruller ut TAD til norske biler: 1 %"
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 61 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 8 %\n– Statens vegvesen gir grønt lys: 1 %\n– Tesla ruller ut TAD til norske biler: 1 %"
       },
       "2027-02-19": {
-        "prosent": 0,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 58 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 5 %\n– Statens vegvesen gir grønt lys: 1 %\n– Tesla ruller ut TAD til norske biler: 0 %"
+        "prosent": 1,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 58 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 7 %\n– Statens vegvesen gir grønt lys: 1 %\n– Tesla ruller ut TAD til norske biler: 1 %"
       },
       "2027-02-20": {
         "prosent": 0,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 54 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 5 %\n– Statens vegvesen gir grønt lys: 1 %\n– Tesla ruller ut TAD til norske biler: 0 %"
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 54 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 6 %\n– Statens vegvesen gir grønt lys: 1 %\n– Tesla ruller ut TAD til norske biler: 0 %"
       },
       "2027-02-21": {
         "prosent": 0,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 50 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 4 %\n– Statens vegvesen gir grønt lys: 0 %\n– Tesla ruller ut TAD til norske biler: 0 %"
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 50 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 5 %\n– Statens vegvesen gir grønt lys: 0 %\n– Tesla ruller ut TAD til norske biler: 0 %"
       },
       "2027-02-22": {
         "prosent": 0,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 45 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 3 %\n– Statens vegvesen gir grønt lys: 0 %\n– Tesla ruller ut TAD til norske biler: 0 %"
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 45 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 4 %\n– Statens vegvesen gir grønt lys: 0 %\n– Tesla ruller ut TAD til norske biler: 0 %"
       },
       "2027-02-23": {
         "prosent": 0,
@@ -1046,7 +1042,7 @@
       },
       "2027-02-24": {
         "prosent": 0,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 35 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 2 %\n– Statens vegvesen gir grønt lys: 0 %\n– Tesla ruller ut TAD til norske biler: 0 %"
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 35 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 3 %\n– Statens vegvesen gir grønt lys: 0 %\n– Tesla ruller ut TAD til norske biler: 0 %"
       },
       "2027-02-25": {
         "prosent": 0,
@@ -1054,7 +1050,7 @@
       },
       "2027-02-26": {
         "prosent": 0,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 22 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 1 %\n– Statens vegvesen gir grønt lys: 0 %\n– Tesla ruller ut TAD til norske biler: 0 %"
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 28. februar:\n– EU publiserer den endelige beslutningen: 22 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 2 %\n– Statens vegvesen gir grønt lys: 0 %\n– Tesla ruller ut TAD til norske biler: 0 %"
       },
       "2027-02-27": {
         "prosent": 0,
@@ -1062,7 +1058,11 @@
       },
       "2027-02-28": {
         "prosent": 0,
-        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer i løpet av i dag, 28. februar:\n– EU publiserer den endelige beslutningen: 8 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 0 %\n– Statens vegvesen gir grønt lys: 0 %\n– Tesla ruller ut TAD til norske biler: 0 %"
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer i løpet av i dag, 28. februar:\n– EU publiserer den endelige beslutningen: 8 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 1 %\n– Statens vegvesen gir grønt lys: 0 %\n– Tesla ruller ut TAD til norske biler: 0 %"
+      },
+      "2027-03-01": {
+        "prosent": 13,
+        "kommentar": "Vår egen vurdering – ikke fra Statens vegvesen. EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.\nSå stor er sjansen for at dette skjer innen 31. mars:\n– EU publiserer den endelige beslutningen: 90 %\n– Norge avklarer at godkjenningen gjelder her, eller gir unntak: 33 %\n– Statens vegvesen gir grønt lys: 14 %\n– Tesla ruller ut TAD til norske biler: 13 %"
       }
     }
   }

@@ -8,7 +8,8 @@ godkjente land stemmer med data/status.json, at alle land har en dato og
 metode, og at modellerte datoer stemmer med scripts/modell_nedtelling.py.
 """
 import json, math, os, re, statistics, sys
-from datetime import date, datetime
+from datetime import date, datetime, timezone
+from zoneinfo import ZoneInfo
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import modell_nedtelling
@@ -84,7 +85,11 @@ def main():
             for u in k:
                 if not isinstance(u, str) or not u.startswith("https://"): F(f"{n}: kilde er ikke https-URL: {u!r}")
         so = ymd(c.get("sist_oppdatert"), f"{n} sist_oppdatert")
-        if so and so > today: F(f"{n}: sist_oppdatert i fremtiden")
+        # Norge-modellen skriver datoen i norsk tid, også når CI kjører i UTC.
+        sjekk_dag = today
+        if c.get("iso") == "NO" and "--today" not in sys.argv:
+            sjekk_dag = datetime.now(timezone.utc).astimezone(ZoneInfo("Europe/Oslo")).date()
+        if so and so > sjekk_dag: F(f"{n}: sist_oppdatert i fremtiden")
         e = c.get("estimert_dato")
         ed = None
         if e is not None:
