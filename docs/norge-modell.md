@@ -19,10 +19,10 @@ Andre land i nedtellingen (inkludert Island og Liechtenstein) håndteres fortsat
 
 Modellen er helt deterministisk (eksakt diskret dag-for-dag-konvolusjon, ingen tilfeldig Monte Carlo-støy) med to spor som tillater **overlapp** og **annen rekkefølge**:
 
-1. **Nasjonalt spor før EU-publisering** (basisandel **8 %**, skjønn; justert til **12 %** med aktivt Sverige-signal): Norge aksepterer Nederlands foreløpige godkjenning før EU-dokumentene publiseres.
-2. **Hovedspor etter EU-publisering** (basisandel **92 %**; **88 %** i dag):
-   - **Rask norsk avklaring** (basis **58 %** av hovedsporet, skjønn; **55 %** etter aktive signaler): SVV og departementet legger til grunn at EU-godkjenningen gjelder via bilforskriften § 3-1 uten egen EØS-komitébehandling (median **24 dager**, `min_dager = 0`, skjønn).
-   - **Treg norsk avklaring** (**45 %** av hovedsporet i dag): EØS-innlemmelse, forskriftsendring eller vilkårsstrid (median **165 dager**, `min_dager = 20`, skjønn).
+1. **Nasjonalt spor før EU-publisering** (basisandel **12 %**, skjønn; justert til **16 %** med aktivt Sverige-signal): Norge aksepterer Nederlands foreløpige godkjenning før EU-dokumentene publiseres.
+2. **Hovedspor etter EU-publisering** (basisandel **88 %**; **84 %** per 1.1.2027):
+   - **Rask norsk avklaring** (basis **72 %** av hovedsporet, skjønn; **69 %** etter aktive signaler): SVV og departementet legger til grunn at EU-godkjenningen gjelder via bilforskriften § 3-1 uten egen EØS-komitébehandling (median **24 dager**, `min_dager = 0`, skjønn).
+   - **Treg norsk avklaring** (**31 %** av hovedsporet per 1.1.2027): EØS-innlemmelse, forskriftsendring eller vilkårsstrid (median **165 dager**, `min_dager = 20`, skjønn).
 3. **SVV grønt lys** (`svv_gront_lys`): basismedian **14 dager** (`min_dager = 0`, så den kan skje samme dag som rettslig avklaring; skjønn).
 4. **Tesla-utrulling** (`tesla_utrulling`): median **2,0 dager** (`min_dager = 0`), kalibrert mot observert EU-median på 2 dager i `data/nedtelling.json`.
 
@@ -37,6 +37,17 @@ Brødteksten endres automatisk etter 15. januar 2027, når EU har publisert besl
 Tallene og datoene for Norge er vår egen vurdering, ikke tall eller vedtak fra Statens vegvesen eller Tesla. Datoene er usikre, og sikkerheten står fortsatt som «lav». Utrullingen kan komme både før og etter perioden som vises.
 
 For Fords BlueCruise gikk det 469 dager fra Fords EU-kunngjøring 31. juli 2024 ([Ford Europa](https://media.ford.com/content/fordmedia/feu/en/news/2024/07/31/ford-bluecruise-hands-free-driving-technology-approved-for-custo.html)) til den norske pressemeldingen 12. november 2025 ([Ford Norge](https://ford-no.mynewsdesk.com/pressreleases/ford-bluecruise-godkjent-for-bruk-paa-norske-motorveier-3415374)). Vi vet ikke hvor mye av tiden som gikk til norsk saksbehandling, og hvor mye som gjaldt Fords egen utrulling. Statens vegvesen og Samferdselsdepartementet konkluderte til slutt med at EUs godkjenning gjaldt i Norge. Den eldre beregningen for Island og Liechtenstein bruker 470 dager fra 30. juli 2024.
+
+## Redaksjonell endring 1.1.2027
+
+Endringen 1.1.2027 er redaksjonens vurdering, ikke et resultat av nye kilder eller nye signaler.
+
+| Parameter | Før | Etter |
+|---|---|---|
+| spor.nasjonalt_for_eu_basis_andel | 8 % | 12 % |
+| spor.rask_avklaring_basis_andel | 58 % | 72 % |
+
+Redaksjonen vurderer det som noe mer sannsynlig at Norge følger Sverige raskere, og at Norge etter EU-publiseringen legger til grunn at godkjenningen gjelder gjennom bilforskriften § 3-1. Det finnes fortsatt ingen kilde som sier at Norge kan godta Nederlands foreløpige godkjenning slik Sverige gjorde, og Statens vegvesen og departementet har forbehold. Det trege sporet er derfor beholdt. Tidsfordelingene, alle signaler og Teslas utrulling (2 dager, kalibrert mot andre land) er uendret. Per 1.1.2027 flyttet dette medianen fra 3. april 2027 til 16. mars 2027.
 
 ## Faste signaler og anti-dobbelttelling
 

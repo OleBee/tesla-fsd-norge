@@ -5,14 +5,15 @@
   "etikett_nb": "Sjanse for at du som eier Tesla i Norge kan bruke TAD før utgangen av {maaned_aar}",
   "etikett_en": "Chance that you as a Tesla owner in Norway can use TAD before the end of {month_year}",
   "spor": {
-    "nasjonalt_for_eu_basis_andel": 0.08,
-    "rask_avklaring_basis_andel": 0.58,
-    "skjonn_merknad": "Andelene for nasjonalt spor før EU-publisering (basis 8 %) og rask norsk avklaring etter EU-publisering via bilforskriften § 3-1 uten egen EØS-komitébehandling (basis 58 %) er redaksjonelt skjønn, justert av dokumenterte signaler.",
+    "nasjonalt_for_eu_basis_andel": 0.12,
+    "rask_avklaring_basis_andel": 0.72,
+    "skjonn_merknad": "Andelene for nasjonalt spor før EU-publisering (basis 12 %) og rask norsk avklaring etter EU-publisering via bilforskriften § 3-1 uten egen EØS-komitébehandling (basis 72 %) er redaksjonelt skjønn, justert av dokumenterte signaler.",
     "kilder": [
       "https://lovdata.no/dokument/SF/forskrift/2022-06-28-1233",
       "https://www.efta.int/eea-lex/32018r0858",
       "https://ford-no.mynewsdesk.com/pressreleases/ford-bluecruise-godkjent-for-bruk-paa-norske-motorveier-3415374",
-      "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/"
+      "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/",
+      "Redaksjonens vurdering 1.1.2027: basisandelen for nasjonalt spor før EU-publisering (nasjonalt_for_eu_basis_andel) er endret fra 8 % til 12 %, og basisandelen for rask norsk avklaring (rask_avklaring_basis_andel) fra 58 % til 72 %. Redaksjonen vurderer det som noe mer sannsynlig at Norge følger Sverige raskere, og at Norge raskt legger til grunn at EU-godkjenningen gjelder gjennom bilforskriften § 3-1. Endringen bygger på redaksjonelt skjønn, ikke på nye kilder."
     ]
   },
   "steg": [
