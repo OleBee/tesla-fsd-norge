@@ -412,8 +412,8 @@
       prosent: nm.prosent,
       etikett: nm.etikett,
       kommentar: EN
-        ? "Our own assessment – not from Statens vegvesen. Daily figures for {month_year} are updating."
-        : "Vår egen vurdering – ikke fra Statens vegvesen. Daglige tall for {maaned_aar} oppdateres."
+        ? "Our own assessment – not from Statens vegvesen. We are updating the figures for {month_year}."
+        : "Vår egen vurdering – ikke fra Statens vegvesen. Vi oppdaterer tallene for {maaned_aar}."
     };
   }
   function planleggNorgeBytte(data, igjen) {
@@ -451,7 +451,14 @@
       setChance("kort-norge", "norge-tall", "norge-fyll", nm.prosent);
     }
     if (nm.etikett) setText("norge-etikett", fyllMaanedAar(nm.etikett, EN));
-    if (nm.kommentar) setText("norge-note", fyllMaanedAar(nm.kommentar, EN));
+    if (nm.kommentar) {
+      var noTekst = nm.kommentar;
+      if (osloYmd() > "2027-01-15") {
+        noTekst = noTekst.replace("EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.", "EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.");
+        noTekst = noTekst.replace("The EU documents are expected in mid-January. Statens vegvesen will then settle the next steps with the Ministry of Transport and Tesla.", "The EU documents have not yet been published. Once they are, Statens vegvesen will settle the next steps with the Ministry of Transport and Tesla.");
+      }
+      setText("norge-note", fyllMaanedAar(noTekst, EN));
+    }
 
     var tm = data.tcmv || {};
     if (tm.neste_iso) state.tcmvIso = tm.neste_iso;
@@ -503,11 +510,16 @@
     if (!nt || !nt.land) return;
     var no = nt.land.filter(function (c) { return c.iso === "NO"; })[0];
     if (!no || !no.estimert_tidligst || !no.estimert_senest) return;
-    var fra = fmtMonth(no.estimert_tidligst);
-    setText("norge-spenn", fra.charAt(0).toUpperCase() + fra.slice(1) + " – " + fmtMonth(no.estimert_senest));
-    setText("norge-spenn-tidligst", fmtDay(no.estimert_tidligst));
-    setText("norge-spenn-senest", fmtDay(no.estimert_senest));
-    if (nt.modell && nt.modell.eos_etterslep_dager != null) setText("norge-spenn-dager", String(nt.modell.eos_etterslep_dager));
+    var eng = EN;
+    var mnd = eng ? ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"] : ["januar", "februar", "mars", "april", "mai", "juni", "juli", "august", "september", "oktober", "november", "desember"];
+    function noDato(ymd, kort) {
+      if (!ymd) return "";
+      var p = ymd.split("-");
+      return Number(p[2]) + (eng ? " " : ". ") + mnd[Number(p[1]) - 1] + (kort ? "" : " " + Number(p[0]));
+    }
+    setText("norge-spenn", (eng ? "Our estimate: around " : "Vårt anslag: rundt ") + noDato(no.estimert_dato));
+    setText("norge-spenn-tidligst", noDato(no.estimert_tidligst, no.estimert_tidligst.slice(0, 4) === no.estimert_senest.slice(0, 4)));
+    setText("norge-spenn-senest", noDato(no.estimert_senest));
   }
 
   function applySvv(svv) {

@@ -367,10 +367,14 @@
     if (d == null) return "";
     if (d < 0) return L.passertKort;
     var enhet = d === 1 ? L.dag : L.dager;
-    if (med) return d + " " + enhet + (EN ? " to the date half the chance lies before" : " til datoen der halvparten av sjansen ligger før");
+    if (med) return d + " " + enhet + (EN ? " until TAD" : " til TAD");
     return (spenn ? L.fra : "") + d + " " + enhet + L.tilUtrulling;
   }
   function daysPillHtml(c, isNorge) {
+    if (c.iso === "NO" && c.modell_type === "norge_modell" && c.estimert_dato && !c.utrulling_registrert && c.status !== "lansert") {
+      var nd = daysUntilOslo(c.estimert_dato);
+      return '<div class="nt-days is-norge" data-days-target="' + esc(c.estimert_dato) + '" data-days-median="1" data-days-norge="1">' + esc(norgeNedtelling(nd, c.estimert_dato)) + "</div>";
+    }
     if (c.status === "lansert" || c.utrulling_registrert) return '<div class="nt-days is-done">' + esc(L.utrullet) + "</div>";
     var isNoMod = c.modell_type === "norge_modell";
     var spenn = !isNoMod && !!(c.estimert_tidligst && c.estimert_senest);
@@ -396,7 +400,72 @@
   }
 
   /* Samme kortinnhold som cardHtml() i /nedtelling/ */
+  function norgeDato(ymd, utenAar) {
+    if (!ymd) return "";
+    var mnd = EN
+      ? ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+      : ["januar", "februar", "mars", "april", "mai", "juni", "juli", "august", "september", "oktober", "november", "desember"];
+    var p = ymd.split("-");
+    return Number(p[2]) + (EN ? " " : ". ") + mnd[Number(p[1]) - 1] + (utenAar ? "" : " " + Number(p[0]));
+  }
+  function norgeNedtelling(d, ymd) {
+    var dato = norgeDato(ymd);
+    if (d < 0) return EN ? dato + " has passed – we are still waiting for TAD" : dato + " er passert – vi venter fortsatt på TAD";
+    if (d === 0) return EN ? "The date is today – we are waiting for TAD" : "Datoen er i dag – vi venter på TAD";
+    if (EN) return d + (d === 1 ? " day until " : " days until ") + dato;
+    return d + (d === 1 ? " dag til " : " dager til ") + dato;
+  }
+  function norgeTekstDag(tekst) {
+    var t = todayYmdOslo();
+    var idag = t[0] + "-" + String(t[1]).padStart(2, "0") + "-" + String(t[2]).padStart(2, "0");
+    if (idag <= "2027-01-15") return tekst || "";
+    return (tekst || "").replace(
+      "EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.",
+      "EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla."
+    ).replace(
+      "The EU documents are expected in mid-January. Statens vegvesen will then settle the next steps with the Ministry of Transport and Tesla.",
+      "The EU documents have not yet been published. Once they are, Statens vegvesen will settle the next steps with the Ministry of Transport and Tesla."
+    );
+  }
+  function norgeKortHtml(c) {
+    var en = EN;
+    var rulletUt = c.status === "lansert" || c.utrulling_registrert;
+    var tittel;
+    if (rulletUt) tittel = en ? "Norway: TAD has rolled out" : "Norge: TAD er rullet ut";
+    else if (c.norge_gront_lys) tittel = en ? "Norway: awaiting rollout" : "Norge: venter på utrulling";
+    else tittel = en ? "Norway: awaiting approval" : "Norge: venter på godkjenning";
+    var h = '<div class="nt-head"><span class="nt-land">' + esc(tittel) + "</span></div>";
+    if (!rulletUt && c.estimert_dato) {
+      h += '<div class="nt-big">' + (en ? "Our estimate: around " : "Vårt anslag: rundt ") + esc(norgeDato(c.estimert_dato)) + "</div>";
+      if (c.estimert_tidligst && c.estimert_senest) {
+        var sammeAar = c.estimert_tidligst.slice(0, 4) === c.estimert_senest.slice(0, 4);
+        h += '<div class="nt-norge-periode">' + (en ? "Most likely between " : "Mest sannsynlig mellom ") +
+          esc(norgeDato(c.estimert_tidligst, sammeAar)) + (en ? " and " : " og ") +
+          esc(norgeDato(c.estimert_senest)) + "</div>";
+      }
+      var d = daysUntilOslo(c.estimert_dato);
+      h += '<div class="nt-norge-cd" data-norge-cd="' + esc(c.estimert_dato) + '">' + esc(norgeNedtelling(d, c.estimert_dato)) + "</div>";
+    }
+    h += '<p class="nt-why" data-norge-tekst="1">' + esc(norgeTekstDag(c.begrunnelse)) + "</p>";
+    h += '<div class="nt-foot"><span>' + (en ? "Checked " : "Sjekket ") + esc(norgeDato(c.sist_oppdatert)) + "</span></div>";
+    h += '<div class="nt-foot">' + (en ? "Sources: " : "Kilder: ") + sourcesHtml(c.kilder) + "</div>";
+    return h;
+  }
+  function norgeTick(el) {
+    var cd = el.querySelector("[data-norge-cd]");
+    var tekst = el.querySelector("[data-norge-tekst]");
+    if (cd) {
+      var dato = cd.getAttribute("data-norge-cd");
+      cd.textContent = norgeNedtelling(daysUntilOslo(dato), dato);
+    }
+    if (tekst && tekst.textContent !== norgeTekstDag(tekst.textContent)) {
+      tekst.textContent = norgeTekstDag(tekst.textContent);
+    }
+    return !!(cd || tekst);
+  }
+
   function cardHtml(c, isNorge) {
+    if (c.iso === "NO" && (c.modell_type === "norge_modell" || c.status === "lansert" || c.utrulling_registrert)) return norgeKortHtml(c);
     var st = STATUS[c.status] || STATUS.ukjent;
     var h = '<div class="nt-head"><span class="nt-iso">' + esc(c.iso) + "</span>" +
       '<span class="nt-land">' + esc(c.land) + "</span>" +
@@ -420,16 +489,13 @@
       var steg = c.metode === "modell" && c.modell_steg
         ? '<span class="nt-steg">' + (isNoMod ? (EN ? "· Norway model" : "· Norge-modell") : L.modellsteg + esc(L.steg[c.modell_steg] || c.modell_steg)) + "</span>" : "";
       var spenn = !!(c.estimert_tidligst && c.estimert_senest);
-      if (isNoMod && spenn) {
-        h += '<div class="nt-big nt-spenn">' + esc(cap(fmtMonth(c.estimert_tidligst))) + " – " + esc(fmtMonth(c.estimert_senest)) + "</div>" +
-          '<div class="nt-when">' + tag + (EN ? "50% chance: " : "50 % sjanse: ") + esc(fmtDate(c.estimert_tidligst)) + " – " + esc(fmtDate(c.estimert_senest)) + (EN ? " · half the chance lies before " : " · halvparten av sjansen ligger før ") + esc(fmtDate(c.estimert_dato)) + " " + steg + "</div>";
-      } else if (spenn) {
+      if (spenn) {
         h += '<div class="nt-big nt-spenn">' + esc(cap(fmtMonth(c.estimert_tidligst))) + " – " + esc(fmtMonth(c.estimert_senest)) + "</div>" +
           '<div class="nt-when">' + tag + L.tidligst + esc(fmtDate(c.estimert_tidligst)) + L.senest + esc(fmtDate(c.estimert_senest)) + steg + "</div>";
       } else {
         h += '<div class="nt-when">' + tag + esc(fmtDate(c.estimert_dato)) + steg + "</div>";
       }
-      h += (isNoMod ? '<div class="nt-when nt-cd-lbl">' + (EN ? "Countdown to the date half the chance lies before" : "Nedtelling til datoen der halvparten av sjansen ligger før") + "</div>" : (spenn ? '<div class="nt-when nt-cd-lbl">' + L.tilTidligste + "</div>" : "")) +
+      h += (spenn ? '<div class="nt-when nt-cd-lbl">' + L.tilTidligste + "</div>" : "") +
         '<div class="units" data-target="' + esc(c.estimert_dato) + '" aria-live="polite">' +
         '<div class="unit"><span class="n" data-part="days">––</span><span class="u">' + L.dager + '</span></div>' +
         '<div class="unit"><span class="n" data-part="hours">––</span><span class="u">' + L.timer + '</span></div>' +
@@ -466,13 +532,14 @@
   function tick() {
     var now = new Date();
     cards.forEach(function (el) {
+      if (norgeTick(el)) return;
       var dp = el.querySelector(".nt-days[data-days-target]");
       if (dp) {
         var d = daysUntilOslo(dp.getAttribute("data-days-target"));
         var sp = dp.getAttribute("data-days-spenn") === "1";
         var med = dp.getAttribute("data-days-median") === "1";
         var no = dp.getAttribute("data-days-norge") === "1";
-        dp.textContent = daysLabel(d, sp, med);
+        dp.textContent = med ? norgeNedtelling(d, dp.getAttribute("data-days-target")) : daysLabel(d, sp, med);
         dp.className = "nt-days" + (d < 0 ? " is-passed" : (no ? " is-norge" : ""));
       }
       var u = el.querySelector(".units[data-target]");

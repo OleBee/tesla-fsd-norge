@@ -223,3 +223,8 @@
 .badge.s-ukjent i { background: #6b7588; }
 .badge.est-tag { color: var(--peach); border-color: rgba(223, 159, 112, .35); }
 .badge.mod-tag { color: var(--lavender); border-color: rgba(167, 139, 250, .4); }
+
+/* Norge-boksen */
+.nt-norge-periode { font-size: 15px; line-height: 1.5; margin: 6px 0 0; }
+.nt-norge-cd { display: inline-block; margin: 14px 0 4px; padding: 8px 14px; border-radius: 12px; font-size: 18px; line-height: 1.35; font-weight: 600; background: rgba(205, 98, 106, .16); color: #ffd4d8; }
+.nt-card.is-norge .nt-why[data-norge-tekst] { font-size: 14px; color: #c5cddb; }

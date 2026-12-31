@@ -409,6 +409,66 @@ def _norge_kundegodkjent() -> bool:
         return False
 
 
+def _nordiske_med_tad() -> tuple[str, str]:
+    """Bygger setningen om naboland fra landene som står som lansert i nedtelling.json."""
+    nedt = json.loads(NEDT_PATH.read_text(encoding="utf-8"))
+    lansert = {c.get("iso") for c in nedt.get("land") or [] if c.get("status") == "lansert"}
+    valgt = [(nb, en) for iso, nb, en in (
+        ("SE", "Sverige", "Sweden"),
+        ("DK", "Danmark", "Denmark"),
+        ("FI", "Finland", "Finland"),
+    ) if iso in lansert]
+
+    def join(navn, og):
+        if len(navn) <= 1:
+            return "".join(navn)
+        return ", ".join(navn[:-1]) + " " + og + " " + navn[-1]
+
+    if not valgt:
+        return "", ""
+    return (
+        join([x[0] for x in valgt], "og") + " har allerede TAD.",
+        join([x[1] for x in valgt], "and") + (" already has TAD." if len(valgt) == 1 else " already have TAD."),
+    )
+
+
+def _prosess_tekst(done: dict, today: date) -> tuple[str, str]:
+    """Lesertekst om hvor saken står, lik for Norge-boksen og sjansekortet."""
+    if done["tesla_utrulling"] is not None:
+        d = done["tesla_utrulling"]
+        return (
+            f"Tesla rullet ut TAD til norske biler {nb_dato(d)}.",
+            f"Tesla rolled out TAD to Norwegian cars on {en_dato(d)}.",
+        )
+    if done["svv_gront_lys"] is not None:
+        d = done["svv_gront_lys"]
+        return (
+            f"Statens vegvesen ga grønt lys {nb_dato(d)}. Nå venter vi på at Tesla ruller ut TAD til norske biler.",
+            f"Statens vegvesen gave the green light on {en_dato(d)}. We are now waiting for Tesla to roll out TAD to Norwegian cars.",
+        )
+    if done["rettslig_grunnlag"] is not None:
+        d = done["rettslig_grunnlag"]
+        return (
+            f"Norge har avklart at godkjenningen gjelder her, eller gitt unntak. Dette ble registrert {nb_dato(d)}, og nå venter vi på grønt lys fra Statens vegvesen.",
+            f"Norway has confirmed that the approval applies here, or granted an exemption. This was recorded on {en_dato(d)}, and we are now waiting for the green light from Statens vegvesen.",
+        )
+    if done["eu_publisert"] is not None:
+        d = done["eu_publisert"]
+        return (
+            f"EU publiserte den endelige beslutningen {nb_dato(d)}. Nå skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.",
+            f"The EU published its final decision on {en_dato(d)}. Statens vegvesen will now settle the next steps with the Ministry of Transport and Tesla.",
+        )
+    if today <= date(2027, 1, 15):
+        return (
+            "EU-dokumentene ventes i midten av januar. Deretter skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.",
+            "The EU documents are expected in mid-January. Statens vegvesen will then settle the next steps with the Ministry of Transport and Tesla.",
+        )
+    return (
+        "EU-dokumentene er ennå ikke publisert. Når de kommer, skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla.",
+        "The EU documents have not yet been published. Once they are, Statens vegvesen will settle the next steps with the Ministry of Transport and Tesla.",
+    )
+
+
 def beregn_nedtelling_no(modell: dict, today: date) -> dict:
     """Beregner median, midtre 50 %-intervall og lesertekst (NO + EN) for Norges nedtelling."""
     dists, done, _ = beregn_fordeling(modell, today, MAX_DAYS)
@@ -424,8 +484,13 @@ def beregn_nedtelling_no(modell: dict, today: date) -> dict:
 
     utrulling = done["tesla_utrulling"]
     if utrulling is not None:
-        fakta_nb = f"Tesla har rullet ut TAD til norske biler. Utrullingen er registrert {nb_dato(utrulling)}."
-        fakta_en = f"Tesla has rolled out TAD to Norwegian cars. The rollout was registered on {en_dato(utrulling)}."
+        fakta_nb = "Du må fortsatt følge med på veien og er ansvarlig for kjøringen."
+        fakta_en = "You must still pay attention to the road and remain responsible for driving."
+        nord_nb, nord_en = _nordiske_med_tad()
+        begr_nb = " ".join(x for x in (
+            f"Tesla rullet ut TAD til norske biler {nb_dato(utrulling)}.", nord_nb, fakta_nb) if x)
+        begr_en = " ".join(x for x in (
+            f"Tesla rolled out TAD to Norwegian cars on {en_dato(utrulling)}.", nord_en, fakta_en) if x)
         return {
             "generert_dato": today.isoformat(),
             "estimert_dato": utrulling.isoformat(),
@@ -436,69 +501,17 @@ def beregn_nedtelling_no(modell: dict, today: date) -> dict:
             "masse_50": 1.0,
             "utrulling_registrert": True,
             "utrulling_dato": utrulling.isoformat(),
-            "fakta_nb": fakta_nb,
-            "fakta_en": fakta_en,
-            "begrunnelse_nb": fakta_nb,
-            "begrunnelse_en": fakta_en,
+            "fakta_nb": begr_nb,
+            "fakta_en": begr_en,
+            "begrunnelse_nb": begr_nb,
+            "begrunnelse_en": begr_en,
         }
 
-    if done["svv_gront_lys"] is not None:
-        fakta_nb = (
-            "Statens vegvesen har gitt grønt lys for TAD i norske biler. "
-            "Tesla har ikke rullet ut oppdateringen til vanlige eiere ennå."
-        )
-        fakta_en = (
-            "Statens vegvesen has given the green light for TAD in Norwegian cars. "
-            "Tesla has not yet rolled out the update to ordinary owners."
-        )
-    elif done["rettslig_grunnlag"] is not None:
-        fakta_nb = (
-            "Norge har avklart at EU-godkjenningen gjelder, eller gitt et nasjonalt unntak. "
-            "Statens vegvesen har ikke gitt grønt lys for vanlige eiere ennå."
-        )
-        fakta_en = (
-            "Norway has confirmed that the EU approval applies, or has granted a national exemption. "
-            "Statens vegvesen has not yet given the green light for ordinary owners."
-        )
-    elif done["eu_publisert"] is not None:
-        fakta_nb = (
-            "EU-beslutningen er publisert. Statens vegvesen har ikke godkjent TAD for vanlige eiere. "
-            "Etaten vil avklare prosessen med Samferdselsdepartementet og Tesla."
-        )
-        fakta_en = (
-            "The EU decision has been published. Statens vegvesen has not approved TAD for ordinary owners. "
-            "The agency will clarify the process with the Ministry of Transport and Tesla."
-        )
-    else:
-        fakta_nb = (
-            "Statens vegvesen har ikke godkjent TAD for vanlige eiere. "
-            "Etaten venter på de endelige dokumentene fra EU og vil deretter avklare prosessen "
-            "med Samferdselsdepartementet og Tesla."
-        )
-        fakta_en = (
-            "Statens vegvesen, the Norwegian Public Roads Administration, has not approved TAD for ordinary owners. "
-            "The agency is awaiting the final EU documents and will then clarify the process "
-            "with the Ministry of Transport and Tesla."
-        )
-
-    begr_nb = (
-        f"{fakta_nb} "
-        f"Halvparten av sjansen ligger før {nb_dato(med)}. "
-        f"Det er 50 % sjanse for at utrullingen skjer mellom {nb_dato(p25)} og {nb_dato(p75)}. "
-        "For Fords BlueCruise gikk det 469 dager fra Fords EU-kunngjøring 31. juli 2024 "
-        "til den norske pressemeldingen 12. november 2025. "
-        "Vi vet ikke hvor mye av tiden som gikk til norsk saksbehandling, og hvor mye som gjaldt Fords egen utrulling. "
-        "Statens vegvesen og departementet konkluderte til slutt med at EUs godkjenning gjaldt i Norge."
-    )
-    begr_en = (
-        f"{fakta_en} "
-        f"Half the chance lies before {en_dato(med)}. "
-        f"There is a 50 per cent chance that the rollout happens between {en_dato(p25)} and {en_dato(p75)}. "
-        "For Ford’s BlueCruise, 469 days passed from Ford’s EU announcement on 31 July 2024 "
-        "to the Norwegian press release on 12 November 2025. "
-        "We do not know how much of that time was Norwegian processing, and how much was Ford’s own rollout. "
-        "Statens vegvesen and the ministry ultimately concluded that the EU approval applied in Norway."
-    )
+    prosess_nb, prosess_en = _prosess_tekst(done, today)
+    nord_nb, nord_en = _nordiske_med_tad()
+    begr_nb = " ".join(x for x in (prosess_nb, nord_nb, "Datoen er vår egen vurdering.") if x)
+    begr_en = " ".join(x for x in (prosess_en, nord_en, "The date is our own estimate.") if x)
+    fakta_nb, fakta_en = begr_nb, begr_en
     return {
         "generert_dato": today.isoformat(),
         "estimert_dato": med.isoformat(),
@@ -538,60 +551,61 @@ def beregn_dag(modell: dict, today: date) -> dict:
         else:
             steg_pct[sid] = min(99, int(round(100.0 * P[sid])))
 
-    dager_igjen = (eom - today).days + 1
-    dager_nb = "1 dag" if dager_igjen == 1 else f"{dager_igjen} dager"
-    days_en = "1 day remains" if dager_igjen == 1 else f"{dager_igjen} days remain"
-
-    intro_nb = [
-        "Vår egen vurdering, ikke fra Statens vegvesen.",
-        f"Det er {dager_nb} igjen av {nb_mnd_aar(today)}.",
-    ]
-    intro_en = [
-        "Our own assessment, not from Statens vegvesen.",
-        f"{days_en} in {en_mnd_aar(today)}.",
-    ]
+    mnd_nb = MAANEDER_NB[today.month - 1]
+    mnd_en = MONTHS_EN[today.month - 1]
+    prosess_nb, prosess_en = _prosess_tekst(done, today)
+    linjer_nb: list[str] = []
+    linjer_en: list[str] = []
 
     if done["tesla_utrulling"] is not None:
-        intro_nb.append("Tesla har rullet ut oppdateringen til norske biler.")
-        intro_en.append("Tesla has rolled out the update to Norwegian cars.")
-    elif done["svv_gront_lys"] is not None:
-        intro_nb.append("Statens vegvesen har gitt grønt lys. Nå gjenstår Teslas utrulling til norske biler.")
-        intro_en.append("Statens vegvesen has given the green light. Tesla’s rollout to Norwegian cars is what remains.")
-    elif done["rettslig_grunnlag"] is not None:
-        intro_nb.append("Norge har avklart det rettslige grunnlaget. Statens vegvesen har ikke gitt grønt lys ennå.")
-        intro_en.append("Norway has settled the legal basis. Statens vegvesen has not given the green light yet.")
-    elif done["eu_publisert"] is not None:
-        intro_nb.append("EU-beslutningen er publisert. Statens vegvesen vil avklare prosessen med Samferdselsdepartementet og Tesla.")
-        intro_en.append("The EU decision has been published. Statens vegvesen will clarify the process with the Ministry of Transport and Tesla.")
+        d = done["tesla_utrulling"]
+        linjer_nb = [f"Tesla rullet ut TAD til norske biler {nb_dato(d)}. Du må fortsatt følge med på veien og er ansvarlig for kjøringen."]
+        linjer_en = [f"Tesla rolled out TAD to Norwegian cars on {en_dato(d)}. You must still pay attention to the road and remain responsible for driving."]
     else:
-        if today <= date(2027, 1, 15):
-            intro_nb.append("EU-dokumentene ventes i midten av januar 2027. Statens vegvesen vil deretter avklare prosessen med Samferdselsdepartementet og Tesla.")
-            intro_en.append("The EU documents are expected in mid-January 2027. Statens vegvesen will then clarify the process with the Ministry of Transport and Tesla.")
-        else:
-            intro_nb.append("EU-beslutningen er ikke publisert ennå. Statens vegvesen vil avklare prosessen med Samferdselsdepartementet og Tesla når den er publisert.")
-            intro_en.append("The EU decision has not been published yet. Statens vegvesen will clarify the process with the Ministry of Transport and Tesla once it is published.")
+        fullforte = [s for s in modell["steg"] if done[s["id"]] is not None]
+        gjenstaar = [s for s in modell["steg"] if done[s["id"]] is None]
+        if done["svv_gront_lys"] is not None:
+            prosess_nb = "Nå venter vi på at Tesla ruller ut TAD til norske biler."
+            prosess_en = "We are now waiting for Tesla to roll out TAD to Norwegian cars."
+        elif done["rettslig_grunnlag"] is not None:
+            prosess_nb = "Nå venter vi på grønt lys fra Statens vegvesen."
+            prosess_en = "We are now waiting for the green light from Statens vegvesen."
+        elif done["eu_publisert"] is not None:
+            prosess_nb = "Nå skal Statens vegvesen avklare veien videre med Samferdselsdepartementet og Tesla."
+            prosess_en = "Statens vegvesen will now settle the next steps with the Ministry of Transport and Tesla."
 
-    gjenstaar = sum(1 for sid in STEG_IDS if done[sid] is None)
-    overskrift_nb = (
-        "Alle fire steg er fullført:"
-        if gjenstaar == 0
-        else f"Hvert tall er sjansen for at det steget er nådd innen {nb_dato(eom)}:"
-    )
-    overskrift_en = (
-        "All four steps are completed:"
-        if gjenstaar == 0
-        else f"Each figure is the chance that that step is reached by {en_dato(eom)}:"
-    )
+        linjer_nb.append("Vår egen vurdering – ikke fra Statens vegvesen. " + prosess_nb)
+        linjer_en.append("Our own assessment – not from Statens vegvesen. " + prosess_en)
 
-    linjer_nb = [" ".join(intro_nb), overskrift_nb]
-    linjer_en = [" ".join(intro_en), overskrift_en]
-    for s in modell["steg"]:
-        sid = s["id"]
-        if done[sid] is not None:
-            linjer_nb.append(f"– {s['navn_nb']}: fullført {nb_dato(done[sid])}")
-            linjer_en.append(f"– {s['navn_en']}: completed {en_dato(done[sid])}")
+        if fullforte:
+            linjer_nb.append("Dette har skjedd:")
+            linjer_en.append("Already happened:")
+            for s in fullforte:
+                d = done[s["id"]]
+                assert d is not None
+                fullfort = {
+                    "eu_publisert": (
+                        f"EU publiserte den endelige beslutningen {nb_dato(d)}",
+                        f"The EU published its final decision on {en_dato(d)}"),
+                    "rettslig_grunnlag": (
+                        f"Norge avklarte godkjenningen eller ga unntak {nb_dato(d)}",
+                        f"Norway confirmed the approval or granted an exemption on {en_dato(d)}"),
+                    "svv_gront_lys": (
+                        f"Statens vegvesen ga grønt lys {nb_dato(d)}",
+                        f"Statens vegvesen gave the green light on {en_dato(d)}"),
+                }[s["id"]]
+                linjer_nb.append(f"– {fullfort[0]}")
+                linjer_en.append(f"– {fullfort[1]}")
+
+        if today == eom:
+            linjer_nb.append(f"Så stor er sjansen for at dette skjer i løpet av i dag, {eom.day}. {mnd_nb}:")
+            linjer_en.append(f"Here is the chance of each happening today, {eom.day} {mnd_en}:")
         else:
-            pct = steg_pct[sid]
+            linjer_nb.append(f"Så stor er sjansen for at dette skjer innen {eom.day}. {mnd_nb}:")
+            linjer_en.append(f"Here is the chance of each happening by {eom.day} {mnd_en}:")
+
+        for s in gjenstaar:
+            pct = steg_pct[s["id"]]
             assert pct is not None
             linjer_nb.append(f"– {s['navn_nb']}: {pct} %")
             linjer_en.append(f"– {s['navn_en']}: {pct} per cent")
@@ -790,8 +804,6 @@ def main() -> int:
             c["kilder"] = [
                 "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/",
                 "https://lovdata.no/dokument/SF/forskrift/2022-06-28-1233",
-                "https://ford-no.mynewsdesk.com/pressreleases/ford-bluecruise-godkjent-for-bruk-paa-norske-motorveier-3415374",
-                "https://media.ford.com/content/fordmedia/feu/en/news/2024/07/31/ford-bluecruise-hands-free-driving-technology-approved-for-custo.html",
             ]
             if nt_no["utrulling_registrert"] and _norge_kundegodkjent():
                 c["status"] = "lansert"
@@ -813,6 +825,11 @@ def main() -> int:
                 c["estimert_tidligst"] = nt_no["estimert_tidligst"]
                 c["estimert_senest"] = nt_no["estimert_senest"]
                 c["utrulling_registrert"] = bool(nt_no["utrulling_registrert"])
+                c["norge_gront_lys"] = any(
+                    s["id"] == "svv_gront_lys" and s.get("fullfort_dato")
+                    and date.fromisoformat(s["fullfort_dato"]) <= today
+                    for s in modell["steg"]
+                )
             en_nedt.setdefault("land", {})["NO"] = {
                 "norsk_sha": ve.sha(ve.kilde_land(c)),
                 "fakta": nt_no["fakta_en"],
