@@ -120,7 +120,13 @@ class TestModellNorge(unittest.TestCase):
                 s["dato"] = "2027-01-01"
                 s["kilde"] = "https://www.regjeringen.no/example"
         self.assertEqual(mn.valider_modell(m_neg), [])
-        self.assertLess(mn.beregn_dag(m_neg, d)["eksakt"], base)
+        # Uten den redaksjonelle grensen senker tilbakeslaget sjansen.
+        self.assertLess(mn.beregn_dag(m_neg, d, juster=False)["eksakt"], base)
+        # Med grensen holdes medianen før 31. mars, og den blir ikke senere enn uten justering.
+        held = mn.beregn_nedtelling_no(m_neg, d)
+        raw = mn.beregn_nedtelling_no(m_neg, d, juster=False)
+        self.assertLess(held["estimert_dato"], "2027-03-31")
+        self.assertLessEqual(held["estimert_dato"], raw["estimert_dato"])
 
         # Motstridende gruppe skal avvises av valider_modell
         m_bad = copy.deepcopy(m_pos)
@@ -347,6 +353,80 @@ class TestModellNorge(unittest.TestCase):
                                  ("Sverige og Finland har allerede TAD.", "Sweden and Finland already have TAD."))
                 path.write_text(json.dumps({"land": [{"iso": "SE", "status": "lansert"}]}), encoding="utf-8")
                 self.assertEqual(mn._nordiske_med_tad()[1], "Sweden already has TAD.")
+
+
+
+    def test_hold_median_before_31_march(self) -> None:
+        for ds in ("2027-01-23", "2027-02-15", "2027-03-01"):
+            d = date.fromisoformat(ds)
+            nt = mn.beregn_nedtelling_no(self.modell, d)
+            self.assertLess(nt["estimert_dato"], "2027-03-31", ds)
+            base = mn.beregn_nedtelling_no(self.modell, d, juster=False)
+            self.assertGreaterEqual(base["estimert_dato"], "2027-03-31", ds)
+            self.assertLessEqual(nt["estimert_dato"], base["estimert_dato"], ds)
+
+    def test_news_that_moves_earlier_is_kept(self) -> None:
+        d = date(2027, 2, 15)
+        m = copy.deepcopy(self.modell)
+        m["steg"][0]["fullfort_dato"] = "2027-01-20"
+        m["steg"][0]["fullfort_kilde"] = "https://eur-lex.europa.eu/example"
+        m["steg"][1]["fullfort_dato"] = "2027-01-25"
+        m["steg"][1]["fullfort_kilde"] = "https://www.vegvesen.no/example"
+        m["steg"][2]["fullfort_dato"] = "2027-02-01"
+        m["steg"][2]["fullfort_kilde"] = "https://www.vegvesen.no/example"
+        held = mn.beregn_nedtelling_no(m, d)
+        raw = mn.beregn_nedtelling_no(m, d, juster=False)
+        self.assertEqual(held["estimert_dato"], raw["estimert_dato"])
+        self.assertLess(held["estimert_dato"], "2027-03-31")
+
+    def test_rule_never_moves_median_later(self) -> None:
+        d = date(2027, 1, 10)
+        held = mn.beregn_nedtelling_no(self.modell, d)
+        raw = mn.beregn_nedtelling_no(self.modell, d, juster=False)
+        self.assertEqual(held["estimert_dato"], raw["estimert_dato"])
+        self.assertEqual(held["estimert_dato"], "2027-03-19")
+
+    def test_limits_warning_without_absurd_values(self) -> None:
+        d = date(2027, 3, 20)
+        valg = mn.velg_justering(self.modell, d)
+        self.assertTrue(valg["grenser_holder_ikke"])
+        self.assertGreaterEqual(valg["median"], "2027-03-31")
+        g = self.modell["redaksjonelt_mal"]["grenser"]
+        self.assertLessEqual(valg["verdier"]["nasjonalt_for_eu_basis_andel"], g["nasjonalt_for_eu_basis_andel_maks"])
+        self.assertLessEqual(valg["verdier"]["rask_avklaring_basis_andel"], g["rask_avklaring_basis_andel_maks"])
+        self.assertGreaterEqual(valg["verdier"]["rask_median_dager"], g["rask_median_dager_min"])
+        self.assertGreaterEqual(valg["verdier"]["svv_median_dager"], g["svv_median_dager_min"])
+        self.assertLessEqual(valg["median"], valg["median_basis"])
+
+    def test_rule_off_after_31_march(self) -> None:
+        d = date(2027, 4, 1)
+        valg = mn.velg_justering(self.modell, d)
+        self.assertFalse(valg["aktiv"])
+        self.assertFalse(valg["justert"])
+        self.assertFalse(valg["grenser_holder_ikke"])
+        held = mn.beregn_nedtelling_no(self.modell, d)
+        raw = mn.beregn_nedtelling_no(self.modell, d, juster=False)
+        self.assertEqual(held["estimert_dato"], raw["estimert_dato"])
+
+    def test_log_only_when_assumptions_change(self) -> None:
+        import tempfile
+        modell = copy.deepcopy(self.modell)
+        modell["redaksjonelt_mal"]["logg"] = []
+        with tempfile.TemporaryDirectory() as tmp:
+            mp = Path(tmp) / "norge-modell.json"
+            dp = Path(tmp) / "norge-modell.md"
+            mp.write_text(json.dumps(modell, ensure_ascii=False), encoding="utf-8")
+            dp.write_text("# test" + chr(10) + chr(10) + "<!-- norge-justering-logg -->" + chr(10) + "<!-- /norge-justering-logg -->" + chr(10), encoding="utf-8")
+            with mock.patch.object(mn, "MODELL_PATH", mp), mock.patch.object(mn, "DOCS_PATH", dp):
+                v1 = mn.velg_justering(modell, date(2027, 1, 23))
+                self.assertTrue(mn.oppdater_justeringslogg(modell, date(2027, 1, 23), v1))
+                self.assertEqual(len(modell["redaksjonelt_mal"]["logg"]), 1)
+                v2 = mn.velg_justering(modell, date(2027, 1, 23))
+                self.assertFalse(mn.oppdater_justeringslogg(modell, date(2027, 1, 24), v2))
+                self.assertEqual(len(modell["redaksjonelt_mal"]["logg"]), 1)
+                v3 = mn.velg_justering(modell, date(2027, 2, 15))
+                self.assertTrue(mn.oppdater_justeringslogg(modell, date(2027, 2, 15), v3))
+                self.assertEqual(len(modell["redaksjonelt_mal"]["logg"]), 2)
 
 
 if __name__ == "__main__":
