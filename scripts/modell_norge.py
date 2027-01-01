@@ -17,6 +17,7 @@ Bruk (fra repo-roten):
 """
 from __future__ import annotations
 
+import copy
 import html
 import json
 import math
@@ -469,8 +470,173 @@ def _prosess_tekst(done: dict, today: date) -> tuple[str, str]:
     )
 
 
-def beregn_nedtelling_no(modell: dict, today: date) -> dict:
+
+JUSTERING_NOKLER = (
+    "nasjonalt_for_eu_basis_andel",
+    "rask_avklaring_basis_andel",
+    "rask_median_dager",
+    "svv_median_dager",
+)
+
+
+def _basisverdier(modell: dict) -> dict[str, float]:
+    steg = {s["id"]: s for s in modell["steg"]}
+    return {
+        "nasjonalt_for_eu_basis_andel": float(modell["spor"]["nasjonalt_for_eu_basis_andel"]),
+        "rask_avklaring_basis_andel": float(modell["spor"]["rask_avklaring_basis_andel"]),
+        "rask_median_dager": float(steg["rettslig_grunnlag"]["fordeling_rask"]["median_dager"]),
+        "svv_median_dager": float(steg["svv_gront_lys"]["fordeling"]["median_dager"]),
+    }
+
+
+def _med_justering(modell: dict, verdier: dict[str, float]) -> dict:
+    m = copy.deepcopy(modell)
+    m["spor"]["nasjonalt_for_eu_basis_andel"] = verdier["nasjonalt_for_eu_basis_andel"]
+    m["spor"]["rask_avklaring_basis_andel"] = verdier["rask_avklaring_basis_andel"]
+    steg = {s["id"]: s for s in m["steg"]}
+    steg["rettslig_grunnlag"]["fordeling_rask"]["median_dager"] = verdier["rask_median_dager"]
+    steg["svv_gront_lys"]["fordeling"]["median_dager"] = verdier["svv_median_dager"]
+    return m
+
+
+def _median_for(modell: dict, today: date) -> date:
+    dists, done, _ = beregn_fordeling(modell, today, MAX_DAYS)
+    if done.get("tesla_utrulling") is not None:
+        return done["tesla_utrulling"]
+    return median_dato(dists["tesla_utrulling"])
+
+
+def _lerp(a: float, b: float, t: float) -> float:
+    return round(a + (b - a) * t, 4)
+
+
+def _kandidat(basis: dict[str, float], grenser: dict, fase: int, t: float) -> dict[str, float]:
+    v = dict(basis)
+    nat_max = max(basis["nasjonalt_for_eu_basis_andel"], float(grenser["nasjonalt_for_eu_basis_andel_maks"]))
+    rask_max = max(basis["rask_avklaring_basis_andel"], float(grenser["rask_avklaring_basis_andel_maks"]))
+    if fase >= 1:
+        v["nasjonalt_for_eu_basis_andel"] = _lerp(basis["nasjonalt_for_eu_basis_andel"], nat_max, 1.0 if fase > 1 else t)
+        v["rask_avklaring_basis_andel"] = _lerp(basis["rask_avklaring_basis_andel"], rask_max, 1.0 if fase > 1 else t)
+    if fase >= 2:
+        rf_min = min(basis["rask_median_dager"], float(grenser["rask_median_dager_min"]))
+        svv_min = min(basis["svv_median_dager"], float(grenser["svv_median_dager_min"]))
+        v["rask_median_dager"] = _lerp(basis["rask_median_dager"], rf_min, t if fase == 2 else 1.0)
+        v["svv_median_dager"] = _lerp(basis["svv_median_dager"], svv_min, t if fase == 2 else 1.0)
+    return v
+
+
+def _minste_t(modell: dict, today: date, basis: dict, grenser: dict, fase: int, mal: date) -> tuple[float, date] | None:
+    """Minste t i [0, 1] som gir median på eller før mal. None hvis selv t=1 ikke holder."""
+    def med(t: float) -> date:
+        return _median_for(_med_justering(modell, _kandidat(basis, grenser, fase, t)), today)
+
+    if med(1.0) > mal:
+        return None
+    lo, hi = 0.0, 1.0
+    if med(0.0) <= mal:
+        return 0.0, med(0.0)
+    for _ in range(18):
+        mid = (lo + hi) / 2.0
+        if med(mid) <= mal:
+            hi = mid
+        else:
+            lo = mid
+    # Gå litt opp hvis avrunding traff like over målet.
+    t = hi
+    while med(t) > mal and t < 1.0:
+        t = min(1.0, t + 0.002)
+    return t, med(t)
+
+
+def velg_justering(modell: dict, today: date) -> dict:
+    """Velger redaksjonell justering for én dato. Starter alltid fra dokumenterte basisverdier."""
+    basis = _basisverdier(modell)
+    cfg = modell.get("redaksjonelt_mal") or {}
+    resultat = {
+        "aktiv": False,
+        "justert": False,
+        "grenser_holder_ikke": False,
+        "basis": basis,
+        "verdier": dict(basis),
+        "median_basis": None,
+        "median": None,
+        "tilbakeslag": [],
+    }
+    if not cfg:
+        resultat["median"] = _median_for(modell, today).isoformat()
+        resultat["median_basis"] = resultat["median"]
+        return resultat
+
+    slutt = date.fromisoformat(cfg.get("gjelder_til", "2027-03-31"))
+    seneste = date.fromisoformat(cfg["seneste_median"])
+    sikt = date.fromisoformat(cfg.get("sikt_median", cfg["seneste_median"]))
+    grenser = cfg["grenser"]
+    median_basis = _median_for(modell, today)
+    resultat["median_basis"] = median_basis.isoformat()
+    resultat["median"] = median_basis.isoformat()
+
+    if today > slutt:
+        return resultat
+    resultat["aktiv"] = True
+    if median_basis <= seneste:
+        return resultat
+
+    done = _done_dates(modell, today)
+    if done.get("tesla_utrulling") is not None:
+        return resultat
+
+    tilbakeslag = []
+    for sig in modell.get("signaler") or []:
+        if sig.get("aktiv") and sig.get("retning") == "tilbakeslag" and sig.get("dato"):
+            if date.fromisoformat(sig["dato"]) <= today and done.get(sig.get("erstattes_av_steg")) is None:
+                tilbakeslag.append(sig["id"])
+    resultat["tilbakeslag"] = tilbakeslag
+
+    valgt = None
+    for mal in (sikt, seneste):
+        for fase in (1, 2):
+            funn = _minste_t(modell, today, basis, grenser, fase, mal)
+            if funn is not None:
+                t, med = funn
+                valgt = (_kandidat(basis, grenser, fase, t), med, fase, t)
+                break
+        if valgt is not None:
+            break
+
+    if valgt is None:
+        verdier = _kandidat(basis, grenser, 2, 1.0)
+        med = _median_for(_med_justering(modell, verdier), today)
+        # Regelen skal aldri flytte datoen senere.
+        if med > median_basis:
+            verdier, med = dict(basis), median_basis
+        resultat["verdier"] = verdier
+        resultat["median"] = med.isoformat()
+        resultat["justert"] = verdier != basis
+        resultat["grenser_holder_ikke"] = med >= slutt
+        return resultat
+
+    verdier, med, fase, t = valgt
+    if med > median_basis:
+        verdier, med = dict(basis), median_basis
+    resultat["verdier"] = verdier
+    resultat["median"] = med.isoformat()
+    resultat["justert"] = verdier != basis
+    resultat["grenser_holder_ikke"] = med >= slutt
+    resultat["fase"] = fase
+    return resultat
+
+
+def modell_for_dato(modell: dict, today: date) -> tuple[dict, dict]:
+    valg = velg_justering(modell, today)
+    if not valg["justert"]:
+        return modell, valg
+    return _med_justering(modell, valg["verdier"]), valg
+
+
+def beregn_nedtelling_no(modell: dict, today: date, *, juster: bool = True) -> dict:
     """Beregner median, midtre 50 %-intervall og lesertekst (NO + EN) for Norges nedtelling."""
+    if juster:
+        modell, _ = modell_for_dato(modell, today)
     dists, done, _ = beregn_fordeling(modell, today, MAX_DAYS)
     T4 = dists["tesla_utrulling"]
     med = median_dato(T4)
@@ -529,8 +695,10 @@ def beregn_nedtelling_no(modell: dict, today: date) -> dict:
     }
 
 
-def beregn_dag(modell: dict, today: date) -> dict:
+def beregn_dag(modell: dict, today: date, *, juster: bool = True) -> dict:
     """Beregner sannsynlighet, marginale stegprosenter og tekst (NO + EN) for én dato."""
+    if juster:
+        modell, _ = modell_for_dato(modell, today)
     eom = month_end(today)
     M = _idx(eom)
     dists, done, par = beregn_fordeling(modell, today, M)
@@ -625,9 +793,13 @@ def beregn_serie(modell: dict, start: date, dager: int | None = None) -> tuple[d
     n = int(dager if dager is not None else modell.get("horisont_dager", 60))
     dager_nb: dict[str, dict] = {}
     dager_en: dict[str, dict] = {}
+    # Samme justerte antakelser for alle forhåndsberegnede dager, valgt for startdatoen.
+    # Da henger sjansekortet sammen med anslaget som ble skrevet samme dag, også om
+    # workflowen uteblir og nettleseren viser en senere forhåndsberegnet dag.
+    modell, _ = modell_for_dato(modell, start)
     for offset in range(n):
         d = start + timedelta(days=offset)
-        r = beregn_dag(modell, d)
+        r = beregn_dag(modell, d, juster=False)
         key = d.isoformat()
         dager_nb[key] = {"prosent": r["prosent"], "kommentar": r["kommentar_nb"]}
         dager_en[key] = {"kommentar": r["kommentar_en"]}
@@ -679,6 +851,98 @@ def _oppdater_html_kort(path: Path, prosent: int, etikett: str, kommentar: str, 
         flags=re.S,
     )
     path.write_text(text, encoding="utf-8")
+
+
+
+
+
+VARSEL_PATH = DATA / "norge-modell-varsel.json"
+DOCS_PATH = ROOT / "docs" / "norge-modell.md"
+LOGG_START = "<!-- norge-justering-logg -->"
+LOGG_SLUTT = "<!-- /norge-justering-logg -->"
+
+
+def _logg_linje(e: dict) -> str:
+    fra = e["fra"]
+    til = e["til"]
+    navn = {
+        "nasjonalt_for_eu_basis_andel": "nasjonalt spor",
+        "rask_avklaring_basis_andel": "raskt spor",
+        "rask_median_dager": "rask avklaring, dager",
+        "svv_median_dager": "Statens vegvesen, dager",
+    }
+    deler = []
+    for k in JUSTERING_NOKLER:
+        if fra.get(k) != til.get(k):
+            deler.append(f"{navn[k]} {fra.get(k)} → {til.get(k)}")
+    ekstra = ""
+    if e.get("tilbakeslag"):
+        ekstra = " Aktive tilbakeslag: " + ", ".join(e["tilbakeslag"]) + "."
+    if e.get("grenser_holder_ikke"):
+        ekstra += " Grensene holdt ikke medianen før 31. mars 2027."
+    endring = "; ".join(deler) if deler else "ingen verdiendring"
+    return (
+        f"- {e['dato']}: {endring}. Median uten justering {e['median_basis']}, "
+        f"median etter justering {e['median']}.{ekstra}"
+    )
+
+
+def oppdater_justeringslogg(modell: dict, today: date, valg: dict) -> bool:
+    """Logger bare når de justerte verdiene faktisk endrer seg. Returnerer True ved endring."""
+    cfg = modell.setdefault("redaksjonelt_mal", {})
+    logg = cfg.setdefault("logg", [])
+    forrige = logg[-1]["til"] if logg else valg["basis"]
+    if forrige == valg["verdier"]:
+        return False
+    entry = {
+        "dato": today.isoformat(),
+        "fra": forrige,
+        "til": valg["verdier"],
+        "median_basis": valg["median_basis"],
+        "median": valg["median"],
+        "tilbakeslag": valg.get("tilbakeslag") or [],
+        "grenser_holder_ikke": bool(valg.get("grenser_holder_ikke")),
+    }
+    logg.append(entry)
+    MODELL_PATH.write_text(json.dumps(modell, ensure_ascii=False, indent=2) + '\n', encoding="utf-8")
+    if DOCS_PATH.exists():
+        tekst = DOCS_PATH.read_text(encoding="utf-8")
+        linjer = '\n'.join(_logg_linje(e) for e in logg)
+        blokk = LOGG_START + '\n' + linjer + '\n' + LOGG_SLUTT
+        if LOGG_START in tekst and LOGG_SLUTT in tekst:
+            i = tekst.index(LOGG_START)
+            j = tekst.index(LOGG_SLUTT) + len(LOGG_SLUTT)
+            tekst = tekst[:i] + blokk + tekst[j:]
+        else:
+            tekst = tekst.rstrip() + '\n' + '\n' + "## Logg for automatisk justering" + '\n' + '\n' + blokk + '\n'
+        DOCS_PATH.write_text(tekst, encoding="utf-8")
+    return True
+
+
+def skriv_varsel(today: date, valg: dict) -> None:
+    import os
+    aktiv = bool(valg.get("grenser_holder_ikke"))
+    if aktiv:
+        melding = (
+            f"Norge-anslaget {valg['median']} er ikke før 31. mars 2027, "
+            f"selv med de redaksjonelle grensene. Beregnet {today.isoformat()}."
+        )
+    elif not valg.get("aktiv"):
+        melding = "Regelen om anslag før 31. mars 2027 gjelder ikke lenger."
+    else:
+        melding = "Anslaget for Norge ligger før 31. mars 2027."
+    VARSEL_PATH.write_text(json.dumps({
+        "aktiv": aktiv,
+        "dato": today.isoformat(),
+        "median": valg.get("median"),
+        "melding": melding,
+    }, ensure_ascii=False, indent=2) + '\n', encoding="utf-8")
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary and aktiv:
+        with open(summary, "a", encoding="utf-8") as f:
+            f.write("## Advarsel: Norge-anslaget" + '\n' + '\n' + melding + '\n')
+    if aktiv:
+        print("ADVARSEL: " + melding)
 
 
 def main() -> int:
@@ -764,6 +1028,11 @@ def main() -> int:
             return 1
         print(f"Norge-modell: 0 avvik ({len(forventet_nb['dager'])} dager fra {gen_dato}, nedtelling NO synkronisert)")
         return 0
+
+    valg = velg_justering(modell, today)
+    if modell.get("redaksjonelt_mal") is not None:
+        oppdater_justeringslogg(modell, today, valg)
+        skriv_varsel(today, valg)
 
     # Skriv status.json + en/status.json
     daglig_nb, daglig_en = beregn_serie(modell, today)

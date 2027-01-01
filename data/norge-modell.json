@@ -224,5 +224,23 @@
         "eu_median_faktor": 1.6
       }
     }
-  ]
+  ],
+  "redaksjonelt_mal": {
+    "seneste_median": "2027-03-30",
+    "sikt_median": "2027-03-27",
+    "gjelder_til": "2027-03-31",
+    "grunnlag": "Oles regel 1.1.2027: «Hold anslaget». Medianen for Norge («Vårt anslag») skal ligge før 31. mars 2027. Regelen er en øvre grense og flytter aldri datoen senere.",
+    "grunnlag_dato": "2027-01-01",
+    "rekkefolge": [
+      "nasjonalt_for_eu_basis_andel og rask_avklaring_basis_andel, sammen",
+      "rask_median_dager og svv_median_dager, sammen"
+    ],
+    "grenser": {
+      "nasjonalt_for_eu_basis_andel_maks": 0.5,
+      "rask_avklaring_basis_andel_maks": 0.95,
+      "rask_median_dager_min": 3,
+      "svv_median_dager_min": 3
+    },
+    "logg": []
+  }
 }

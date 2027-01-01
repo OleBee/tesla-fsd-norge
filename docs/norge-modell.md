@@ -91,3 +91,24 @@ python3 scripts/modell_nedtelling.py --check
 ## Daglig workflow
 
 `.github/workflows/norge-modell.yml` kjører daglig kl. 00:10 CET (`10 23 * * *` UTC, kl. 01:10 CEST sommertid) pluss `workflow_dispatch`, og committer `data/status.json`, `data/en/status.json`, `data/nedtelling.json`, `data/en/nedtelling.json`, HTML-sider og SEO-filer med rebase-håndtering og Pages-trigger.
+
+## Redaksjonelt mål: anslaget holdes før 31. mars 2027
+
+Ole svarte «Hold anslaget» 1.1.2027. Det er en stående regel. Medianen for Norge («Vårt anslag») skal ligge før 31. mars 2027.
+
+Den daglige beregningen tar først med fullførte steg og signaler med kilde, slik som før. Gir det en median 30. mars 2027 eller tidligere, endres ingenting. Gir det 31. mars eller senere, og dagen er 31. mars 2027 eller tidligere, justerer skriptet de redaksjonelle antakelsene og regner alt på nytt. Regelen er bare en øvre grense. Den flytter aldri datoen senere.
+
+Justeringen starter alltid fra de dokumenterte basisverdiene, så den hoper seg ikke opp fra dag til dag. Først økes andelen for nasjonalt spor og andelen for raskt spor sammen, med minst mulig steg, mot 27. mars 2027. Holder ikke det, kortes varigheten for raskt spor og for Statens vegvesen sammen, ned til 3 dager. Nås ikke 27. mars, prøves 30. mars på samme måte. Grensene er nasjonalt spor høyst 50 %, raskt spor høyst 95 %, og begge varighetene minst 3 dager.
+
+Holder ikke grensene, brukes det beste resultatet innenfor grensene. Da skrives en advarsel i data/norge-modell-varsel.json og i workflowens oppsummering. Uten nye fakta skjer dette trolig fra 7. mars 2027. Da er medianen 31. mars 2027 selv med full justering. Fra 1. april 2027 gjelder regelen ikke. Modellen regnes da fritt fra basisverdiene, og varslet slås av.
+
+Forhåndsberegningen for 60 dager bruker justeringen som gjelder startdatoen, for alle dagene i serien. Sjansekortet henger da sammen med anslaget som ble skrevet samme dag. Norges median i nedtellingen er lagret. Uteblir workflowen noen dager, står den lagrede medianen. Den flyttes ikke frem av kalenderen alene. Så lenge grensene holder, viser nettleseren derfor ikke en median 31. mars eller senere før 31. mars.
+
+Når en justering endrer antakelsene, logges dato, fra–til-verdier og median i redaksjonelt_mal.logg og i loggen under. Samme verdier logges ikke på nytt neste dag.
+
+## Logg for automatisk justering
+
+Den daglige beregningen logger her bare når de justerte antakelsene faktisk endrer seg. Grunnlaget er Oles regel 1.1.2027: «Hold anslaget».
+
+<!-- norge-justering-logg -->
+<!-- /norge-justering-logg -->
