@@ -284,11 +284,8 @@
   ],
   "sist_oppdatert_iso": "2026-12-29T11:49:00+01:00",
   "norge_daglig": {
-    "norsk_sha": "481807d52e26",
+    "norsk_sha": "3281ea44ef2b",
     "dager": {
-      "2027-01-01": {
-        "kommentar": "Our own assessment – not from Statens vegvesen. The EU documents are expected in mid-January. Statens vegvesen will then settle the next steps with the Ministry of Transport and Tesla.\nHere is the chance of each happening by 31 January:\n– The EU publishes its final decision: 89 per cent\n– Norway confirms that the approval applies here, or grants an exemption: 26 per cent\n– Statens vegvesen gives the green light: 10 per cent\n– Tesla rolls out TAD to Norwegian cars: 8 per cent"
-      },
       "2027-01-02": {
         "kommentar": "Our own assessment – not from Statens vegvesen. The EU documents are expected in mid-January. Statens vegvesen will then settle the next steps with the Ministry of Transport and Tesla.\nHere is the chance of each happening by 31 January:\n– The EU publishes its final decision: 89 per cent\n– Norway confirms that the approval applies here, or grants an exemption: 26 per cent\n– Statens vegvesen gives the green light: 10 per cent\n– Tesla rolls out TAD to Norwegian cars: 8 per cent"
       },
@@ -465,6 +462,9 @@
       },
       "2027-03-01": {
         "kommentar": "Our own assessment – not from Statens vegvesen. The EU documents have not yet been published. Once they are, Statens vegvesen will settle the next steps with the Ministry of Transport and Tesla.\nHere is the chance of each happening by 31 March:\n– The EU publishes its final decision: 90 per cent\n– Norway confirms that the approval applies here, or grants an exemption: 33 per cent\n– Statens vegvesen gives the green light: 14 per cent\n– Tesla rolls out TAD to Norwegian cars: 13 per cent"
+      },
+      "2027-03-02": {
+        "kommentar": "Our own assessment – not from Statens vegvesen. The EU documents have not yet been published. Once they are, Statens vegvesen will settle the next steps with the Ministry of Transport and Tesla.\nHere is the chance of each happening by 31 March:\n– The EU publishes its final decision: 90 per cent\n– Norway confirms that the approval applies here, or grants an exemption: 31 per cent\n– Statens vegvesen gives the green light: 13 per cent\n– Tesla rolls out TAD to Norwegian cars: 12 per cent"
       }
     }
   }
